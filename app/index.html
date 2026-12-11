@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shu el Deal?</title>
+<meta name="claude:search" content="A phone-first reading app for a finance newsletter about deals and markets between Europe and the Middle East. Readers browse columns by category, swipe through key-figure cards with big numbers, and open a column summary before reading the full post. Clean off-white layout with a light and dark mode switch with cedar green and bordeaux accents, styled like a news app with a bottom tab bar.">
+<meta name="theme-color" content="#1E4D2B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Shu el Deal?">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday news app: calm, fast, numbers first
+   IDEA a pocket financial newspaper: masthead, section chips, a ticker of big figures
+   PICTURE the key-figures strip: big bordeaux numbers on warm tiles you swipe through
+   COLOUR off-white #FAF8F4 ground, cedar #1E4D2B ink for brand, bordeaux #7A1F2B for numbers; night #10140f
+   TYPE DM Serif Display for masthead and figures, Inter for everything else
+   LAYOUT one 480px column: masthead, chips, figure strip, feed, bottom tab bar; centred on desktop */
+:root{color-scheme:light dark;--bg:light-dark(#FAF8F4,#10140f);--ink:light-dark(#151515,#ecebe6);--mute:light-dark(#5b5b5b,#a8a69e);--line:light-dark(#E4DFD6,#2a2f28);--tile:light-dark(#F0ECE4,#1b211a);--g:light-dark(#1E4D2B,#9fd0a9);--r:light-dark(#7A1F2B,#f08a97);--bar:light-dark(rgba(250,248,244,.92),rgba(16,20,15,.92))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,sans-serif;-webkit-text-size-adjust:100%}
+body{overflow-x:clip}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:var(--r)}
+.serif{font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+.app{max-width:480px;margin:0 auto;min-height:100vh;padding-bottom:calc(76px + env(safe-area-inset-bottom));position:relative}
+@media(min-width:520px){.app{border-inline:1px solid var(--line)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+
+<style>
+.mast{position:sticky;top:0;z-index:10;background:var(--bar);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top)) 16px 0}
+.mrow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wm{font-size:30px;line-height:1.1;color:var(--g);margin:0}
+.wm span{color:var(--r)}
+.date{font-size:13px;color:var(--mute)}
+.mr{display:flex;align-items:center;gap:6px}
+.theme{min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:50%;color:var(--ink)}
+.theme svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.theme:focus-visible{outline:3px solid var(--r);outline-offset:2px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:500;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--g);border-color:var(--g);color:var(--bg)}
+.chip:focus-visible,.tab:focus-visible,.card:focus-visible,.fig:focus-visible,.btn:focus-visible{outline:3px solid var(--r);outline-offset:2px}
+</style>
+<header class="mast">
+  <div class="mrow">
+    <h1 class="wm serif">Shu el Deal<span>?</span></h1>
+    <div class="mr"><span class="date" id="today"></span><button class="theme" type="button" id="themeBtn" aria-label="Switch to dark mode"><svg viewBox="0 0 24 24" aria-hidden="true" id="themeIco"></svg></button></div>
+  </div>
+  <nav class="chips" id="chips" aria-label="Categories"></nav>
+</header>
+
+<main id="view-home">
+<style>
+.sec{padding:20px 16px 4px}
+.sec h2{font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--mute);margin:0 0 12px}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px 8px;scroll-padding:16px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.fig{flex:0 0 72%;scroll-snap-align:start;background:var(--tile);border-radius:16px;padding:16px 16px 14px;text-align:left;display:flex;flex-direction:column;gap:4px;min-height:150px}
+.fig .k{font-size:12px;font-weight:600;color:var(--r)}
+.fig .n{font-size:44px;line-height:1.05;color:var(--r)}
+.fig .l{font-size:14px;color:var(--ink)}
+.fig .t{font-size:12px;color:var(--mute);margin-top:auto;padding-top:6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dots{display:flex;justify-content:center;gap:6px;padding:4px 0 0}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--r)}
+.feed{padding:4px 16px 8px;display:flex;flex-direction:column;gap:18px}
+.card{display:block;text-align:left;width:100%}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block;background:var(--tile)}
+.card .k{font-size:12px;font-weight:600;color:var(--r);margin:10px 0 2px}
+.card h3{font-size:20px;line-height:1.2;margin:0 0 4px;font-weight:700;letter-spacing:-.01em}
+.card p{font-size:15px;color:var(--mute);margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .d{font-size:12px;color:var(--mute);margin-top:6px}
+.lead h3{font-size:24px}
+.empty{padding:40px 16px;color:var(--mute);text-align:center}
+.install{margin:16px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);display:flex;gap:12px;align-items:flex-start}
+.install img{width:44px;height:44px;border-radius:10px;flex:none}
+.install b{display:block;font-size:15px}
+.install span{font-size:14px;color:var(--mute)}
+.install button{margin-left:auto;font-size:22px;line-height:1;min-width:44px;min-height:44px;color:var(--mute)}
+</style>
+  <div class="install" id="install" hidden>
+    <img src="icons/apple-touch-icon.png" alt="">
+    <div><b>Add Shu el Deal? to your home screen</b><span id="installHow">On iPhone: tap Share, then “Add to Home Screen”. On Android: tap ⋮, then “Install app”.</span></div>
+    <button type="button" id="installX" aria-label="Dismiss">×</button>
+  </div>
+  <section class="sec" aria-labelledby="figH"><h2 id="figH">Key figures</h2></section>
+  <div class="strip" id="strip"></div>
+  <div class="dots" id="dots" aria-hidden="true"></div>
+  <section class="sec" aria-labelledby="latH"><h2 id="latH">Latest columns</h2></section>
+  <div class="feed" id="feed"></div>
+</main>
+
+<main id="view-figures" hidden>
+<style>
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 16px 16px}
+.grid .fig{flex:none;min-height:140px}
+.grid .fig .n{font-size:clamp(24px,7.5vw,32px);white-space:nowrap}
+.ghead{padding:20px 16px 8px}
+.ghead h2{font-size:28px;line-height:1.1;margin:0;color:var(--g)}
+.ghead p{margin:4px 0 0;color:var(--mute);font-size:15px}
+</style>
+  <div class="ghead"><h2 class="serif">The numbers to remember</h2><p>Every key figure from every column. Tap one to open its story.</p></div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<main id="view-about" hidden>
+<style>
+.about{padding:24px 16px}
+.about h2{font-size:30px;line-height:1.1;color:var(--g);margin:0 0 12px}
+.about p{margin:0 0 14px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;background:var(--r);color:#fff;font-weight:600;text-decoration:none;margin:18px 0 10px}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--ink)}
+.disc{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:14px;margin-top:20px}
+</style>
+  <div class="about">
+    <h2 class="serif">Shu el Deal<span style="color:var(--r)">?</span></h2>
+    <p>Lebanese for “What’s the deal?”. Every week we pick one deal or market move between Europe and the Middle East and ask exactly that: what happened, why, who wins, who overpaid, and what to watch next.</p>
+    <p>Plain language, a real opinion, key figures you can remember.</p>
+    <a class="btn" href="https://shueldeal.substack.com/subscribe" target="_blank" rel="noopener">Subscribe free by email</a>
+    <a class="btn ghost" href="https://shueldeal.com" target="_blank" rel="noopener">Open the full site</a>
+    <p style="font-size:15px">Questions or tips: <b>hello@shueldeal.com</b></p>
+    <p class="disc">Personal views only. Nothing here is financial advice or a recommendation to buy or sell any security. We don’t hold positions in companies we write about.</p>
+  </div>
+</main>
+
+<style>
+.sheet{position:fixed;inset:0;z-index:30;display:flex;justify-content:center;background:rgba(0,0,0,.45)}
+.sheet[hidden]{display:none}
+.panel{background:var(--bg);width:100%;max-width:480px;margin-top:env(safe-area-inset-top);border-radius:18px 18px 0 0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(24px + env(safe-area-inset-bottom));animation:up .25s ease-out}
+@keyframes up{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
+.ptop{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:8px 8px 8px 16px;background:var(--bg);border-bottom:1px solid var(--line);z-index:1}
+.ptop span{font-size:13px;font-weight:600;color:var(--r)}
+.ptop button{min-width:44px;min-height:44px;font-size:26px;line-height:1}
+.pbody{padding:0 16px}
+.pbody img{width:calc(100% + 32px);margin:0 -16px;display:block;aspect-ratio:16/9;object-fit:cover}
+.pbody h2{font-size:26px;line-height:1.15;margin:16px 0 6px;letter-spacing:-.01em}
+.pbody .sub{color:var(--mute);margin:0 0 16px}
+.kgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kgrid div{background:var(--tile);border-radius:12px;padding:12px}
+.kgrid b{display:block;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:30px;line-height:1.1;color:var(--r)}
+.kgrid span{font-size:13px}
+.pbody h3{font-size:13px;font-weight:700;color:var(--mute);margin:20px 0 8px}
+.pbody ul{margin:0;padding-left:18px}
+.pbody li{margin-bottom:6px}
+.row2{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px}
+.row2 .btn{margin:20px 0 0}
+</style>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="pTitle">
+  <div class="panel" id="panel">
+    <div class="ptop"><span id="pTag"></span><button type="button" id="pClose" aria-label="Close">×</button></div>
+    <div class="pbody">
+      <img id="pImg" alt="">
+      <h2 id="pTitle"></h2>
+      <p class="sub" id="pSub"></p>
+      <div class="kgrid" id="pK"></div>
+      <h3>Key figures</h3>
+      <ul id="pF"></ul>
+      <div class="row2">
+        <a class="btn" id="pRead" target="_blank" rel="noopener">Read the full column</a>
+        <button class="btn ghost" type="button" id="pCopy">Copy link</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--bar);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tabs div{max-width:480px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.tab{min-height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;font-weight:500;color:var(--mute)}
+.tab svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab[aria-current=page]{color:var(--g)}
+</style>
+<nav class="tabs" aria-label="Main"><div>
+  <button class="tab" type="button" data-v="home" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</button>
+  <button class="tab" type="button" data-v="figures"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Figures</button>
+  <button class="tab" type="button" data-v="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>About</button>
+</div></nav>
+
+</div>
+
+<script type="application/json" id="seed">[{"slug": "ubs-credit-suisse", "url": "https://shueldeal.com/ubs-credit-suisse.html", "title": "The weekend UBS bought Credit Suisse for CHF 3bn", "subtitle": "A 166-year-old bank, sold in four days, and why AT1 bondholders lost before shareholders did.", "date": "2026-12-10", "tag": "Markets & Banking", "cover": "https://images.unsplash.com/photo-1620563092215-0fbc6b55cfc5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwxfHx6dXJpY2h8ZW58MHx8fHwxNzk2OTI0NDk0fDA&ixlib=rb-4.1.0&q=80&w=1080", "kpis": [["CHF 3bn", "price UBS paid, all in shares"], ["−59%", "deal price vs last close"], ["CHF 16bn", "AT1 bonds written to zero"], ["CHF 123bn", "client outflows at CS in 2022"]], "figures": ["CHF 0.76 per Credit Suisse share, against a Friday close of CHF 1.86", "CHF 100bn+ liquidity backstop from the Swiss National Bank", "Deal agreed over one weekend, 19 March 2023"]}, {"slug": "blackrock-gip", "url": "https://shueldeal.com/blackrock-gip.html", "title": "Why BlackRock paid $12.5bn to become an infrastructure landlord", "subtitle": "The world's largest asset manager bought Global Infrastructure Partners. Here is what it tells us about where fees are going.", "date": "2026-12-10", "tag": "Asset Management", "cover": "https://images.unsplash.com/photo-1548337138-e87d889cc369?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwxfHxvZmZzaG9yZSUyMHdpbmQlMjBmYXJtfGVufDB8fHx8MTc5NjkyNDU3Mnww&ixlib=rb-4.1.0&q=80&w=1080", "kpis": [["$12.5bn", "total price for GIP"], ["~$170bn", "infrastructure assets after closing"], ["+40%", "private markets assets"], ["~$750m", "yearly fees added"]], "figures": ["$3bn in cash plus about 12 million BlackRock shares", "300+ infrastructure investments in over 100 countries", "Closed on 1 October 2024"]}, {"slug": "adnoc-covestro", "url": "https://shueldeal.com/adnoc-covestro.html", "title": "ADNOC, Covestro and Brussels' new subsidy test", "subtitle": "The largest Gulf takeover of a listed European company had to pass a rule built for exactly this kind of buyer.", "date": "2026-12-10", "tag": "Politics & Policy", "cover": "https://images.unsplash.com/photo-1786532852011-443cba5dc9fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwzfHxjaGVtaWNhbCUyMHBsYW50fGVufDB8fHx8MTc5NjkyNDYzN3ww&ixlib=rb-4.1.0&q=80&w=1080", "kpis": [["€62", "offer per Covestro share"], ["€14.7bn", "deal value incl. debt"], ["91.3%", "of shares tendered"], ["14 months", "signing to closing"]], "figures": ["€1.17bn fresh capital put into Covestro at closing", "Covestro in 2024: €14.2bn sales, 46 plants, ~17,500 people", "EU cleared it under the Foreign Subsidies Regulation on 14 Nov 2025"]}, {"slug": "ecb-inflation", "url": "https://shueldeal.com/ecb-inflation.html", "title": "How the ECB fought 10.6% inflation, in plain English", "subtitle": "Ten rate hikes in fourteen months. What interest rates actually do, and why it took so long to work.", "date": "2026-12-10", "tag": "Economics 101", "cover": "https://images.unsplash.com/photo-1774112168787-39b113156088?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwzfHxmcmFua2Z1cnQlMjBza3lsaW5lfGVufDB8fHx8MTc5NjkyNDcwMnww&ixlib=rb-4.1.0&q=80&w=1080", "kpis": [["10.6%", "euro area inflation peak"], ["10", "rate hikes in a row"], ["+4.5 pts", "deposit rate rise"], ["4.3%", "inflation by Sep 2023"]], "figures": ["Deposit rate went from −0.5% to 4% in 14 months", "Inflation peaked in October 2022", "The ECB's target is 2%"]}, {"slug": "oil-negative", "url": "https://shueldeal.com/oil-negative.html", "title": "The day oil cost less than nothing", "subtitle": "On 20 April 2020, US crude settled at minus $37.63 a barrel. A Saudi-Russian price war and a pandemic explain how.", "date": "2026-12-10", "tag": "Commodities & FX", "cover": "https://images.unsplash.com/photo-1648369000096-109763c11e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwzfHxvaWwlMjBwdW1wJTIwamFja3xlbnwwfHx8fDE3OTY5MjQ3OTh8MA&ixlib=rb-4.1.0&q=80&w=1080", "kpis": [["−$37.63", "WTI settle, 20 April 2020"], ["−24.6%", "WTI drop on 9 March"], ["9.7m", "barrels a day OPEC+ cut"], ["1 day", "before the contract expired"]], "figures": ["WTI touched −$40.32 during the day", "Worst one-day fall since 1991 on 9 March", "Brent, which settles in cash, never went negative"]}]</script>
+<script>
+{
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const CATS = ["All", "Asset Management", "Markets & Banking", "Politics & Policy", "Economics 101", "Commodities & FX"];
+let posts = [], cat = "All", lastFocus = null;
+const store = { get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch(e){} } };
+
+const fmtDate = (iso) => { const [y,m,d] = iso.split("-").map(Number); return new Date(y, m-1, d).toLocaleDateString("en-GB", { day:"numeric", month:"short", year:"numeric" }); };
+const MOON='<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>', SUN='<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>';
+const isDark=()=>{const t=document.documentElement.dataset.theme;return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches};
+function syncTheme(){const d=isDark();$("themeIco").innerHTML=d?SUN:MOON;$("themeBtn").setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");document.querySelector('meta[name=theme-color]').content=d?"#10140f":"#FAF8F4"}
+$("themeBtn").addEventListener("click",()=>{const n=isDark()?"light":"dark";document.documentElement.dataset.theme=n;store.set("theme",n);syncTheme()});
+syncTheme();
+$("today").textContent = new Date().toLocaleDateString("en-GB", { weekday:"short", day:"numeric", month:"short" });
+
+function renderChips(){
+  $("chips").innerHTML = CATS.map((c) => `<button class="chip" type="button" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c)}</button>`).join("");
+}
+const visible = () => cat === "All" ? posts : posts.filter((p) => p.tag === cat);
+
+function figCard(p, k, i){
+  return `<button class="fig" type="button" data-s="${esc(p.slug)}"><span class="k">${esc(p.tag)}</span><span class="n serif">${esc(k[0])}</span><span class="l">${esc(k[1])}</span><span class="t">${esc(p.title)}</span></button>`;
+}
+function renderHome(){
+  const list = visible();
+  const figs = list.flatMap((p) => p.kpis.slice(0,2).map((k) => [p,k]));
+  $("strip").innerHTML = figs.length ? figs.map(([p,k],i) => figCard(p,k,i)).join("") : "";
+  $("dots").innerHTML = figs.map((_,i) => `<i class="${i===0?"on":""}"></i>`).join("");
+  $("feed").innerHTML = list.length ? list.map((p,i) => `
+    <button class="card${i===0?" lead":""}" type="button" data-s="${esc(p.slug)}">
+      ${p.cover ? `<img src="${esc(p.cover)}" alt="" loading="${i<2?"eager":"lazy"}">` : ""}
+      <div class="k">${esc(p.tag)}</div><h3>${esc(p.title)}</h3><p>${esc(p.subtitle)}</p><div class="d">${esc(fmtDate(p.date))}</div>
+    </button>`).join("") : `<p class="empty">No columns in this category yet. New ones arrive every week.</p>`;
+}
+function renderGrid(){
+  const list = visible();
+  $("grid").innerHTML = list.flatMap((p) => p.kpis.map((k) => figCard(p,k))).join("") || `<p class="empty" style="grid-column:1/-1">No figures here yet.</p>`;
+}
+function render(){ renderChips(); renderHome(); renderGrid(); }
+
+$("strip").addEventListener("scroll", () => {
+  const s = $("strip"), first = s.firstElementChild; if (!first) return;
+  const i = Math.round(s.scrollLeft / (first.offsetWidth + 12));
+  [...$("dots").children].forEach((d,j) => d.classList.toggle("on", j===i));
+}, { passive:true });
+
+document.addEventListener("click", (e) => {
+  const c = e.target.closest(".chip"); if (c){ cat = c.dataset.c; render(); return; }
+  const s = e.target.closest("[data-s]"); if (s){ openPost(s.dataset.s, s); return; }
+  const t = e.target.closest(".tab"); if (t){ location.hash = t.dataset.v === "home" ? "" : t.dataset.v; show(); }
+});
+
+function show(){
+  const h = location.hash.slice(1);
+  const v = (h === "figures" || h === "about") ? h : "home";
+  ["home","figures","about"].forEach((n) => { $("view-"+n).hidden = n !== v; });
+  document.querySelectorAll(".tab").forEach((t) => { if (t.dataset.v === v) t.setAttribute("aria-current","page"); else t.removeAttribute("aria-current"); });
+  $("chips").hidden = v === "about";
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange", show);
+
+function openPost(slug, from){
+  const p = posts.find((x) => x.slug === slug); if (!p) return;
+  lastFocus = from;
+  $("pTag").textContent = p.tag;
+  $("pImg").src = p.cover || ""; $("pImg").hidden = !p.cover;
+  $("pTitle").textContent = p.title; $("pSub").textContent = p.subtitle;
+  $("pK").innerHTML = p.kpis.map((k) => `<div><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join("");
+  $("pF").innerHTML = p.figures.map((f) => `<li>${esc(f)}</li>`).join("");
+  $("pRead").href = p.url; $("pCopy").dataset.url = p.url; $("pCopy").textContent = "Copy link";
+  $("sheet").hidden = false; document.body.style.overflow = "hidden"; $("panel").scrollTop = 0; $("pClose").focus();
+}
+function closePost(){ $("sheet").hidden = true; document.body.style.overflow = ""; lastFocus && lastFocus.focus(); }
+$("pClose").addEventListener("click", closePost);
+$("sheet").addEventListener("click", (e) => { if (e.target === $("sheet")) closePost(); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("sheet").hidden) closePost(); });
+$("pCopy").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText($("pCopy").dataset.url); $("pCopy").textContent = "Copied"; }
+  catch(e){ $("pCopy").textContent = "Long-press “Read” to copy"; }
+});
+
+const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+if (!standalone && store.get("installDismissed") !== "1") $("install").hidden = false;
+$("installX").addEventListener("click", () => { $("install").hidden = true; store.set("installDismissed","1"); });
+
+try { posts = JSON.parse($("seed").textContent); } catch(e){ posts = []; }
+render(); show();
+fetch("../posts.json", { cache:"no-cache" }).then((r) => r.ok ? r.json() : null).then((d) => { if (Array.isArray(d) && d.length){ posts = d; render(); } }).catch(() => {});
+if ("serviceWorker" in navigator && location.protocol === "https:" && !/claude\.ai|claudeusercontent/.test(location.host)) {
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+}
+}
+</script>
+</body>
+</html>
