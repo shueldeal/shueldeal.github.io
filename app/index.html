@@ -36,6 +36,13 @@ a{color:var(--r)}
 @media(min-width:520px){.app{border-inline:1px solid var(--line)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({ appId: "74833e95-b14d-45c9-9aa3-02f26a533b9e", serviceWorkerPath: "/OneSignalSDKWorker.js", serviceWorkerParam: { scope: "/" } });
+  });
+</script>
 </head>
 <body>
 <div class="app">
