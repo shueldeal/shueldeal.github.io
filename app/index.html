@@ -22,8 +22,10 @@
    COLOUR off-white #FAF8F4 ground, cedar #1E4D2B ink for brand, bordeaux #7A1F2B for numbers; night #10140f
    TYPE DM Serif Display for masthead and figures, Inter for everything else
    LAYOUT one 480px column: masthead, chips, figure strip, feed, bottom tab bar; centred on desktop */
-:root{color-scheme:light dark;--bg:light-dark(#FAF8F4,#10140f);--ink:light-dark(#151515,#ecebe6);--mute:light-dark(#5b5b5b,#a8a69e);--line:light-dark(#E4DFD6,#2a2f28);--tile:light-dark(#F0ECE4,#1b211a);--g:light-dark(#1E4D2B,#9fd0a9);--r:light-dark(#7A1F2B,#f08a97);--bar:light-dark(rgba(250,248,244,.92),rgba(16,20,15,.92))}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#FAF8F4;--ink:#151515;--mute:#5b5b5b;--line:#E4DFD6;--tile:#F0ECE4;--g:#1E4D2B;--r:#7A1F2B;--bar:rgba(250,248,244,.92)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#10140f;--ink:#ecebe6;--mute:#a8a69e;--line:#2a2f28;--tile:#1b211a;--g:#9fd0a9;--r:#f08a97;--bar:rgba(16,20,15,.92)}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#10140f;--ink:#ecebe6;--mute:#a8a69e;--line:#2a2f28;--tile:#1b211a;--g:#9fd0a9;--r:#f08a97;--bar:rgba(16,20,15,.92)}
+[hidden]{display:none!important}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,sans-serif;-webkit-text-size-adjust:100%}
 body{overflow-x:clip}
