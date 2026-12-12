@@ -2,7 +2,7 @@
  {
   "slug": "france-greece",
   "url": "https://shueldeal.com/france-greece.html",
-  "title": "How is lending to a country that went bankrupt twice safer than lending to Europe's second biggest economy?",
+  "title": "How is lending to a country that went “bankrupt” twice safer than lending to Europe's second biggest economy?",
   "subtitle": "In 2012 Greece paid around 40% to borrow and wiped out half of what it owed private lenders. Today it borrows more cheaply than France. Here is what that tells you about how markets really work.",
   "date": "2026-12-12",
   "tag": "Economics 101",
@@ -204,25 +204,25 @@
   "kpis": [
    [
     "−$37.63",
-    "WTI settle, 20 April 2020"
+    "US oil price at the close, 20 April 2020"
    ],
    [
     "−24.6%",
-    "WTI drop on 9 March"
+    "US oil price drop on 9 March, worst since 1991"
    ],
    [
     "9.7m",
-    "barrels a day OPEC+ cut"
+    "barrels a day OPEC+ agreed to cut"
    ],
    [
     "1 day",
-    "before the contract expired"
+    "left before the May contract expired"
    ]
   ],
   "figures": [
-   "WTI touched −$40.32 during the day",
-   "Worst one-day fall since 1991 on 9 March",
-   "Brent, which settles in cash, never went negative"
+   "The US oil price touched −$40.32 during the day",
+   "Its worst one-day fall since 1991 came on 9 March",
+   "The global oil price (Brent) never went negative"
   ],
   "read": 2
  }
