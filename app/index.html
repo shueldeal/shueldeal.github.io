@@ -59,6 +59,7 @@ a{color:var(--r)}
 .theme:focus-visible{outline:3px solid var(--r);outline-offset:2px}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
+.catintro{margin:0 0 10px;color:var(--mute);font-size:14px;line-height:1.45}
 .chip{flex:none;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:500;white-space:nowrap}
 .chip[aria-pressed=true]{background:var(--g);border-color:var(--g);color:var(--bg)}
 .chip:focus-visible,.tab:focus-visible,.card:focus-visible,.fig:focus-visible,.btn:focus-visible{outline:3px solid var(--r);outline-offset:2px}
@@ -69,6 +70,7 @@ a{color:var(--r)}
     <div class="mr"><span class="date" id="today"></span><button class="theme" type="button" id="themeBtn" aria-label="Switch to dark mode"><svg viewBox="0 0 24 24" aria-hidden="true" id="themeIco"></svg></button></div>
   </div>
   <nav class="chips" id="chips" aria-label="Categories"></nav>
+  <p class="catintro" id="catIntro" hidden></p>
 </header>
 
 <main id="view-home">
@@ -191,7 +193,13 @@ a{color:var(--r)}
 {
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const CATS = ["All", "Déjà Vu", "Asset Management", "Markets & Banking", "Politics & Policy", "Economics 101", "Commodities & FX", "Made by Lebanese"];
+const CATS = ["All", "Daily News", "Made by Lebanese", "Déjà Vu"];
+const DAILY = ["Asset Management", "Markets & Banking", "Politics & Policy", "Economics 101", "Commodities & FX"];
+const INTRO = {
+  "Daily News": "The deals, markets and policy moves that matter right now, in plain words, with our take.",
+  "Made by Lebanese": "Lebanese founders building something, anywhere in the world, and whether it is a good deal.",
+  "Déjà Vu": "Big financial events from the past, what they taught us, and whether we are seeing them again today."
+};
 let posts = [], cat = "All", lastFocus = null;
 const store = { get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch(e){} } };
 
@@ -205,8 +213,10 @@ $("today").textContent = new Date().toLocaleDateString("en-GB", { weekday:"short
 
 function renderChips(){
   $("chips").innerHTML = CATS.map((c) => `<button class="chip" type="button" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c)}</button>`).join("");
+  const i = $("catIntro"); i.textContent = INTRO[cat] || ""; i.hidden = !INTRO[cat];
 }
-const visible = () => cat === "All" ? posts : posts.filter((p) => p.tag === cat);
+const groupOf = (tag) => DAILY.includes(tag) ? "Daily News" : tag;
+const visible = () => cat === "All" ? posts : posts.filter((p) => groupOf(p.tag) === cat);
 
 function figCard(p, k, i){
   return `<button class="fig" type="button" data-s="${esc(p.slug)}"><span class="k">${esc(p.tag)}</span><span class="n serif">${esc(k[0])}</span><span class="l">${esc(k[1])}</span><span class="t">${esc(p.title)}</span></button>`;
@@ -245,7 +255,7 @@ function show(){
   const v = h === "about" ? h : "home";
   ["home","about"].forEach((n) => { $("view-"+n).hidden = n !== v; });
   document.querySelectorAll(".tab").forEach((t) => { if (t.dataset.v === v) t.setAttribute("aria-current","page"); else t.removeAttribute("aria-current"); });
-  $("chips").hidden = v === "about";
+  $("chips").hidden = v === "about"; $("catIntro").hidden = v === "about" || !INTRO[cat];
   window.scrollTo(0,0);
 }
 window.addEventListener("hashchange", show);
