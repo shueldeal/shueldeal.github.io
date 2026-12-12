@@ -105,25 +105,12 @@ a{color:var(--r)}
     <div><b>Add Shu el Deal? to your home screen</b><span id="installHow">On iPhone: tap Share, then “Add to Home Screen”. On Android: tap ⋮, then “Install app”.</span></div>
     <button type="button" id="installX" aria-label="Dismiss">×</button>
   </div>
-  <section class="sec" aria-labelledby="figH"><h2 id="figH">Key figures</h2></section>
-  <div class="strip" id="strip"></div>
-  <div class="dots" id="dots" aria-hidden="true"></div>
+  <div class="strip" id="strip" hidden></div>
+  <div class="dots" id="dots" aria-hidden="true" hidden></div>
   <section class="sec" aria-labelledby="latH"><h2 id="latH">Latest columns</h2></section>
   <div class="feed" id="feed"></div>
 </main>
 
-<main id="view-figures" hidden>
-<style>
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 16px 16px}
-.grid .fig{flex:none;min-height:140px}
-.grid .fig .n{font-size:clamp(24px,7.5vw,32px);white-space:nowrap}
-.ghead{padding:20px 16px 8px}
-.ghead h2{font-size:28px;line-height:1.1;margin:0;color:var(--g)}
-.ghead p{margin:4px 0 0;color:var(--mute);font-size:15px}
-</style>
-  <div class="ghead"><h2 class="serif">The numbers to remember</h2><p>Every key figure from every column. Tap one to open its story.</p></div>
-  <div class="grid" id="grid"></div>
-</main>
 
 <main id="view-about" hidden>
 <style>
@@ -194,13 +181,12 @@ a{color:var(--r)}
 </style>
 <nav class="tabs" aria-label="Main"><div>
   <button class="tab" type="button" data-v="home" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</button>
-  <button class="tab" type="button" data-v="figures"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Figures</button>
   <button class="tab" type="button" data-v="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>About</button>
 </div></nav>
 
 </div>
 
-<script type="application/json" id="seed">[{"slug": "burger-index", "url": "https://shueldeal.com/burger-index.html", "title": "Not every Lebanese student in Madrid is here to party", "subtitle": "Two Lebanese IE graduates just raised $4m to build a live map of what the world's food apps charge, with a Saudi fund leading the round.", "date": "2026-12-12", "tag": "Made by Lebanese", "cover": "https://images.unsplash.com/photo-1570698473651-b2de99bae12f?w=1080&q=80", "kpis": [["$4m", "seed round, led by Saudi fund Vision Ventures"], ["38", "countries covered, aiming for 53"], ["~40", "people on the team"], ["$1.3m", "earlier round in 2023"]], "figures": ["Founders Wassim Berro and Maurice Karam met as MBA students at IE Business School", "Customers include DoorDash, Glovo, Nestlé, McDonald's, Carrefour and Talabat", "Next: pharmacies, then retail in general"]}, {"slug": "ecb-inflation", "url": "https://shueldeal.com/ecb-inflation.html", "title": "How the ECB fought 10.6% inflation, in plain English", "subtitle": "Ten rate hikes in fourteen months. What interest rates actually do, and why it took so long to work.", "date": "2026-12-10", "tag": "Déjà Vu", "cover": "https://images.unsplash.com/photo-1774112168787-39b113156088?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwzfHxmcmFua2Z1cnQlMjBza3lsaW5lfGVufDB8fHx8MTc5NjkyNDcwMnww&ixlib=rb-4.1.0&q=80&w=1080", "kpis": [["10.6%", "euro area inflation peak"], ["10", "rate hikes in a row"], ["+4.5 pts", "deposit rate rise"], ["4.3%", "inflation by Sep 2023"]], "figures": ["Deposit rate went from −0.5% to 4% in 14 months", "Inflation peaked in October 2022", "The ECB's target is 2%"]}, {"slug": "oil-negative", "url": "https://shueldeal.com/oil-negative.html", "title": "The day oil cost less than nothing", "subtitle": "On 20 April 2020, US crude settled at minus $37.63 a barrel. A Saudi-Russian price war and a pandemic explain how.", "date": "2026-12-10", "tag": "Déjà Vu", "cover": "https://images.unsplash.com/photo-1648369000096-109763c11e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwzfHxvaWwlMjBwdW1wJTIwamFja3xlbnwwfHx8fDE3OTY5MjQ3OTh8MA&ixlib=rb-4.1.0&q=80&w=1080", "kpis": [["−$37.63", "WTI settle, 20 April 2020"], ["−24.6%", "WTI drop on 9 March"], ["9.7m", "barrels a day OPEC+ cut"], ["1 day", "before the contract expired"]], "figures": ["WTI touched −$40.32 during the day", "Worst one-day fall since 1991 on 9 March", "Brent, which settles in cash, never went negative"]}]</script>
+<script type="application/json" id="seed">[{"slug": "haqq", "url": "https://shueldeal.com/haqq.html", "title": "Two Lebanese are teaching AI to think like a lawyer", "subtitle": "Beirut's HAQQ raised $3m, signed a deal in Oman and is now chasing a bigger round. The bet: Arab law needs its own AI, not an American one.", "date": "2026-12-12", "tag": "Made by Lebanese", "cover": "https://images.unsplash.com/photo-1761025398335-46ba282030fd?w=1080&q=80", "kpis": [["$3m", "raised so far, round led by Sowlutions Ventures"], ["8", "investors in that round"], ["15,000+", "clients, company figure"], ["2022", "founded in Beirut"]], "figures": ["Founders Antoine Kanaan (CEO) and lawyer Abbas Kabalan", "Its AI is called Justinian, after the emperor who wrote down Roman law", "Oman partnership signed in February; Series A started in September"]}, {"slug": "burger-index", "url": "https://shueldeal.com/burger-index.html", "title": "Not every Lebanese student in Madrid is here to party", "subtitle": "Two Lebanese IE graduates just raised $4m to build a live map of what the world's food apps charge, with a Saudi fund leading the round.", "date": "2026-12-12", "tag": "Made by Lebanese", "cover": "https://images.unsplash.com/photo-1570698473651-b2de99bae12f?w=1080&q=80", "kpis": [["$4m", "seed round, led by Saudi fund Vision Ventures"], ["38", "countries covered, aiming for 53"], ["~40", "people on the team"], ["$1.3m", "earlier round in 2023"]], "figures": ["Founders Wassim Berro and Maurice Karam met as MBA students at IE Business School", "Customers include DoorDash, Glovo, Nestlé, McDonald's, Carrefour and Talabat", "Next: pharmacies, then retail in general"]}, {"slug": "ecb-inflation", "url": "https://shueldeal.com/ecb-inflation.html", "title": "How the ECB fought 10.6% inflation, in plain English", "subtitle": "Ten rate hikes in fourteen months. What interest rates actually do, and why it took so long to work.", "date": "2026-12-10", "tag": "Déjà Vu", "cover": "https://images.unsplash.com/photo-1774112168787-39b113156088?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwzfHxmcmFua2Z1cnQlMjBza3lsaW5lfGVufDB8fHx8MTc5NjkyNDcwMnww&ixlib=rb-4.1.0&q=80&w=1080", "kpis": [["10.6%", "euro area inflation peak"], ["10", "rate hikes in a row"], ["+4.5 pts", "deposit rate rise"], ["4.3%", "inflation by Sep 2023"]], "figures": ["Deposit rate went from −0.5% to 4% in 14 months", "Inflation peaked in October 2022", "The ECB's target is 2%"]}, {"slug": "oil-negative", "url": "https://shueldeal.com/oil-negative.html", "title": "The day oil cost less than nothing", "subtitle": "On 20 April 2020, US crude settled at minus $37.63 a barrel. A Saudi-Russian price war and a pandemic explain how.", "date": "2026-12-10", "tag": "Déjà Vu", "cover": "https://images.unsplash.com/photo-1648369000096-109763c11e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwzfHxvaWwlMjBwdW1wJTIwamFja3xlbnwwfHx8fDE3OTY5MjQ3OTh8MA&ixlib=rb-4.1.0&q=80&w=1080", "kpis": [["−$37.63", "WTI settle, 20 April 2020"], ["−24.6%", "WTI drop on 9 March"], ["9.7m", "barrels a day OPEC+ cut"], ["1 day", "before the contract expired"]], "figures": ["WTI touched −$40.32 during the day", "Worst one-day fall since 1991 on 9 March", "Brent, which settles in cash, never went negative"]}]</script>
 <script>
 {
 const $ = (id) => document.getElementById(id);
@@ -240,7 +226,7 @@ function renderGrid(){
   const list = visible();
   $("grid").innerHTML = list.flatMap((p) => p.kpis.map((k) => figCard(p,k))).join("") || `<p class="empty" style="grid-column:1/-1">No figures here yet.</p>`;
 }
-function render(){ renderChips(); renderHome(); renderGrid(); }
+function render(){ renderChips(); renderHome(); }
 
 $("strip").addEventListener("scroll", () => {
   const s = $("strip"), first = s.firstElementChild; if (!first) return;
@@ -256,8 +242,8 @@ document.addEventListener("click", (e) => {
 
 function show(){
   const h = location.hash.slice(1);
-  const v = (h === "figures" || h === "about") ? h : "home";
-  ["home","figures","about"].forEach((n) => { $("view-"+n).hidden = n !== v; });
+  const v = h === "about" ? h : "home";
+  ["home","about"].forEach((n) => { $("view-"+n).hidden = n !== v; });
   document.querySelectorAll(".tab").forEach((t) => { if (t.dataset.v === v) t.setAttribute("aria-current","page"); else t.removeAttribute("aria-current"); });
   $("chips").hidden = v === "about";
   window.scrollTo(0,0);
