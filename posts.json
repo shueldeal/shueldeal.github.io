@@ -1,5 +1,37 @@
 [
  {
+  "slug": "haqq",
+  "url": "https://shueldeal.com/haqq.html",
+  "title": "Two Lebanese are teaching AI to think like a lawyer",
+  "subtitle": "Beirut's HAQQ raised $3m, signed a deal in Oman and is now chasing a bigger round. The bet: Arab law needs its own AI, not an American one.",
+  "date": "2026-12-12",
+  "tag": "Made by Lebanese",
+  "cover": "https://images.unsplash.com/photo-1761025398335-46ba282030fd?w=1080&q=80",
+  "kpis": [
+   [
+    "$3m",
+    "raised so far, round led by Sowlutions Ventures"
+   ],
+   [
+    "8",
+    "investors in that round"
+   ],
+   [
+    "15,000+",
+    "clients, company figure"
+   ],
+   [
+    "2022",
+    "founded in Beirut"
+   ]
+  ],
+  "figures": [
+   "Founders Antoine Kanaan (CEO) and lawyer Abbas Kabalan",
+   "Its AI is called Justinian, after the emperor who wrote down Roman law",
+   "Oman partnership signed in February; Series A started in September"
+  ]
+ },
+ {
   "slug": "burger-index",
   "url": "https://shueldeal.com/burger-index.html",
   "title": "Not every Lebanese student in Madrid is here to party",
