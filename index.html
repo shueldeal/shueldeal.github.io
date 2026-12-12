@@ -24,37 +24,16 @@
 </div></header>
 <main class="wrap">
   <h1 class="sechead" id="sechead">Latest columns</h1>
-  <div class="list">
-  <article class="card" data-sec="made-by-lebanese">
-    <a href="burger-index.html"><img src="https://images.unsplash.com/photo-1570698473651-b2de99bae12f?w=1080&q=80" alt="" loading="lazy"></a>
-    <div>
-      <p class="kicker">Made by Lebanese &middot; 12 Dec 2026</p>
-      <h2><a href="burger-index.html">Not every Lebanese student in Madrid is here to party</a></h2>
-      <p>Two Lebanese IE graduates just raised $4m to build a live map of what the world's food apps charge.</p>
-    </div>
-  </article>
-  <article class="card" data-sec="deja-vu">
-    <a href="ecb-inflation.html"><img src="https://images.unsplash.com/photo-1774112168787-39b113156088?crop=entropy&amp;amp;cs=tinysrgb&amp;amp;fit=max&amp;amp;fm=jpg&amp;amp;ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwzfHxmcmFua2Z1cnQlMjBza3lsaW5lfGVufDB8fHx8MTc5NjkyNDcwMnww&amp;amp;ixlib=rb-4.1.0&amp;amp;q=80&amp;amp;w=1080" alt="" loading="lazy"></a>
-    <div>
-      <p class="kicker">Déjà Vu</p>
-      <h2><a href="ecb-inflation.html">How the ECB fought 10.6% inflation, in plain English</a></h2>
-      <p>Ten rate hikes in fourteen months. What interest rates actually do, and why it took so long to work.</p>
-    </div>
-  </article>
-  <article class="card" data-sec="deja-vu">
-    <a href="oil-negative.html"><img src="https://images.unsplash.com/photo-1648369000096-109763c11e8e?crop=entropy&amp;amp;cs=tinysrgb&amp;amp;fit=max&amp;amp;fm=jpg&amp;amp;ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwzfHxvaWwlMjBwdW1wJTIwamFja3xlbnwwfHx8fDE3OTY5MjQ3OTh8MA&amp;amp;ixlib=rb-4.1.0&amp;amp;q=80&amp;amp;w=1080" alt="" loading="lazy"></a>
-    <div>
-      <p class="kicker">Déjà Vu</p>
-      <h2><a href="oil-negative.html">The day oil cost less than nothing</a></h2>
-      <p>On 20 April 2020, US crude settled at minus $37.63 a barrel. A Saudi-Russian price war and a pandemic explain how.</p>
-    </div>
-  </article>
-  </div>
+  <div class="list" id="list"><p class="empty">Loading columns...</p></div>
   <p class="empty" id="empty" hidden>No columns in this section yet.</p>
 </main>
 <script>
+// Homepage cards come from posts.json, the same list the app reads, so site and app always match.
 (function(){
   var names = {"deja-vu":"Déjà Vu","asset-management":"Asset Management","markets-banking":"Markets & Banking","politics-policy":"Politics & Policy","economics-101":"Economics 101","commodities-fx":"Commodities & FX","made-by-lebanese":"Made by Lebanese"};
+  var slugOf = {}; Object.keys(names).forEach(function(k){ slugOf[names[k]] = k; });
+  function esc(t){ return String(t||'').replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function day(d){ var x = new Date(d + 'T12:00:00'); return isNaN(x) ? '' : x.toLocaleDateString('en-GB', {day:'numeric', month:'short', year:'numeric'}); }
   function show(){
     var k = location.hash.slice(1), any = false;
     document.querySelectorAll('.card').forEach(function(c){
@@ -64,7 +43,19 @@
     document.getElementById('empty').hidden = any;
     document.querySelectorAll('nav a').forEach(function(a){ a.classList.toggle('on', a.hash === '#' + k); });
   }
-  window.addEventListener('hashchange', show); show();
+  fetch('posts.json?t=' + Date.now(), {cache:'no-store'}).then(function(r){ return r.json(); }).then(function(posts){
+    posts.sort(function(a, b){ return (b.date || '').localeCompare(a.date || ''); });
+    document.getElementById('list').innerHTML = posts.map(function(p){
+      var href = esc(p.slug) + '.html';
+      return '<article class="card" data-sec="' + (slugOf[p.tag] || '') + '">' +
+        '<a href="' + href + '"><img src="' + esc(p.cover) + '" alt="" loading="lazy"></a><div>' +
+        '<p class="kicker">' + esc(p.tag) + ' &middot; ' + day(p.date) + '</p>' +
+        '<h2><a href="' + href + '">' + esc(p.title) + '</a></h2>' +
+        '<p>' + esc(p.subtitle) + '</p></div></article>';
+    }).join('');
+    show();
+  }).catch(function(){ document.getElementById('list').innerHTML = '<p class="empty">Could not load columns. Please refresh.</p>'; });
+  window.addEventListener('hashchange', show);
 })();
 </script>
 <section class="sub"><div class="wrap">
