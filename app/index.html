@@ -136,12 +136,12 @@ a{color:var(--r)}
 </style>
   <div class="about">
     <h2 class="serif">Shu el Deal<span style="color:var(--r)">?</span></h2>
-    <p>Lebanese for “What’s the deal?”. Every week we pick one deal or market move between Europe and the Middle East and ask exactly that: what happened, why, who wins, who overpaid, and what to watch next.</p>
+    <p>Lebanese for “What’s the deal?”. We pick the deals and market moves between Europe and the Middle East and ask exactly that: what happened, why, who wins, who overpaid, and what to watch next.</p>
     <p>Plain language, a real opinion, key figures you can remember.</p>
-    <a class="btn" href="https://shueldeal.substack.com/subscribe" target="_blank" rel="noopener">Subscribe free by email</a>
+    <button class="btn" type="button" style="width:100%;border:0" onclick="(window.OneSignalDeferred=window.OneSignalDeferred||[]).push(function(O){O.Slidedown.promptPush({force:true})})">Turn on notifications</button>
     <a class="btn ghost" href="https://shueldeal.com" target="_blank" rel="noopener">Open the full site</a>
     <p style="font-size:15px">Questions or tips: <b>hello@shueldeal.com</b></p>
-    <p class="disc">Personal views only. Nothing here is financial advice or a recommendation to buy or sell any security. We don’t hold positions in companies we write about.</p>
+    <p class="disc">Personal views only. Nothing here is financial advice or a recommendation to buy or sell any security. If we ever hold a position in a company we write about, we will say so.</p>
   </div>
 </main>
 
@@ -234,7 +234,7 @@ function renderHome(){
     <button class="card${i===0?" lead":""}" type="button" data-s="${esc(p.slug)}">
       ${p.cover ? `<img src="${esc(p.cover)}" alt="" loading="${i<2?"eager":"lazy"}">` : ""}
       <div class="k">${esc(p.tag)}</div><h3>${esc(p.title)}</h3><p>${esc(p.subtitle)}</p><div class="d">${esc(fmtDate(p.date))}</div>
-    </button>`).join("") : `<p class="empty">No columns in this category yet. New ones arrive every week.</p>`;
+    </button>`).join("") : `<p class="empty">No columns in this category yet. New ones arrive regularly.</p>`;
 }
 function renderGrid(){
   const list = visible();
