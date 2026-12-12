@@ -1,5 +1,71 @@
 [
  {
+  "slug": "le-pen-cac40",
+  "url": "https://shueldeal.com/le-pen-cac40.html",
+  "title": "What a Le Pen win could mean for the CAC 40",
+  "subtitle": "Marine Le Pen leads the polls for April's presidential election. Investors are watching France's borrowing costs more than the candidates.",
+  "date": "2026-12-12",
+  "tag": "Politics & Policy",
+  "cover": "https://images.unsplash.com/photo-1575544333501-4ab6479b5bcc?w=1080&q=80",
+  "read": 2,
+  "kpis": [
+   [
+    "April 2027",
+    "first round of the election"
+   ],
+   [
+    "4.47%",
+    "France's 10-year borrowing cost this week"
+   ],
+   [
+    "1.25%",
+    "extra interest France pays vs Germany"
+   ],
+   [
+    "~15%",
+    "share of CAC 40 sales made in France"
+   ]
+  ],
+  "figures": [
+   "Le Pen is eligible after a July appeal ruling; France's top court rules before April",
+   "CAC 40 was Europe's weakest big index in 2024, 2025 and 2026 (Goldman Sachs)",
+   "Markets are voting on France's budget more than on the candidate"
+  ]
+ },
+ {
+  "slug": "fed-gulf-peg",
+  "url": "https://shueldeal.com/fed-gulf-peg.html",
+  "title": "The Fed raised rates. Riyadh and Abu Dhabi had no choice",
+  "subtitle": "A quarter-point hike in Washington became a quarter-point hike across the Gulf within hours. Here is why, and who pays.",
+  "date": "2026-12-12",
+  "tag": "Politics & Policy",
+  "cover": "https://images.unsplash.com/photo-1784637729389-f24e1d2a8b22?w=1080&q=80",
+  "read": 2,
+  "kpis": [
+   [
+    "4.00 to 4.25%",
+    "new Fed rate range"
+   ],
+   [
+    "4.75%",
+    "Saudi central bank rate"
+   ],
+   [
+    "4.15%",
+    "UAE base rate"
+   ],
+   [
+    "3.75",
+    "riyals per dollar, the peg"
+   ]
+  ],
+  "figures": [
+   "Gulf currencies are pegged to the dollar, so Gulf rates follow the Fed",
+   "Hong Kong, Denmark and (until 2019) Lebanon also pegged their currencies",
+   "Open question: is the peg still the best deal for the next 30 years?"
+  ]
+ },
+ {
   "slug": "haqq",
   "url": "https://shueldeal.com/haqq.html",
   "title": "Two Lebanese are teaching AI to think like a lawyer",
