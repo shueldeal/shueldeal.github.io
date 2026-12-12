@@ -1,5 +1,38 @@
 [
  {
+  "slug": "france-greece",
+  "url": "https://shueldeal.com/france-greece.html",
+  "title": "Greece went bust. France didn't. So why does France pay more to borrow?",
+  "subtitle": "In 2012 Greece paid around 40% to borrow and wiped out half of what it owed private lenders. Today it borrows more cheaply than France. Here is what that tells you about how markets really work.",
+  "date": "2026-12-12",
+  "tag": "Economics 101",
+  "cover": "https://images.unsplash.com/photo-1555993539-1732b0258235?w=1080&q=80",
+  "read": 2,
+  "kpis": [
+   [
+    "~40%",
+    "Greece's 10-year rate, March 2012"
+   ],
+   [
+    "4.50% vs 4.28%",
+    "France vs Greece, Sep 2026"
+   ],
+   [
+    "143.5% vs 117.6%",
+    "Greek vs French debt to GDP"
+   ],
+   [
+    "+1.7% vs -5.1%",
+    "Greek surplus vs French deficit"
+   ]
+  ],
+  "figures": [
+   "Greece defaulted in 2012 and needed three bailouts",
+   "A yield is a bet on your future, not a grade for your past",
+   "Greek debt is shrinking and mostly owed to European institutions; France's is rising"
+  ]
+ },
+ {
   "slug": "le-pen-cac40",
   "url": "https://shueldeal.com/le-pen-cac40.html",
   "title": "What a Le Pen win could mean for the CAC 40",
