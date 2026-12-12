@@ -3,7 +3,7 @@
   "slug": "cedarslink",
   "url": "https://shueldeal.com/cedarslink.html",
   "title": "\"Anyone flying to Beirut?\" Now there's an app for that",
-  "subtitle": "Every Lebanese abroad knows the message. CedarsLink wants to turn it into an app, and pay travellers for their spare kilos.",
+  "subtitle": "Every Lebanese abroad knows the message. A Lebanese expat in Paris built an app that pays travellers for their spare kilos.",
   "date": "2026-12-12",
   "tag": "Made by Lebanese",
   "cover": "https://images.unsplash.com/photo-1757865579170-8d64d9aab467?w=1080&q=80",
@@ -18,8 +18,8 @@
     "checked bag on most MEA economy tickets"
    ],
    [
-    "$0",
-    "to download; senders pay travellers"
+    "Per kilo",
+    "travellers set their own price"
    ],
    [
     "2",
@@ -27,7 +27,7 @@
    ]
   ],
   "figures": [
-   "Travellers get paid for spare luggage space, held until delivery is confirmed",
+   "Built by Khaled, a Lebanese expat in Paris; travellers are ID-verified",
    "Payouts via Whish Money to a +961 number",
    "Rival Wasleh does the same for free"
   ]
