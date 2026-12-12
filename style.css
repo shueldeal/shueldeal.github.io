@@ -55,3 +55,6 @@ footer{padding:24px 0 40px;font:13px/1.55 system-ui,-apple-system,sans-serif;col
 .subnav{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 8px;font:14px/1.4 system-ui,-apple-system,sans-serif}
 .subnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid transparent}
 .subnav a.on,.subnav a:hover{border-color:var(--red)}
+.flow{margin:8px 0 18px;padding:18px 20px;background:#F0ECE4;border-radius:10px;text-align:center}
+.flow p{margin:0;font-size:17px;line-height:1.45}
+.flow .arr{color:#7A1F2B;font-size:24px;line-height:1.2;margin:4px 0}
