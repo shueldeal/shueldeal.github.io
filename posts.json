@@ -1,5 +1,38 @@
 [
  {
+  "slug": "bank-runs",
+  "url": "https://shueldeal.com/bank-runs.html",
+  "title": "Bank runs: from 1930s America to Silicon Valley to Beirut",
+  "subtitle": "A bank only works if we don't all want our money back on the same day. History keeps testing that promise, and Lebanese savers know the result better than anyone.",
+  "date": "2026-12-12",
+  "tag": "Déjà Vu",
+  "cover": "https://images.unsplash.com/photo-1582139329536-e7284fece509?w=1080&q=80",
+  "read": 3,
+  "kpis": [
+   [
+    "9,000+",
+    "US banks failed, 1930 to 1933"
+   ],
+   [
+    "$42bn",
+    "pulled from SVB in one day"
+   ],
+   [
+    "~$70bn",
+    "Lebanon's financial gap"
+   ],
+   [
+    "$100,000",
+    "max cash back per depositor under the plan"
+   ]
+  ],
+  "figures": [
+   "A bank lends out most of your money, so it can't pay everyone at once",
+   "SVB's run happened on phones, in hours, not weeks",
+   "Lebanon still hasn't decided who takes the loss, seven years on"
+  ]
+ },
+ {
   "slug": "dotcom-ai",
   "url": "https://shueldeal.com/dotcom-ai.html",
   "title": "The dot-com party, and why the AI boom is playing the same song",
