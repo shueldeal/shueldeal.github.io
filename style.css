@@ -48,3 +48,4 @@ footer{padding:24px 0 40px;font:13px/1.55 system-ui,-apple-system,sans-serif;col
 }
 .appl{margin:14px 0 0;font:14px system-ui,-apple-system,sans-serif}
 .sub .btn{border:0;cursor:pointer}
+.body figure:first-child img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 75%}
