@@ -63,7 +63,7 @@
       var label = subs[sec] ? 'Daily News &middot; ' + esc(p.tag) : esc(p.tag);
       return '<article class="card" data-sec="' + sec + '">' +
         '<a href="' + href + '"><img src="' + esc(p.cover) + '" alt="" loading="lazy"></a><div>' +
-        '<p class="kicker">' + label + ' &middot; ' + day(p.date) + '</p>' +
+        '<p class="kicker">' + label + ' &middot; ' + day(p.date) + (p.read ? ' &middot; ' + p.read + ' min read' : '') + '</p>' +
         '<h2><a href="' + href + '">' + esc(p.title) + '</a></h2>' +
         '<p>' + esc(p.subtitle) + '</p></div></article>';
     }).join('');

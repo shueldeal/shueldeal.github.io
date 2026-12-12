@@ -29,7 +29,8 @@
    "Free app for regular people on iPhone and Android, with free credits to start",
    "Covers Lebanese labor, civil, commercial, rental and inheritance law, and quotes the article",
    "Every Lebanese family's lawyer cousin may finally get his Sunday lunch back"
-  ]
+  ],
+  "read": 2
  },
  {
   "slug": "burger-index",
@@ -61,7 +62,8 @@
    "Founders Wassim Berro and Maurice Karam met as MBA students at IE Business School",
    "Customers include DoorDash, Glovo, Nestlé, McDonald's, Carrefour and Talabat",
    "Next: pharmacies, then retail in general"
-  ]
+  ],
+  "read": 2
  },
  {
   "slug": "ecb-inflation",
@@ -93,7 +95,8 @@
    "Deposit rate went from −0.5% to 4% in 14 months",
    "Inflation peaked in October 2022",
    "The ECB's target is 2%"
-  ]
+  ],
+  "read": 2
  },
  {
   "slug": "oil-negative",
@@ -125,6 +128,7 @@
    "WTI touched −$40.32 during the day",
    "Worst one-day fall since 1991 on 9 March",
    "Brent, which settles in cash, never went negative"
-  ]
+  ],
+  "read": 2
  }
 ]
