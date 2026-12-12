@@ -1,5 +1,38 @@
 [
  {
+  "slug": "dotcom-ai",
+  "url": "https://shueldeal.com/dotcom-ai.html",
+  "title": "The dot-com party, and why the AI boom is playing the same song",
+  "subtitle": "In 2000, companies borrowed billions to build the internet before people were ready to use it. Today, the tech giants are borrowing billions to build for AI. Same song, different dance?",
+  "date": "2026-12-12",
+  "tag": "Déjà Vu",
+  "cover": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1080&q=80",
+  "read": 2,
+  "kpis": [
+   [
+    "$500bn+",
+    "telecom spend building the internet, 1996 to 2000"
+   ],
+   [
+    "$600bn+",
+    "tech giants' planned AI spend this year"
+   ],
+   [
+    "~$600bn",
+    "borrowed for AI worldwide in 2026"
+   ],
+   [
+    "100 years",
+    "how long Google's owner borrowed for"
+   ]
+  ],
+  "figures": [
+   "The internet won, but many who paid to build it lost",
+   "Today's giants are far more profitable than the dot-com companies",
+   "Open question: will the guests show up before the loans are due?"
+  ]
+ },
+ {
   "slug": "france-greece",
   "url": "https://shueldeal.com/france-greece.html",
   "title": "How is lending to a country that went “bankrupt” twice safer than lending to Europe's second biggest economy?",
