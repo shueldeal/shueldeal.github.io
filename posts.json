@@ -7,12 +7,8 @@
   "date": "2026-12-12",
   "tag": "Economics 101",
   "cover": "https://images.unsplash.com/photo-1555993539-1732b0258235?w=1080&q=80",
-  "read": 2,
+  "read": 3,
   "kpis": [
-   [
-    "~40%",
-    "Greece's 10-year rate, March 2012"
-   ],
    [
     "4.50% vs 4.28%",
     "France vs Greece, Sep 2026"
@@ -29,7 +25,7 @@
   "figures": [
    "Greece defaulted in 2012 and needed three bailouts",
    "A yield is a bet on your future, not a grade for your past",
-   "Greek debt is shrinking and mostly owed to European institutions; France's is rising"
+   "Could Europe bail France out? Too big to fail, and maybe too big to rescue"
   ]
  },
  {
