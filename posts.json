@@ -1,5 +1,37 @@
 [
  {
+  "slug": "burger-index",
+  "url": "https://shueldeal.com/burger-index.html",
+  "title": "Not every Lebanese student in Madrid is here to party",
+  "subtitle": "Two Lebanese IE graduates just raised $4m to build a live map of what the world's food apps charge, with a Saudi fund leading the round.",
+  "date": "2026-12-12",
+  "tag": "Lebanese Start-ups",
+  "cover": "https://images.unsplash.com/photo-1570698473651-b2de99bae12f?w=1080&q=80",
+  "kpis": [
+   [
+    "$4m",
+    "seed round, led by Saudi fund Vision Ventures"
+   ],
+   [
+    "38",
+    "countries covered, aiming for 53"
+   ],
+   [
+    "~40",
+    "people on the team"
+   ],
+   [
+    "$1.3m",
+    "earlier round in 2023"
+   ]
+  ],
+  "figures": [
+   "Founders Wassim Berro and Maurice Karam met as MBA students at IE Business School",
+   "Customers include DoorDash, Glovo, Nestlé, McDonald's, Carrefour and Talabat",
+   "Next: pharmacies, then retail in general"
+  ]
+ },
+ {
   "slug": "ubs-credit-suisse",
   "url": "https://shueldeal.com/ubs-credit-suisse.html",
   "title": "The weekend UBS bought Credit Suisse for CHF 3bn",
