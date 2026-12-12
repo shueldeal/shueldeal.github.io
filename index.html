@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shu el Deal | Deals and markets, explained</title>
 <meta name="description" content="Opinion on deals, markets and the economy from two Lebanese founders in Europe. Not financial advice.">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <link rel="icon" href="app/icons/icon-192.png">
 <link rel="apple-touch-icon" href="app/icons/apple-touch-icon.png">
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
@@ -20,36 +20,50 @@
 <header class="top"><div class="wrap">
   <a class="mark" href="index.html">Shu el Deal<span>?</span></a>
   <p class="tag">Deals and markets, explained by two Lebanese founders in Europe.</p>
-  <nav><a href="index.html#deja-vu">Déjà Vu</a><a href="index.html#asset-management">Asset Management</a><a href="index.html#markets-banking">Markets &amp; Banking</a><a href="index.html#politics-policy">Politics &amp; Policy</a><a href="index.html#economics-101">Economics 101</a><a href="index.html#commodities-fx">Commodities &amp; FX</a><a href="index.html#made-by-lebanese">Made by Lebanese</a></nav>
+  <nav><a href="index.html#daily-news">Daily News</a><a href="index.html#made-by-lebanese">Made by Lebanese</a><a href="index.html#deja-vu">Déjà Vu</a></nav>
 </div></header>
 <main class="wrap">
   <h1 class="sechead" id="sechead">Latest columns</h1>
+  <p class="secintro" id="secintro" hidden></p>
+  <div class="subnav" id="subnav" hidden></div>
   <div class="list" id="list"><p class="empty">Loading columns...</p></div>
   <p class="empty" id="empty" hidden>No columns in this section yet.</p>
 </main>
 <script>
 // Homepage cards come from posts.json, the same list the app reads, so site and app always match.
 (function(){
-  var names = {"deja-vu":"Déjà Vu","asset-management":"Asset Management","markets-banking":"Markets & Banking","politics-policy":"Politics & Policy","economics-101":"Economics 101","commodities-fx":"Commodities & FX","made-by-lebanese":"Made by Lebanese"};
-  var slugOf = {}; Object.keys(names).forEach(function(k){ slugOf[names[k]] = k; });
+  var subs = {"asset-management":"Asset Management","markets-banking":"Markets & Banking","politics-policy":"Politics & Policy","economics-101":"Economics 101","commodities-fx":"Commodities & FX"};
+  var groups = {
+    "daily-news": {name:"Daily News", intro:"The deals, markets and policy moves that matter right now, explained in plain words, with our honest take on each. Sorted into five topics."},
+    "made-by-lebanese": {name:"Made by Lebanese", intro:"Lebanese founders and companies building something, in Lebanon or anywhere in the world. Who they are, what they raised, and whether it is a good deal."},
+    "deja-vu": {name:"Déjà Vu", intro:"Big financial events from the past, explained simply: what happened, what it taught us, and whether we are seeing the same thing happen again today. Think the dot-com bubble and today's AI boom."}
+  };
+  var tagToSlug = {"Made by Lebanese":"made-by-lebanese","Déjà Vu":"deja-vu"};
+  Object.keys(subs).forEach(function(k){ tagToSlug[subs[k]] = k; });
+  function groupOf(sec){ return subs[sec] ? "daily-news" : sec; }
   function esc(t){ return String(t||'').replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function day(d){ var x = new Date(d + 'T12:00:00'); return isNaN(x) ? '' : x.toLocaleDateString('en-GB', {day:'numeric', month:'short', year:'numeric'}); }
   function show(){
-    var k = location.hash.slice(1), any = false;
+    var k = location.hash.slice(1), g = groups[k] ? k : (subs[k] ? "daily-news" : ""), any = false;
     document.querySelectorAll('.card').forEach(function(c){
-      var on = !names[k] || c.dataset.sec === k; c.hidden = !on; if (on) any = true;
+      var sec = c.dataset.sec, on = !g || (subs[k] ? sec === k : groupOf(sec) === g);
+      c.hidden = !on; if (on) any = true;
     });
-    document.getElementById('sechead').textContent = names[k] || 'Latest columns';
+    document.getElementById('sechead').textContent = g ? groups[g].name + (subs[k] ? ' · ' + subs[k] : '') : 'Latest columns';
+    var intro = document.getElementById('secintro'); intro.hidden = !g; intro.textContent = g ? groups[g].intro : '';
+    var sn = document.getElementById('subnav'); sn.hidden = g !== "daily-news";
+    sn.innerHTML = '<a href="#daily-news"' + (k === 'daily-news' ? ' class="on"' : '') + '>All</a>' + Object.keys(subs).map(function(s){ return '<a href="#' + s + '"' + (k === s ? ' class="on"' : '') + '>' + esc(subs[s]) + '</a>'; }).join('');
     document.getElementById('empty').hidden = any;
-    document.querySelectorAll('nav a').forEach(function(a){ a.classList.toggle('on', a.hash === '#' + k); });
+    document.querySelectorAll('header nav a').forEach(function(a){ a.classList.toggle('on', a.hash === '#' + g); });
   }
   fetch('posts.json?t=' + Date.now(), {cache:'no-store'}).then(function(r){ return r.json(); }).then(function(posts){
     posts.sort(function(a, b){ return (b.date || '').localeCompare(a.date || ''); });
     document.getElementById('list').innerHTML = posts.map(function(p){
-      var href = esc(p.slug) + '.html';
-      return '<article class="card" data-sec="' + (slugOf[p.tag] || '') + '">' +
+      var href = esc(p.slug) + '.html', sec = tagToSlug[p.tag] || '';
+      var label = subs[sec] ? 'Daily News &middot; ' + esc(p.tag) : esc(p.tag);
+      return '<article class="card" data-sec="' + sec + '">' +
         '<a href="' + href + '"><img src="' + esc(p.cover) + '" alt="" loading="lazy"></a><div>' +
-        '<p class="kicker">' + esc(p.tag) + ' &middot; ' + day(p.date) + '</p>' +
+        '<p class="kicker">' + label + ' &middot; ' + day(p.date) + '</p>' +
         '<h2><a href="' + href + '">' + esc(p.title) + '</a></h2>' +
         '<p>' + esc(p.subtitle) + '</p></div></article>';
     }).join('');

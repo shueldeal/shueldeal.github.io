@@ -50,3 +50,8 @@ footer{padding:24px 0 40px;font:13px/1.55 system-ui,-apple-system,sans-serif;col
 .sub .btn{border:0;cursor:pointer}
 .body figure:first-child img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 75%}
 [hidden]{display:none!important}
+
+.secintro{max-width:640px;color:var(--mute);font-size:17px;line-height:1.5;margin:0 0 12px}
+.subnav{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 8px;font:14px/1.4 system-ui,-apple-system,sans-serif}
+.subnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid transparent}
+.subnav a.on,.subnav a:hover{border-color:var(--red)}
