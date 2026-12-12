@@ -1,5 +1,38 @@
 [
  {
+  "slug": "wasleh",
+  "url": "https://shueldeal.com/wasleh.html",
+  "title": "\"Anyone flying to Beirut?\" Now there's an app for that",
+  "subtitle": "Every Lebanese abroad knows the message. A new app from Barcelona wants to replace the family group chat with something a bit more organised.",
+  "date": "2026-12-12",
+  "tag": "Made by Lebanese",
+  "cover": "https://images.unsplash.com/photo-1757865579170-8d64d9aab467?w=1080&q=80",
+  "read": 2,
+  "kpis": [
+   [
+    "2026",
+    "founded, in Barcelona"
+   ],
+   [
+    "4",
+    "countries linked to Lebanon so far"
+   ],
+   [
+    "$0",
+    "to use, for travellers and senders"
+   ],
+   [
+    "100+",
+    "visitors in the first 24 hours"
+   ]
+  ],
+  "figures": [
+   "Turns the diaspora 'anyone flying to Beirut?' group chat into an app",
+   "MEA economy tickets usually include 23kg checked plus a cabin bag",
+   "Open question: can it stay free and still become a business?"
+  ]
+ },
+ {
   "slug": "bank-runs",
   "url": "https://shueldeal.com/bank-runs.html",
   "title": "Bank runs: from 1930s America to Silicon Valley to Beirut",
