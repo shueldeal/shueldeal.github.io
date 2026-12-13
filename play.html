@@ -93,12 +93,13 @@
 var store={get:function(k){try{return JSON.parse(localStorage.getItem('sd_'+k))}catch(e){return null}},set:function(k,v){try{localStorage.setItem('sd_'+k,JSON.stringify(v))}catch(e){}}};
 function today(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 function dayNum(){var d=new Date();return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2026,11,13))/864e5)}
-function pick(arr){var n=dayNum();return arr[((n%arr.length)+arr.length)%arr.length]}
+function pick(arr){var n=new Date().getDate()-1;return arr[n%arr.length]}
 function share(text,btn){if(navigator.share){navigator.share({text:text}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(text).then(function(){btn.textContent='Copied!'})}}
 function el(h){var d=document.createElement('div');d.innerHTML=h;return d}
 
+fetch('games.json?k='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(G){
+var CO=G.co,WHO=G.who,FAKE=G.fake;
 // HIGHER OR LOWER
-var CO=[["Amazon",717],["Walmart",713],["Saudi Aramco",446],["Apple",416],["Alphabet (Google)",403],["Volkswagen",363],["Toyota",336],["ExxonMobil",332],["Microsoft",282],["JPMorgan Chase",280],["Costco",275],["Shell",274],["Samsung Electronics",235],["Nvidia",216],["Meta (Facebook)",201],["BP",193],["Bank of America",192],["Ford",187],["General Motors",185],["TotalEnergies",182],["Stellantis",173],["Home Depot",165],["BMW",151]];
 var hl=document.getElementById('hl'),a,b,streak=0,best=store.get('hlbest')||0;
 function rnd(x){var c;do{c=CO[Math.floor(Math.random()*CO.length)]}while(x&&(c===x||c[1]===x[1]));return c}
 function hlRound(){
@@ -119,18 +120,8 @@ function hlRound(){
 a=rnd();b=rnd(a);hlRound();
 
 // NAME THAT COMPANY
-var WHO=[
- {a:"Nokia",o:["Nokia","Ericsson","Philips","Siemens"],c:["Founded in 1865.","It started as a paper mill.","Later it made rubber boots and car tyres.","It once sold more mobile phones than anyone in the world."]},
- {a:"Middle East Airlines (MEA)",o:["Middle East Airlines (MEA)","Emirates","Royal Jordanian","Qatar Airways"],c:["Founded in 1945 in Beirut.","It kept flying through most of Lebanon's civil war.","Almost all of it is owned by Lebanon's central bank.","There is a cedar on its tail."]},
- {a:"Nintendo",o:["Nintendo","Sony","Sega","Toyota"],c:["Founded in 1889 in Kyoto, Japan.","Its first product was playing cards.","In the 1960s it even tried running a taxi company.","Its most famous character is a plumber."]},
- {a:"IKEA",o:["IKEA","H&M","Volvo","Spotify"],c:["Founded in 1943.","Its founder was 17 years old.","Its name is made from the founder's initials, his farm and his village.","You build its products yourself."]},
- {a:"Saudi Aramco",o:["Saudi Aramco","ADNOC","Shell","ExxonMobil"],c:["It began in 1933 as a deal with an American oil company.","The government bought it out bit by bit and owned it fully by 1980.","Its 2019 stock market debut raised a record $25.6bn.","It is the biggest oil producer in the world."]},
- {a:"Amazon",o:["Amazon","eBay","Alibaba","Walmart"],c:["Founded in 1994 in a garage near Seattle.","Its first name was Cadabra.","It started by selling only books.","Last year it had bigger sales than any other company on Earth."]},
- {a:"Samsung",o:["Samsung","LG","Hyundai","Sony"],c:["Founded in 1938 in Korea.","It started by selling dried fish, vegetables and noodles.","Its name means \"three stars\".","Today it makes more smartphones than almost anyone."]},
- {a:"Apple",o:["Apple","Microsoft","IBM","HP"],c:["Founded in 1976 in California.","Its first computer sold for $666.66.","Its logo used to be rainbow coloured.","It sells the iPhone."]}
-];
 var who=document.getElementById('who'),W=pick(WHO),wk='who'+today(),ws=store.get(wk)||{n:1,done:false,win:false};
-function shuffle(o){var s=dayNum()*7+3;return o.slice().sort(function(x,y){return ((x.length*s)%11)-((y.length*s)%11)})}
+function shuffle(o){var k=(new Date().getDate()*5+2)%o.length;return o.slice(k).concat(o.slice(0,k))}
 var opts=shuffle(W.o);
 function whoDraw(){
   var h='<ol class="clues">';for(var i=0;i<ws.n;i++)h+='<li>'+W.c[i]+'</li>';h+='</ol>';
@@ -145,16 +136,7 @@ function whoDraw(){
 whoDraw();
 
 // SPOT THE FAKE
-var FAKE=[
- [["Diners Club, the first card you could pay with in many different shops, launched in 1950.",1],["Coca-Cola once owned a Hollywood film studio, Columbia Pictures.",1],["Euro coins and notes first appeared in shops in 1995.",0,"Euro cash arrived on 1 January 2002. The euro itself started in 1999, but only on screens."]],
- [["Nokia started out as a paper mill.",1],["Apple's very first product was the iPod.",0,"Apple started in 1976 with a computer, the Apple I. The iPod came 25 years later."],["Samsung started out selling dried fish and noodles.",1]],
- [["Switzerland uses the euro.",0,"Switzerland has always kept its own currency, the Swiss franc."],["Zimbabwe once printed a 100 trillion dollar note.",1],["For about 25 years, Lebanon's official rate was 1,507.5 lira to the dollar.",1]],
- [["Amazon started by selling only books.",1],["Nintendo started by making playing cards.",1],["Google was started in a garage in Seattle.",0,"Google's first garage was in Menlo Park, California. The Seattle garage story belongs to Amazon."]],
- [["The New York Stock Exchange opened in 1950.",0,"Its story starts in 1792, when 24 traders signed an agreement under a tree on Wall Street."],["The US central bank, the Fed, was created in 1913.",1],["The board game Monopoly was first designed to show what is wrong with greedy landlords.",1]],
- [["Saudi Aramco's shares trade in New York.",0,"Aramco listed in Riyadh in 2019, on the Saudi stock exchange, not in New York."],["IKEA's founder started the company at 17.",1],["One of the world's oldest companies is a Japanese temple builder founded in 578.",1]],
- [["Toyota began as a maker of weaving looms.",1],["The Dutch tulip craze peaked in 1637.",1],["Bitcoin's creator, Satoshi Nakamoto, is a well-known Japanese banker.",0,"Nobody knows for sure who Satoshi Nakamoto is. The name is a pseudonym."]]
-];
-var fk=document.getElementById('fake'),F=pick(FAKE),fkk='fake'+today(),fs=store.get(fkk);
+var fk=document.getElementById('fake'),F=shuffle(pick(FAKE)),fkk='fake'+today(),fs=store.get(fkk);
 function fakeDraw(){
   var h='<div class="row" style="flex-direction:column">';
   F.forEach(function(f,i){var cls='';if(fs!==null){if(f[1]===0)cls=' ok';else if(i===fs)cls=' no'}h+='<button class="gb'+cls+'" style="text-align:left" data-i="'+i+'" '+(fs!==null?'disabled':'')+'>'+f[0]+'</button>'});
@@ -165,6 +147,7 @@ function fakeDraw(){
   var s=document.getElementById('fkshare');if(s)s.onclick=function(){share('Shueldeal Spot the fake, '+today()+': '+(F[fs][1]===0?'spotted it':'got fooled')+'. https://shueldeal.com/play.html',this)};
 }
 fakeDraw();
+}).catch(function(){['hl','who','fake'].forEach(function(id){document.getElementById(id).innerHTML='<p class="msg">Could not load the game. Please refresh.</p>'})});
 
 // PORTFOLIO WEEK
 var A=[["us","US shares"],["gold","Gold"],["btc","Bitcoin"],["cash","Cash"]];
