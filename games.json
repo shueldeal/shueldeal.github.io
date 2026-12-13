@@ -1133,21 +1133,34 @@
   {
    "a": "Goldman Sachs",
    "c": [
-    "#7399C6"
+    [
+     "#7399C6",
+     75
+    ],
+    [
+     "#FFFFFF",
+     25
+    ]
    ],
    "h": "An American investment bank",
    "o": [
     "Goldman Sachs",
-    "Barclays",
-    "Deutsche Bank",
+    "Morgan Stanley",
+    "JPMorgan",
     "Citi"
    ]
   },
   {
    "a": "Coca-Cola",
    "c": [
-    "#F40009",
-    "#FFFFFF"
+    [
+     "#F40009",
+     70
+    ],
+    [
+     "#FFFFFF",
+     30
+    ]
    ],
    "h": "A drink invented in Atlanta",
    "o": [
@@ -1160,24 +1173,40 @@
   {
    "a": "IKEA",
    "c": [
-    "#0058A3",
-    "#FFDA1A"
+    [
+     "#0058A3",
+     60
+    ],
+    [
+     "#FFDB00",
+     40
+    ]
    ],
-   "h": "A Swedish store",
+   "h": "A Swedish furniture store",
    "o": [
     "IKEA",
-    "Ryanair",
-    "Lidl",
-    "Volvo"
+    "H&M",
+    "Jysk",
+    "Zara"
    ]
   },
   {
    "a": "Starbucks",
    "c": [
-    "#00704A",
-    "#FFFFFF"
+    [
+     "#00704A",
+     60
+    ],
+    [
+     "#FFFFFF",
+     30
+    ],
+    [
+     "#000000",
+     10
+    ]
    ],
-   "h": "A coffee chain",
+   "h": "A coffee chain from Seattle",
    "o": [
     "Starbucks",
     "Costa Coffee",
@@ -1188,10 +1217,16 @@
   {
    "a": "McDonald's",
    "c": [
-    "#DA291C",
-    "#FFC72C"
+    [
+     "#DA291C",
+     60
+    ],
+    [
+     "#FFC72C",
+     40
+    ]
    ],
-   "h": "Fast food",
+   "h": "The world's biggest burger chain",
    "o": [
     "McDonald's",
     "Burger King",
@@ -1202,10 +1237,16 @@
   {
    "a": "Spotify",
    "c": [
-    "#1DB954",
-    "#191414"
+    [
+     "#191414",
+     55
+    ],
+    [
+     "#1DB954",
+     45
+    ]
    ],
-   "h": "A music app",
+   "h": "A music app from Sweden",
    "o": [
     "Spotify",
     "Anghami",
@@ -1216,10 +1257,16 @@
   {
    "a": "Netflix",
    "c": [
-    "#E50914",
-    "#000000"
+    [
+     "#141414",
+     60
+    ],
+    [
+     "#E50914",
+     40
+    ]
    ],
-   "h": "Films and series",
+   "h": "Started by mailing DVDs",
    "o": [
     "Netflix",
     "YouTube",
@@ -1230,38 +1277,66 @@
   {
    "a": "Amazon",
    "c": [
-    "#FF9900",
-    "#232F3E"
+    [
+     "#232F3E",
+     55
+    ],
+    [
+     "#FF9900",
+     30
+    ],
+    [
+     "#FFFFFF",
+     15
+    ]
    ],
-   "h": "An online shop",
+   "h": "Started by selling books online",
    "o": [
     "Amazon",
     "eBay",
-    "Alibaba",
-    "Etsy"
+    "Walmart",
+    "Shein"
    ]
   },
   {
    "a": "Google",
    "c": [
-    "#4285F4",
-    "#EA4335",
-    "#FBBC05",
-    "#34A853"
+    [
+     "#4285F4",
+     25
+    ],
+    [
+     "#EA4335",
+     25
+    ],
+    [
+     "#FBBC05",
+     25
+    ],
+    [
+     "#34A853",
+     25
+    ]
    ],
    "h": "A search engine",
    "o": [
     "Google",
-    "Microsoft",
-    "eBay",
-    "Slack"
+    "Yahoo",
+    "Bing",
+    "DuckDuckGo"
    ]
   },
   {
    "a": "Shell",
    "c": [
-    "#FFD500",
-    "#DD1D21"
+    [
+     "#FFD500",
+     60
+    ],
+    [
+     "#DD1D21",
+     40
+    ]
    ],
    "h": "An oil company",
    "o": [
@@ -1274,8 +1349,18 @@
   {
    "a": "BP",
    "c": [
-    "#009B3A",
-    "#FFE600"
+    [
+     "#007F00",
+     45
+    ],
+    [
+     "#99CC00",
+     30
+    ],
+    [
+     "#FFE600",
+     25
+    ]
    ],
    "h": "A British oil company",
    "o": [
@@ -1288,10 +1373,16 @@
   {
    "a": "DHL",
    "c": [
-    "#FFCC00",
-    "#D40511"
+    [
+     "#FFCC00",
+     70
+    ],
+    [
+     "#D40511",
+     30
+    ]
    ],
-   "h": "Parcels and delivery",
+   "h": "Parcels and delivery, from Germany",
    "o": [
     "DHL",
     "UPS",
@@ -1302,10 +1393,16 @@
   {
    "a": "UPS",
    "c": [
-    "#351C15",
-    "#FFB500"
+    [
+     "#351C15",
+     65
+    ],
+    [
+     "#FFB500",
+     35
+    ]
    ],
-   "h": "Parcels and delivery",
+   "h": "Parcels and delivery, from the US",
    "o": [
     "UPS",
     "DHL",
@@ -1316,7 +1413,14 @@
   {
    "a": "Barclays",
    "c": [
-    "#00AEEF"
+    [
+     "#00AEEF",
+     60
+    ],
+    [
+     "#00395D",
+     40
+    ]
    ],
    "h": "A British bank",
    "o": [
@@ -1329,8 +1433,18 @@
   {
    "a": "HSBC",
    "c": [
-    "#DB0011",
-    "#FFFFFF"
+    [
+     "#DB0011",
+     45
+    ],
+    [
+     "#FFFFFF",
+     40
+    ],
+    [
+     "#000000",
+     15
+    ]
    ],
    "h": "A bank born in Hong Kong",
    "o": [
@@ -1343,7 +1457,14 @@
   {
    "a": "Santander",
    "c": [
-    "#EC0000"
+    [
+     "#EC0000",
+     75
+    ],
+    [
+     "#FFFFFF",
+     25
+    ]
    ],
    "h": "A Spanish bank",
    "o": [
@@ -1356,20 +1477,38 @@
   {
    "a": "ING",
    "c": [
-    "#FF6200"
+    [
+     "#FF6200",
+     55
+    ],
+    [
+     "#000066",
+     30
+    ],
+    [
+     "#FFFFFF",
+     15
+    ]
    ],
    "h": "A Dutch bank",
    "o": [
     "ING",
     "ABN AMRO",
-    "Rabobank",
-    "BNP Paribas"
+    "BNP Paribas",
+    "Société Générale"
    ]
   },
   {
    "a": "Tiffany & Co.",
    "c": [
-    "#0ABAB5"
+    [
+     "#81D8D0",
+     75
+    ],
+    [
+     "#FFFFFF",
+     25
+    ]
    ],
    "h": "A New York jeweller",
    "o": [
@@ -1382,7 +1521,14 @@
   {
    "a": "Hermès",
    "c": [
-    "#F37021"
+    [
+     "#F37021",
+     75
+    ],
+    [
+     "#5C3A21",
+     25
+    ]
    ],
    "h": "A French luxury house",
    "o": [
@@ -1395,13 +1541,23 @@
   {
    "a": "Heineken",
    "c": [
-    "#008200",
-    "#E1001A"
+    [
+     "#008200",
+     65
+    ],
+    [
+     "#FFFFFF",
+     25
+    ],
+    [
+     "#E1001A",
+     10
+    ]
    ],
    "h": "A Dutch beer",
    "o": [
     "Heineken",
-    "Carlsberg",
+    "Corona",
     "Stella Artois",
     "Almaza"
    ]
@@ -1409,38 +1565,64 @@
   {
    "a": "Visa",
    "c": [
-    "#1A1F71",
-    "#F7B600"
+    [
+     "#1A1F71",
+     65
+    ],
+    [
+     "#F7B600",
+     20
+    ],
+    [
+     "#FFFFFF",
+     15
+    ]
    ],
    "h": "You pay with it",
    "o": [
     "Visa",
     "Mastercard",
-    "American Express",
-    "PayPal"
+    "Revolut",
+    "Klarna"
    ]
   },
   {
    "a": "Mastercard",
    "c": [
-    "#EB001B",
-    "#F79E1B"
+    [
+     "#EB001B",
+     40
+    ],
+    [
+     "#FF5F00",
+     20
+    ],
+    [
+     "#F79E1B",
+     40
+    ]
    ],
    "h": "You pay with it",
    "o": [
     "Mastercard",
     "Visa",
-    "American Express",
-    "PayPal"
+    "Revolut",
+    "Klarna"
    ]
   },
   {
    "a": "easyJet",
    "c": [
-    "#FF6600",
-    "#FFFFFF"
+    [
+     "#FF6600",
+     70
+    ],
+    [
+     "#FFFFFF",
+     30
+    ]
    ],
-   "h": "A budget airline",
+   "h": "A British budget airline",
    "o": [
     "easyJet",
     "Ryanair",
@@ -1451,22 +1633,38 @@
   {
    "a": "Ryanair",
    "c": [
-    "#073590",
-    "#F1C933"
+    [
+     "#073590",
+     65
+    ],
+    [
+     "#F1C933",
+     35
+    ]
    ],
-   "h": "A budget airline",
+   "h": "An Irish budget airline",
    "o": [
     "Ryanair",
     "easyJet",
     "Wizz Air",
-    "Lufthansa"
+    "Norwegian"
    ]
   },
   {
    "a": "Lego",
    "c": [
-    "#E3000B",
-    "#FFED00"
+    [
+     "#E3000B",
+     55
+    ],
+    [
+     "#FFED00",
+     30
+    ],
+    [
+     "#000000",
+     15
+    ]
    ],
    "h": "Toys from Denmark",
    "o": [
@@ -1479,22 +1677,62 @@
   {
    "a": "LinkedIn",
    "c": [
-    "#0A66C2",
-    "#FFFFFF"
+    [
+     "#0A66C2",
+     60
+    ],
+    [
+     "#FFFFFF",
+     30
+    ],
+    [
+     "#000000",
+     10
+    ]
    ],
    "h": "Where you post about your new job",
    "o": [
     "LinkedIn",
+    "Glassdoor",
+    "Xing",
+    "Monster"
+   ]
+  },
+  {
+   "a": "Facebook",
+   "c": [
+    [
+     "#1877F2",
+     70
+    ],
+    [
+     "#FFFFFF",
+     30
+    ]
+   ],
+   "h": "A social network started in a Harvard dorm room",
+   "o": [
     "Facebook",
-    "Twitter",
-    "Zoom"
+    "Snapchat",
+    "TikTok",
+    "Pinterest"
    ]
   },
   {
    "a": "WhatsApp",
    "c": [
-    "#25D366",
-    "#FFFFFF"
+    [
+     "#25D366",
+     50
+    ],
+    [
+     "#075E54",
+     25
+    ],
+    [
+     "#FFFFFF",
+     25
+    ]
    ],
    "h": "A messaging app",
    "o": [
@@ -1507,7 +1745,14 @@
   {
    "a": "Deutsche Telekom",
    "c": [
-    "#E20074"
+    [
+     "#E20074",
+     70
+    ],
+    [
+     "#FFFFFF",
+     30
+    ]
    ],
    "h": "A German phone company",
    "o": [
@@ -1520,8 +1765,14 @@
   {
    "a": "Orange",
    "c": [
-    "#FF7900",
-    "#000000"
+    [
+     "#FF7900",
+     65
+    ],
+    [
+     "#000000",
+     35
+    ]
    ],
    "h": "A French phone company",
    "o": [
@@ -1534,8 +1785,14 @@
   {
    "a": "Vodafone",
    "c": [
-    "#E60000",
-    "#FFFFFF"
+    [
+     "#E60000",
+     65
+    ],
+    [
+     "#FFFFFF",
+     35
+    ]
    ],
    "h": "A British phone company",
    "o": [
@@ -1548,10 +1805,16 @@
   {
    "a": "Milka",
    "c": [
-    "#7D69AC",
-    "#FFFFFF"
+    [
+     "#7D69AC",
+     70
+    ],
+    [
+     "#FFFFFF",
+     30
+    ]
    ],
-   "h": "Chocolate",
+   "h": "A chocolate first made in Switzerland",
    "o": [
     "Milka",
     "Cadbury",
