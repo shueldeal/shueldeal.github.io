@@ -1,609 +1,5 @@
 {
  "month": "2026-12",
- "co": [
-  [
-   "Amazon",
-   717,
-   "Online shopping and cloud computing"
-  ],
-  [
-   "Walmart",
-   713,
-   "America's biggest supermarket chain"
-  ],
-  [
-   "Saudi Aramco",
-   446,
-   "Saudi Arabia's state oil company"
-  ],
-  [
-   "Apple",
-   416,
-   "Makes the iPhone, Mac and AirPods"
-  ],
-  [
-   "Alphabet (Google)",
-   403,
-   "Google search, YouTube and Android"
-  ],
-  [
-   "Berkshire Hathaway",
-   371,
-   "Warren Buffett's investment company"
-  ],
-  [
-   "Volkswagen",
-   363,
-   "German carmaker, also owns Audi and Porsche"
-  ],
-  [
-   "Toyota",
-   336,
-   "Japanese carmaker behind the Corolla"
-  ],
-  [
-   "ExxonMobil",
-   332,
-   "America's biggest oil company"
-  ],
-  [
-   "Foxconn",
-   260,
-   "Taiwanese factory giant that assembles iPhones"
-  ],
-  [
-   "Microsoft",
-   282,
-   "Windows, Office and Xbox"
-  ],
-  [
-   "JPMorgan Chase",
-   280,
-   "America's biggest bank"
-  ],
-  [
-   "Costco",
-   275,
-   "Members-only warehouse supermarkets"
-  ],
-  [
-   "Shell",
-   274,
-   "British oil and gas company"
-  ],
-  [
-   "Samsung Electronics",
-   235,
-   "Korean maker of phones, TVs and chips"
-  ],
-  [
-   "Nvidia",
-   216,
-   "Makes the chips that power AI"
-  ],
-  [
-   "Meta (Facebook)",
-   201,
-   "Facebook, Instagram and WhatsApp"
-  ],
-  [
-   "BP",
-   193,
-   "British oil company"
-  ],
-  [
-   "Bank of America",
-   192,
-   "One of America's biggest banks"
-  ],
-  [
-   "Chevron",
-   189,
-   "American oil company"
-  ],
-  [
-   "Ford",
-   187,
-   "American carmaker behind the Mustang"
-  ],
-  [
-   "General Motors",
-   185,
-   "American carmaker behind Chevrolet and Cadillac"
-  ],
-  [
-   "TotalEnergies",
-   182,
-   "French oil and gas company"
-  ],
-  [
-   "Stellantis",
-   173,
-   "Owns Peugeot, Fiat, Jeep and Citroën"
-  ],
-  [
-   "Citigroup",
-   168,
-   "Global American bank"
-  ],
-  [
-   "Home Depot",
-   165,
-   "American DIY and home store chain"
-  ],
-  [
-   "BMW",
-   151,
-   "German carmaker, also owns Mini and Rolls-Royce"
-  ]
- ],
- "who": [
-  {
-   "a": "Nokia",
-   "o": [
-    "Nokia",
-    "Ericsson",
-    "Philips",
-    "Siemens"
-   ],
-   "c": [
-    "Founded in 1865.",
-    "It started as a paper mill.",
-    "Later it made rubber boots and car tyres.",
-    "It once sold more mobile phones than anyone in the world."
-   ]
-  },
-  {
-   "a": "Middle East Airlines (MEA)",
-   "o": [
-    "Middle East Airlines (MEA)",
-    "Emirates",
-    "Royal Jordanian",
-    "Qatar Airways"
-   ],
-   "c": [
-    "Founded in 1945 in Beirut.",
-    "It kept flying through most of Lebanon's civil war.",
-    "Almost all of it is owned by Lebanon's central bank.",
-    "There is a cedar on its tail."
-   ]
-  },
-  {
-   "a": "Nintendo",
-   "o": [
-    "Nintendo",
-    "Sony",
-    "Sega",
-    "Toyota"
-   ],
-   "c": [
-    "Founded in 1889 in Kyoto, Japan.",
-    "Its first product was playing cards.",
-    "In the 1960s it even tried running a taxi company.",
-    "Its most famous character is a plumber."
-   ]
-  },
-  {
-   "a": "IKEA",
-   "o": [
-    "IKEA",
-    "H&M",
-    "Volvo",
-    "Spotify"
-   ],
-   "c": [
-    "Founded in 1943.",
-    "Its founder was 17 years old.",
-    "Its name is made from the founder's initials, his farm and his village.",
-    "You build its products yourself."
-   ]
-  },
-  {
-   "a": "Saudi Aramco",
-   "o": [
-    "Saudi Aramco",
-    "ADNOC",
-    "Shell",
-    "ExxonMobil"
-   ],
-   "c": [
-    "It began in 1933 as a deal with an American oil company.",
-    "The government bought it out bit by bit and owned it fully by 1980.",
-    "Its 2019 stock market debut raised a record $25.6bn.",
-    "It is the biggest oil producer in the world."
-   ]
-  },
-  {
-   "a": "Amazon",
-   "o": [
-    "Amazon",
-    "eBay",
-    "Alibaba",
-    "Walmart"
-   ],
-   "c": [
-    "Founded in 1994 in a garage near Seattle.",
-    "Its first name was Cadabra.",
-    "It started by selling only books.",
-    "Last year it had bigger sales than any other company on Earth."
-   ]
-  },
-  {
-   "a": "Samsung",
-   "o": [
-    "Samsung",
-    "LG",
-    "Hyundai",
-    "Sony"
-   ],
-   "c": [
-    "Founded in 1938 in Korea.",
-    "It started by selling dried fish, vegetables and noodles.",
-    "Its name means \"three stars\".",
-    "Today it makes more smartphones than almost anyone."
-   ]
-  },
-  {
-   "a": "Apple",
-   "o": [
-    "Apple",
-    "Microsoft",
-    "IBM",
-    "HP"
-   ],
-   "c": [
-    "Founded in 1976 in California.",
-    "Its first computer sold for $666.66.",
-    "Its logo used to be rainbow coloured.",
-    "It sells the iPhone."
-   ]
-  },
-  {
-   "a": "Coca-Cola",
-   "o": [
-    "Coca-Cola",
-    "Pepsi",
-    "Dr Pepper",
-    "Nestlé"
-   ],
-   "c": [
-    "Founded in 1886 in Atlanta.",
-    "It was invented by a pharmacist.",
-    "It was first sold by the glass at a pharmacy soda fountain.",
-    "Its recipe is one of the most famous secrets in business."
-   ]
-  },
-  {
-   "a": "Ferrari",
-   "o": [
-    "Ferrari",
-    "Lamborghini",
-    "Maserati",
-    "Porsche"
-   ],
-   "c": [
-    "Its founder was a racing driver.",
-    "Its home is Maranello, in northern Italy.",
-    "Its logo came from a First World War pilot's plane.",
-    "Its logo is a prancing horse."
-   ]
-  },
-  {
-   "a": "Netflix",
-   "o": [
-    "Netflix",
-    "Blockbuster",
-    "Disney",
-    "Spotify"
-   ],
-   "c": [
-    "Founded in 1997 in California.",
-    "It started by renting DVDs by post.",
-    "In 2000 it offered to sell itself to a video-rental chain for $50m. The chain said no.",
-    "Today it streams series and films to hundreds of millions of homes."
-   ]
-  },
-  {
-   "a": "Nestlé",
-   "o": [
-    "Nestlé",
-    "Unilever",
-    "Danone",
-    "Kraft Heinz"
-   ],
-   "c": [
-    "Founded in 1866 in Vevey, Switzerland.",
-    "Its founder made one of the first baby foods.",
-    "It is the biggest food company in the world.",
-    "It makes Nescafé and KitKat."
-   ]
-  },
-  {
-   "a": "LVMH",
-   "o": [
-    "LVMH",
-    "Kering",
-    "Hermès",
-    "Chanel"
-   ],
-   "c": [
-    "Created in 1987 from a merger.",
-    "It owns champagne and cognac brands.",
-    "It also owns Sephora and Bulgari.",
-    "Its first initials stand for a famous suitcase maker."
-   ]
-  },
-  {
-   "a": "Tesla",
-   "o": [
-    "Tesla",
-    "Rivian",
-    "BYD",
-    "Lucid"
-   ],
-   "c": [
-    "Founded in 2003 in California.",
-    "It is named after a Serbian-American inventor.",
-    "Its first car was a sports car built on a Lotus body.",
-    "Elon Musk runs it."
-   ]
-  },
-  {
-   "a": "Spotify",
-   "o": [
-    "Spotify",
-    "Deezer",
-    "SoundCloud",
-    "Shazam"
-   ],
-   "c": [
-    "Founded in 2006 in Stockholm.",
-    "You can use it free with ads, or pay to skip them.",
-    "Its logo is green.",
-    "It makes the \"Wrapped\" summary people share every December."
-   ]
-  },
-  {
-   "a": "Emirates",
-   "o": [
-    "Emirates",
-    "Etihad",
-    "Qatar Airways",
-    "flydubai"
-   ],
-   "c": [
-    "Founded in 1985.",
-    "It started with two planes leased from Pakistan International Airlines.",
-    "It flies more Airbus A380 superjumbos than anyone.",
-    "Its home is Dubai."
-   ]
-  },
-  {
-   "a": "Toyota",
-   "o": [
-    "Toyota",
-    "Honda",
-    "Nissan",
-    "Hyundai"
-   ],
-   "c": [
-    "Founded in 1937.",
-    "It grew out of a company that made weaving looms.",
-    "It invented the \"just-in-time\" way of running a factory.",
-    "It makes the Corolla."
-   ]
-  },
-  {
-   "a": "Starbucks",
-   "o": [
-    "Starbucks",
-    "Costa Coffee",
-    "Dunkin'",
-    "Nespresso"
-   ],
-   "c": [
-    "Founded in 1971 in Seattle.",
-    "At first it sold coffee beans, not drinks.",
-    "It is named after a character in the novel Moby-Dick.",
-    "Its logo is a green mermaid."
-   ]
-  },
-  {
-   "a": "Rolex",
-   "o": [
-    "Rolex",
-    "Omega",
-    "Patek Philippe",
-    "Swatch"
-   ],
-   "c": [
-    "Founded in 1905 in London.",
-    "It moved to Geneva in 1919.",
-    "It is owned by a charitable foundation, not shareholders.",
-    "Its logo is a crown."
-   ]
-  },
-  {
-   "a": "McDonald's",
-   "o": [
-    "McDonald's",
-    "Burger King",
-    "KFC",
-    "Wendy's"
-   ],
-   "c": [
-    "Founded in 1940 in San Bernardino, California.",
-    "It was started by two brothers.",
-    "A milkshake-machine salesman later bought it and made it huge.",
-    "Its logo is the golden arches."
-   ]
-  },
-  {
-   "a": "Visa",
-   "o": [
-    "Visa",
-    "Mastercard",
-    "American Express",
-    "PayPal"
-   ],
-   "c": [
-    "It started in 1958 as a card from Bank of America.",
-    "It took its current name in 1976.",
-    "It does not lend money itself. Banks do. It runs the network.",
-    "Its name is on billions of cards."
-   ]
-  },
-  {
-   "a": "Lego",
-   "o": [
-    "Lego",
-    "Mattel",
-    "Hasbro",
-    "Playmobil"
-   ],
-   "c": [
-    "Founded in 1932 in Denmark by a carpenter.",
-    "It first made wooden toys.",
-    "Its name comes from Danish for \"play well\".",
-    "It makes plastic bricks."
-   ]
-  },
-  {
-   "a": "Novo Nordisk",
-   "o": [
-    "Novo Nordisk",
-    "Pfizer",
-    "Roche",
-    "Novartis"
-   ],
-   "c": [
-    "Its roots go back to Denmark in the 1920s.",
-    "It started by making insulin for diabetes.",
-    "For a while it was Europe's most valuable company.",
-    "It makes Ozempic."
-   ]
-  },
-  {
-   "a": "CMA CGM",
-   "o": [
-    "CMA CGM",
-    "Maersk",
-    "MSC",
-    "Hapag-Lloyd"
-   ],
-   "c": [
-    "Founded in 1978 in Marseille.",
-    "Its founder was born in Beirut and left Lebanon during the civil war.",
-    "It started with a single ship.",
-    "It is now one of the three biggest container shipping lines in the world."
-   ]
-  },
-  {
-   "a": "Anghami",
-   "o": [
-    "Anghami",
-    "Spotify",
-    "Deezer",
-    "Careem"
-   ],
-   "c": [
-    "Founded in 2012 in Beirut.",
-    "It streams music in Arabic and other languages.",
-    "It listed on the Nasdaq stock market in 2022.",
-    "Its name means \"my songs\" in Arabic."
-   ]
-  },
-  {
-   "a": "Careem",
-   "o": [
-    "Careem",
-    "Uber",
-    "Talabat",
-    "Swvl"
-   ],
-   "c": [
-    "Founded in 2012 in Dubai.",
-    "It started as a car-booking service for business trips.",
-    "Uber bought it for $3.1bn.",
-    "It is a green ride-hailing app across the Middle East."
-   ]
-  },
-  {
-   "a": "Zara (Inditex)",
-   "o": [
-    "Zara (Inditex)",
-    "H&M",
-    "Mango",
-    "Uniqlo"
-   ],
-   "c": [
-    "Founded in 1975 in A Coruña, Spain.",
-    "Its founder started out as a shop assistant.",
-    "It can take a new design from sketch to shop in a few weeks.",
-    "It is the world's biggest clothing retailer."
-   ]
-  },
-  {
-   "a": "Microsoft",
-   "o": [
-    "Microsoft",
-    "Apple",
-    "IBM",
-    "Oracle"
-   ],
-   "c": [
-    "Founded in 1975 in Albuquerque, New Mexico.",
-    "One founder dropped out of Harvard.",
-    "Its first product was software for a hobby computer.",
-    "It makes Windows."
-   ]
-  },
-  {
-   "a": "Nvidia",
-   "o": [
-    "Nvidia",
-    "Intel",
-    "AMD",
-    "Qualcomm"
-   ],
-   "c": [
-    "Founded in 1993.",
-    "Its founders planned it over breakfast at a Denny's diner.",
-    "It started with graphics chips for video games.",
-    "Its chips now power most of the AI boom."
-   ]
-  },
-  {
-   "a": "Red Bull",
-   "o": [
-    "Red Bull",
-    "Monster",
-    "Coca-Cola",
-    "Gatorade"
-   ],
-   "c": [
-    "Founded in 1987 in Austria.",
-    "It was inspired by a Thai drink.",
-    "It owns two Formula 1 teams.",
-    "Its slogan says it gives you wings."
-   ]
-  },
-  {
-   "a": "Maersk",
-   "o": [
-    "Maersk",
-    "MSC",
-    "CMA CGM",
-    "DHL"
-   ],
-   "c": [
-    "Founded in 1904 in Denmark.",
-    "It is still controlled by the founding family's foundation.",
-    "Its logo is a white seven-pointed star.",
-    "Its light blue containers are on ships all over the world."
-   ]
-  }
- ],
  "fake": [
   [
    [
@@ -1070,64 +466,6 @@
     "The ECB is in Frankfurt, Germany."
    ]
   ]
- ],
- "wordle": [
-  {
-   "theme": "Banking",
-   "words": [
-    "LOANS",
-    "DEBIT",
-    "VAULT",
-    "TRUST",
-    "SWIFT",
-    "NOTES",
-    "LIMIT"
-   ]
-  },
-  {
-   "theme": "Markets",
-   "words": [
-    "SHARE",
-    "STOCK",
-    "BONDS",
-    "YIELD",
-    "PRICE",
-    "TRADE",
-    "RALLY"
-   ]
-  },
-  {
-   "theme": "Lebanon",
-   "words": [
-    "CEDAR",
-    "SIDON",
-    "ZAHLE",
-    "BEKAA",
-    "KIBBE",
-    "LABNE",
-    "DABKE"
-   ]
-  },
-  {
-   "theme": "Startups",
-   "words": [
-    "PITCH",
-    "ANGEL",
-    "SCALE",
-    "ROUND",
-    "BOARD",
-    "EXITS",
-    "VALUE"
-   ]
-  },
-  {
-   "theme": "Economics",
-   "words": [
-    "TAXES",
-    "GOODS",
-    "WAGES"
-   ]
-  }
  ],
  "colors": [
   {
@@ -1820,6 +1158,556 @@
     "Cadbury",
     "Lindt",
     "Toblerone"
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "name": "Giants",
+   "desc": "Over $150bn of sales a year",
+   "co": [
+    [
+     "Amazon",
+     797.45,
+     "Online shopping and cloud computing"
+    ],
+    [
+     "Walmart",
+     745.17,
+     "America's biggest supermarket chain"
+    ],
+    [
+     "Apple",
+     478.83,
+     "Makes the iPhone, Mac and AirPods"
+    ],
+    [
+     "Saudi Aramco",
+     477.24,
+     "Saudi Arabia's state oil company"
+    ],
+    [
+     "Alphabet (Google)",
+     471.09,
+     "Google search, YouTube and Android"
+    ],
+    [
+     "Samsung",
+     438.12,
+     "Korean maker of phones, TVs and chips"
+    ],
+    [
+     "Berkshire Hathaway",
+     395.36,
+     "Warren Buffett's investment company"
+    ],
+    [
+     "ExxonMobil",
+     388.23,
+     "America's biggest oil company"
+    ],
+    [
+     "Volkswagen",
+     364.72,
+     "German carmaker, also owns Audi and Porsche"
+    ],
+    [
+     "Microsoft",
+     346.44,
+     "Windows, Office and Xbox"
+    ],
+    [
+     "Toyota",
+     336.48,
+     "Japanese carmaker behind the Corolla"
+    ],
+    [
+     "Foxconn",
+     323.75,
+     "Taiwanese factory giant that assembles iPhones"
+    ],
+    [
+     "Shell",
+     321.29,
+     "British oil and gas company"
+    ],
+    [
+     "Costco",
+     303.15,
+     "Members-only warehouse supermarkets"
+    ],
+    [
+     "Nvidia",
+     302.96,
+     "Makes the chips that power AI"
+    ],
+    [
+     "Meta (Facebook)",
+     241.6,
+     "Facebook, Instagram and WhatsApp"
+    ],
+    [
+     "BP",
+     237.14,
+     "British oil company"
+    ],
+    [
+     "Chevron",
+     225.77,
+     "American oil company"
+    ],
+    [
+     "TotalEnergies",
+     214.39,
+     "French oil and gas company"
+    ],
+    [
+     "JPMorgan Chase",
+     203.15,
+     "America's biggest bank"
+    ],
+    [
+     "Ford",
+     186.96,
+     "American carmaker behind the Mustang"
+    ],
+    [
+     "Stellantis",
+     185.71,
+     "Owns Peugeot, Fiat, Jeep and Citroën"
+    ],
+    [
+     "Home Depot",
+     171.22,
+     "American DIY and home store chain"
+    ],
+    [
+     "Alibaba",
+     156.1,
+     "China's online shopping giant"
+    ],
+    [
+     "TSMC",
+     155.16,
+     "Taiwan's chipmaker, makes chips for Apple and Nvidia"
+    ]
+   ]
+  },
+  {
+   "name": "Big companies",
+   "desc": "$25bn to $150bn a year",
+   "co": [
+    [
+     "Honda",
+     146.06,
+     "Japanese maker of cars and motorbikes"
+    ],
+    [
+     "Mercedes-Benz",
+     145.04,
+     "German luxury carmaker"
+    ],
+    [
+     "BMW",
+     142.91,
+     "German carmaker, also owns Mini and Rolls-Royce"
+    ],
+    [
+     "Deutsche Telekom",
+     138.89,
+     "German phone company, owns T-Mobile"
+    ],
+    [
+     "Hyundai",
+     128.21,
+     "Korean carmaker"
+    ],
+    [
+     "BYD",
+     119.91,
+     "China's biggest electric carmaker"
+    ],
+    [
+     "Nestlé",
+     109.27,
+     "Swiss food giant: Nescafé, KitKat, Maggi"
+    ],
+    [
+     "Tesla",
+     103.57,
+     "Elon Musk's electric carmaker"
+    ],
+    [
+     "Walt Disney",
+     102.34,
+     "Films, theme parks and Disney+"
+    ],
+    [
+     "DHL Group",
+     100.77,
+     "German parcels and post"
+    ],
+    [
+     "Tesco",
+     98.9,
+     "Britain's biggest supermarket chain"
+    ],
+    [
+     "PepsiCo",
+     98.24,
+     "Pepsi, Lay's and Doritos"
+    ],
+    [
+     "FedEx",
+     95.33,
+     "American parcel delivery"
+    ],
+    [
+     "Boeing",
+     94.91,
+     "American plane maker"
+    ],
+    [
+     "Carrefour",
+     94.35,
+     "French supermarket chain"
+    ],
+    [
+     "LVMH",
+     90.89,
+     "Louis Vuitton, Dior, Moët and Sephora"
+    ],
+    [
+     "Procter & Gamble",
+     87.92,
+     "Pampers, Gillette and Head & Shoulders"
+    ],
+    [
+     "Airbus",
+     86.79,
+     "European plane maker"
+    ],
+    [
+     "Sony",
+     82.61,
+     "PlayStation, cameras and films"
+    ],
+    [
+     "Nissan",
+     78.75,
+     "Japanese carmaker"
+    ],
+    [
+     "HSBC",
+     72.72,
+     "Global bank born in Hong Kong"
+    ],
+    [
+     "Oracle",
+     71.77,
+     "Business software and cloud"
+    ],
+    [
+     "Santander",
+     70.11,
+     "Spanish bank"
+    ],
+    [
+     "Goldman Sachs",
+     69.69,
+     "American investment bank"
+    ],
+    [
+     "Renault",
+     69.08,
+     "French carmaker"
+    ],
+    [
+     "AB InBev",
+     63.99,
+     "Budweiser, Stella Artois and Corona"
+    ],
+    [
+     "Pfizer",
+     63.62,
+     "American drugmaker"
+    ],
+    [
+     "Maersk",
+     60.15,
+     "Danish shipping company"
+    ],
+    [
+     "Intel",
+     59.89,
+     "American chipmaker"
+    ],
+    [
+     "Unilever",
+     59.32,
+     "Dove, Knorr and Magnum"
+    ],
+    [
+     "Uber",
+     56.52,
+     "Ride-hailing and food delivery app"
+    ],
+    [
+     "L'Oréal",
+     51.76,
+     "French beauty giant"
+    ],
+    [
+     "Novo Nordisk",
+     51.43,
+     "Danish maker of Ozempic"
+    ],
+    [
+     "Coca-Cola",
+     51.05,
+     "The world's biggest soft-drink company"
+    ],
+    [
+     "Netflix",
+     49.73,
+     "Streaming series and films"
+    ],
+    [
+     "Inditex (Zara)",
+     47.56,
+     "Owner of Zara, the clothing chain"
+    ],
+    [
+     "Lufthansa",
+     47.66,
+     "Germany's main airline"
+    ],
+    [
+     "Visa",
+     45.9,
+     "Card payments network"
+    ],
+    [
+     "Nike",
+     45.89,
+     "Sportswear and trainers"
+    ],
+    [
+     "SAP",
+     44.61,
+     "German business software"
+    ],
+    [
+     "ASML",
+     44.91,
+     "Dutch maker of chip-making machines"
+    ],
+    [
+     "Mondelez",
+     39.89,
+     "Oreo, Milka and Cadbury"
+    ],
+    [
+     "Heineken",
+     39.82,
+     "Dutch brewer"
+    ],
+    [
+     "Porsche",
+     39.29,
+     "German sports carmaker"
+    ],
+    [
+     "Starbucks",
+     37.91,
+     "Coffee chain from Seattle"
+    ],
+    [
+     "Mastercard",
+     36.28,
+     "Card payments network"
+    ],
+    [
+     "PayPal",
+     34.29,
+     "Online payments"
+    ],
+    [
+     "Adidas",
+     30.2,
+     "German sportswear brand"
+    ],
+    [
+     "McDonald's",
+     27.78,
+     "The world's biggest burger chain"
+    ],
+    [
+     "Booking.com",
+     28.12,
+     "Online hotel bookings"
+    ],
+    [
+     "Diageo",
+     27.76,
+     "Guinness, Johnnie Walker and Smirnoff"
+    ],
+    [
+     "Turkish Airlines",
+     27.69,
+     "Turkey's national airline"
+    ],
+    [
+     "Marriott",
+     27.42,
+     "Hotel chain"
+    ]
+   ]
+  },
+  {
+   "name": "Known brands",
+   "desc": "Under $26bn a year",
+   "co": [
+    [
+     "Richemont (Cartier)",
+     25.94,
+     "Swiss owner of Cartier and Montblanc"
+    ],
+    [
+     "Kraft Heinz",
+     24.77,
+     "Heinz ketchup and Philadelphia cheese"
+    ],
+    [
+     "Uniqlo (Fast Retailing)",
+     24.15,
+     "Japanese clothing chain"
+    ],
+    [
+     "H&M",
+     23.64,
+     "Swedish clothing chain"
+    ],
+    [
+     "Hermès",
+     18.41,
+     "French luxury house famous for its bags"
+    ],
+    [
+     "Ryanair",
+     17.9,
+     "Irish budget airline"
+    ],
+    [
+     "Zalando",
+     15.48,
+     "German online fashion shop"
+    ],
+    [
+     "Gap",
+     15.39,
+     "American clothing chain"
+    ],
+    [
+     "Estée Lauder",
+     15.28,
+     "American beauty brand"
+    ],
+    [
+     "Emirates NBD",
+     14.92,
+     "Dubai's biggest bank"
+    ],
+    [
+     "Emaar Properties",
+     14.7,
+     "Dubai developer behind the Burj Khalifa"
+    ],
+    [
+     "Universal Music",
+     14.63,
+     "Record label of Taylor Swift and Drake"
+    ],
+    [
+     "Carlsberg",
+     14.01,
+     "Danish brewer"
+    ],
+    [
+     "easyJet",
+     13.93,
+     "British budget airline"
+    ],
+    [
+     "Nintendo",
+     13.75,
+     "Japanese maker of Mario and the Switch"
+    ],
+    [
+     "Hilton",
+     12.69,
+     "Hotel chain"
+    ],
+    [
+     "eBay",
+     12.39,
+     "Online marketplace"
+    ],
+    [
+     "Hershey",
+     12.25,
+     "American chocolate maker"
+    ],
+    [
+     "Lululemon",
+     11.09,
+     "Yoga and sportswear brand"
+    ],
+    [
+     "Pernod Ricard",
+     10.73,
+     "Absolut vodka and Jameson whiskey"
+    ],
+    [
+     "Bandai Namco",
+     9.03,
+     "Japanese toys and video games, Pac-Man"
+    ],
+    [
+     "Yum! Brands",
+     8.79,
+     "Owner of KFC and Pizza Hut"
+    ],
+    [
+     "Hyatt",
+     7.1,
+     "Hotel chain"
+    ],
+    [
+     "HelloFresh",
+     7.02,
+     "Meal-kit delivery"
+    ],
+    [
+     "Wizz Air",
+     6.96,
+     "Budget airline from Hungary"
+    ],
+    [
+     "Roblox",
+     5.89,
+     "Online game platform for kids"
+    ],
+    [
+     "MUJI",
+     5.85,
+     "Japanese minimalist home and clothing store"
+    ],
+    [
+     "Mattel",
+     5.56,
+     "Barbie and Hot Wheels"
+    ]
    ]
   }
  ]

@@ -22,6 +22,7 @@
 .pill{display:inline-block;background:#F0ECE4;border-radius:999px;padding:2px 10px;font:12px system-ui,-apple-system,sans-serif;color:var(--cedar);text-transform:uppercase;letter-spacing:.05em}
 .hl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}
 .co{background:#F0ECE4;border-radius:10px;padding:16px;text-align:center;min-height:120px;display:flex;flex-direction:column;justify-content:center}
+.lvl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 12px}.lv{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:8px 10px;cursor:pointer;text-align:left;font:inherit;color:var(--ink)}.lv b{display:block;font:600 14px system-ui,-apple-system,sans-serif}.lv span{display:block;font:12px system-ui,-apple-system,sans-serif;color:var(--mute)}.lv.on{border:2px solid var(--red);background:#fbf3f3}
 .co.pick{border:2px solid transparent;cursor:pointer;color:var(--ink);font:inherit;width:100%}.co.pick:hover:not(:disabled){border-color:var(--red)}.co.pick.ok{border-color:var(--cedar);background:#dfeee2}.co.pick.no{border-color:var(--red);background:#f6dcdc}.co.pick:disabled{cursor:default}
 .co b{font:700 20px Georgia,serif;display:block}
 .co small{display:block;font:13px/1.35 system-ui,-apple-system,sans-serif;color:var(--mute);margin-top:4px}
@@ -58,7 +59,7 @@
 .tile span.pill{display:inline-block;margin-bottom:6px;color:var(--cedar)}
 .back{display:block;margin:0 0 12px;font:14px system-ui,-apple-system,sans-serif;color:var(--red);text-decoration:none}
 .games .game{display:none}.games .game.show{display:block}
-@media(max-width:600px){.hl{grid-template-columns:1fr}.slider{grid-template-columns:90px 1fr 60px}}
+@media(max-width:600px){.lv span{display:none}.hl{grid-template-columns:1fr}.slider{grid-template-columns:90px 1fr 60px}}
 </style>
 </head>
 <body>
@@ -69,11 +70,10 @@
 </div></header>
 <main class="wrap">
   <h1 class="sechead">Play</h1>
-  <p class="secintro">Quick games on money, companies and markets. A new puzzle every day, a new portfolio round every week. Pick a game, play, then share your score.</p>
+  <p class="secintro">Quick games on money, companies and markets. Play as long as you like, plus a new portfolio round every week. Pick a game, then share your score.</p>
 <div class="menu" id="menu" role="list">
-    <a class="tile" href="#higher-lower"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><rect x="12" y="24" width="12" height="22" rx="2" fill="#2E5E3A"/><rect x="32" y="14" width="12" height="32" rx="2" fill="#7A1F2B"/><path d="M18 18l-5 5h10z" fill="#2E5E3A"/><path d="M38 6l-5 5h10z" fill="#7A1F2B"/></svg><div><span class="pill">Endless</span><b>Higher or Lower</b><span>Two giant companies. Tap the one that sells more.</span></div></a>
+    <a class="tile" href="#higher-lower"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><rect x="12" y="24" width="12" height="22" rx="2" fill="#2E5E3A"/><rect x="32" y="14" width="12" height="32" rx="2" fill="#7A1F2B"/><path d="M18 18l-5 5h10z" fill="#2E5E3A"/><path d="M38 6l-5 5h10z" fill="#7A1F2B"/></svg><div><span class="pill">Endless</span><b>Higher or Lower</b><span>Giants, big companies or known brands. Tap the one that sells more.</span></div></a>
     <a class="tile" href="#spot-the-fake"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><rect x="9" y="11" width="38" height="8" rx="3" fill="#2E5E3A"/><rect x="9" y="24" width="38" height="8" rx="3" fill="#7A1F2B"/><rect x="9" y="37" width="38" height="8" rx="3" fill="#2E5E3A"/><path d="M22 22l12 12M34 22L22 34" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><div><span class="pill">Endless</span><b>Spot the fake</b><span>Three money facts, one is made up. How long can you last?</span></div></a>
-    <a class="tile" href="#word-of-the-day"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><g font-family="system-ui,sans-serif" font-weight="700" font-size="9" fill="#fff" text-anchor="middle"><rect x="5" y="21" width="9" height="12" rx="1.5" fill="#2E5E3A"/><text x="9.5" y="30.5">C</text><rect x="15.5" y="21" width="9" height="12" rx="1.5" fill="#C9A227"/><text x="20" y="30.5">E</text><rect x="26" y="21" width="9" height="12" rx="1.5" fill="#a39b90"/><text x="30.5" y="30.5">D</text><rect x="36.5" y="21" width="9" height="12" rx="1.5" fill="#2E5E3A"/><text x="41" y="30.5">A</text><rect x="47" y="21" width="4" height="12" rx="1.5" fill="#7A1F2B"/></g></svg><div><span class="pill">Daily</span><b>Word of the day</b><span>A 5-letter word in 6 tries. New theme every week.</span></div></a>
     <a class="tile" href="#guess-the-brand"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><rect x="9" y="14" width="12" height="28" rx="3" fill="#7399C6"/><rect x="22" y="14" width="12" height="28" rx="3" fill="#DA291C"/><rect x="35" y="14" width="12" height="28" rx="3" fill="#FFC72C"/></svg><div><span class="pill">Endless</span><b>Guess the brand</b><span>Only its colours. How many can you name in a row?</span></div></a>
     <a class="tile" href="#portfolio-week"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><circle cx="28" cy="28" r="17" fill="#2E5E3A"/><path d="M28 28V11a17 17 0 0 1 16.2 22.2z" fill="#7A1F2B"/><path d="M28 28l16.2 5.2A17 17 0 0 1 32 44.5z" fill="#C9A227"/></svg><div><span class="pill">Weekly</span><b>Portfolio week</b><span>Split €10,000. See how you did a week later.</span></div></a>
   </div>
@@ -83,9 +83,9 @@
     <a class="back" href="#">&larr; All games</a>
     <span class="pill">Endless</span>
     <h2>Higher or Lower</h2>
-    <p class="how">Two famous companies. Tap the one that brought in more revenue (total sales) last year. Keep going until you miss.</p>
+    <p class="how">Pick a level, then tap the company that brought in more revenue (total sales) over the last 12 months. Keep going until you miss.</p>
     <div class="ui" id="hl"></div>
-    <p class="src">Revenue in US$, mostly for 2025. Source: Fortune Global 500 (2026).</p>
+    <p class="src">Revenue over the last 12 months, in US dollars. Source: companiesmarketcap.com, December 2026.</p>
   </section>
 
   <section class="game" id="g-fake" data-h="spot-the-fake">
@@ -94,14 +94,6 @@
     <h2>Spot the fake</h2>
     <p class="how">Two of these are true. One is made up. Find it, then keep going until you get fooled.</p>
     <div class="ui" id="fake"></div>
-  </section>
-
-  <section class="game" id="g-wd" data-h="word-of-the-day">
-    <a class="back" href="#">&larr; All games</a>
-    <span class="pill">Daily</span>
-    <h2>Word of the day</h2>
-    <p class="how">Guess the 5-letter word in 6 tries. Every week has a theme. Green = right letter, right place. Yellow = right letter, wrong place.</p>
-    <div class="ui" id="wd"></div>
   </section>
 
   <section class="game" id="g-col" data-h="guess-the-brand">
@@ -138,24 +130,28 @@ function share(text,btn){if(navigator.share){navigator.share({text:text}).catch(
 function el(h){var d=document.createElement('div');d.innerHTML=h;return d}
 
 fetch('games.json?k='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(G){
-var CO=G.co,FAKE=G.fake;
-// HIGHER OR LOWER: tap the company that sells more
-var hl=document.getElementById('hl'),a,b,streak=0,best=store.get('hlbest')||0,hdeck=[];
-function rnd(x){if(!hdeck.length)hdeck=CO.slice().sort(function(){return Math.random()-.5});var c=hdeck.pop();if(x&&(c===x||c[1]===x[1])){hdeck.unshift(c);return rnd(x)}return c}
+var FAKE=G.fake;
+// HIGHER OR LOWER: pick a level, then tap the company that sells more
+var hl=document.getElementById('hl'),LV=G.levels,lv=0,CO=LV[0].co,a,b,streak=0,best=0,hdeck=[];
+function fmt(v){return '$'+(v>=100?Math.round(v):v.toFixed(1))+'bn'}
+function rnd(x){if(!hdeck.length)hdeck=CO.slice().sort(function(){return Math.random()-.5});var c=hdeck.pop();if(x&&(c===x||fmt(c[1])===fmt(x[1]))){hdeck.unshift(c);return rnd(x)}return c}
+function setLevel(i){lv=i;CO=LV[i].co;hdeck=[];streak=0;best=store.get('hlbest'+i)||0;a=rnd();b=rnd(a);hlRound()}
 function card(c,i){return '<button class="co pick" data-i="'+i+'"><b>'+c[0]+'</b><small>'+(c[2]||'')+'</small><span class="v">?</span></button>'}
 function hlRound(){
-  hl.innerHTML='<div class="hl">'+card(a,0)+card(b,1)+'</div><p class="msg">Streak: <b>'+streak+'</b> · Best: '+best+'</p>';
+  var tabs='<div class="lvl">'+LV.map(function(l,i){return '<button class="lv'+(i===lv?' on':'')+'" data-l="'+i+'"><b>'+l.name+'</b><span>'+l.desc+'</span></button>'}).join('')+'</div>';
+  hl.innerHTML=tabs+'<div class="hl">'+card(a,0)+card(b,1)+'</div><p class="msg">Streak: <b>'+streak+'</b> · Best ('+LV[lv].name+'): '+best+'</p>';
+  hl.querySelectorAll('.lv').forEach(function(x){x.onclick=function(){setLevel(+x.dataset.l)}});
   hl.querySelectorAll('.pick').forEach(function(bt){bt.onclick=function(){
     var pick=+bt.dataset.i,me=pick?b:a,other=pick?a:b,right=me[1]>other[1];
-    hl.querySelectorAll('.pick').forEach(function(x,i){x.disabled=true;x.querySelector('.v').textContent='$'+(i?b:a)[1]+'bn'});
+    hl.querySelectorAll('.pick').forEach(function(x,i){x.disabled=true;x.querySelector('.v').textContent=fmt((i?b:a)[1])});
     bt.classList.add(right?'ok':'no');
-    if(right){streak++;if(streak>best){best=streak;store.set('hlbest',best)}hl.querySelector('.msg').innerHTML='<b>Right!</b> Streak: <b>'+streak+'</b> · Best: '+best;setTimeout(function(){a=rnd();b=rnd(a);hlRound()},1400)}
-    else{hl.querySelector('.msg').innerHTML='Missed! '+other[0]+' sold more. Final streak: <b>'+streak+'</b> · Best: '+best+'<div class="row"><button class="gb main" id="hlagain">Play again</button><button class="gb" id="hlshare">Share</button></div>';
-      document.getElementById('hlagain').onclick=function(){streak=0;a=rnd();b=rnd(a);hlRound()};
-      var s=streak;document.getElementById('hlshare').onclick=function(){share('Shueldeal Higher or Lower: I got a streak of '+s+'. Beat me: https://shueldeal.com/play.html#higher-lower',this)}}
+    if(right){streak++;if(streak>best){best=streak;store.set('hlbest'+lv,best)}hl.querySelector('.msg').innerHTML='<b>Right!</b> Streak: <b>'+streak+'</b> · Best ('+LV[lv].name+'): '+best;setTimeout(function(){a=rnd();b=rnd(a);hlRound()},1400)}
+    else{hl.querySelector('.msg').innerHTML='Missed! '+other[0]+' sold more. Final streak: <b>'+streak+'</b> · Best ('+LV[lv].name+'): '+best+'<div class="row"><button class="gb main" id="hlagain">Play again</button><button class="gb" id="hlshare">Share</button></div>';
+      document.getElementById('hlagain').onclick=function(){setLevel(lv)};
+      var s=streak,n=LV[lv].name;document.getElementById('hlshare').onclick=function(){share('Shueldeal Higher or Lower ('+n+'): I got a streak of '+s+'. Beat me: https://shueldeal.com/play.html#higher-lower',this)}}
   }});
 }
-a=rnd();b=rnd(a);hlRound();
+setLevel(0);
 
 
 function shuffle(o){var k=(new Date().getDate()*5+2)%o.length;return o.slice(k).concat(o.slice(0,k))}
@@ -196,29 +192,7 @@ function colDraw(){
 }
 cnext();colDraw();
 
-// WORD OF THE DAY
-var wd=document.getElementById('wd'),day=new Date().getDate()-1,acc=0,TH=null,WORD='';
-G.wordle.forEach(function(t){if(TH)return;if(day<acc+t.words.length){TH=t.theme;WORD=t.words[day-acc]}acc+=t.words.length});
-if(!WORD){TH=G.wordle[0].theme;WORD=G.wordle[0].words[0]}
-var wdk='wd'+today(),st=store.get(wdk)||{g:[],done:false},cur='';
-function score(gu){var r=['x','x','x','x','x'],left=WORD.split('');for(var i=0;i<5;i++)if(gu[i]===WORD[i]){r[i]='g';left[i]=null}for(i=0;i<5;i++)if(r[i]!=='g'){var j=left.indexOf(gu[i]);if(j>-1){r[i]='y';left[j]=null}}return r}
-function wdDraw(){
-  var keys={},h='<p class="msg" style="margin:0 0 6px;text-align:center">This week\'s theme: <b>'+TH+'</b></p><div class="wgrid">';
-  for(var r=0;r<6;r++){h+='<div class="wrow">';var gu=st.g[r],sc=gu?score(gu):null,t=gu||(r===st.g.length&&!st.done?cur:'');
-    for(var c=0;c<5;c++){var ch=t[c]||'';h+='<div class="wc '+(sc?sc[c]:'')+'">'+ch+'</div>';if(sc){var o=keys[ch];if(sc[c]==='g'||(sc[c]==='y'&&o!=='g')||(!o))keys[ch]=sc[c]==='x'&&o?o:sc[c]}}h+='</div>'}
-  h+='</div>';
-  if(st.done){var won=st.g[st.g.length-1]===WORD;h+='<p class="msg" style="text-align:center">'+(won?'<b>Got it in '+st.g.length+'/6.</b>':'The word was <b>'+WORD+'</b>.')+' New word tomorrow.</p><div class="row"><button class="gb" id="wdshare">Share</button></div>'}
-  else{h+='<div class="kb">';['QWERTYUIOP','ASDFGHJKL','>ZXCVBNM<'].forEach(function(rw){h+='<div class="kr">';rw.split('').forEach(function(k){var lab=k==='>'?'Enter':k==='<'?'⌫':k;h+='<button class="k '+(keys[k]||'')+'" data-k="'+k+'">'+lab+'</button>'});h+='</div>'});h+='</div><p class="msg" id="wdmsg" style="text-align:center"></p>'}
-  wd.innerHTML=h;
-  wd.querySelectorAll('[data-k]').forEach(function(b){b.onclick=function(){press(b.dataset.k)}});
-  var sh=document.getElementById('wdshare');if(sh)sh.onclick=function(){var grid=st.g.map(function(x){return score(x).map(function(c){return c==='g'?'🟩':c==='y'?'🟨':'⬜'}).join('')}).join('\n');share('Shueldeal word, '+today()+' ('+TH+'): '+(st.g[st.g.length-1]===WORD?st.g.length:'X')+'/6\n'+grid+'\nhttps://shueldeal.com/play.html',this)};
-}
-function press(k){if(st.done)return;
-  if(k==='<'){cur=cur.slice(0,-1)}else if(k==='>'){if(cur.length<5){var m=document.getElementById('wdmsg');if(m)m.textContent='Type 5 letters first';return}st.g.push(cur);cur='';if(st.g[st.g.length-1]===WORD||st.g.length===6)st.done=true;store.set(wdk,st)}else if(cur.length<5){cur+=k}
-  wdDraw()}
-document.addEventListener('keydown',function(e){if(!document.getElementById('g-wd').classList.contains('show'))return;if(e.metaKey||e.ctrlKey||e.altKey)return;var k=e.key.toUpperCase();if(/^[A-Z]$/.test(k))press(k);else if(k==='ENTER')press('>');else if(k==='BACKSPACE')press('<')});
-wdDraw();
-}).catch(function(){['hl','fake','wd','col'].forEach(function(id){document.getElementById(id).innerHTML='<p class="msg">Could not load the game. Please refresh.</p>'})});
+}).catch(function(){['hl','fake','col'].forEach(function(id){document.getElementById(id).innerHTML='<p class="msg">Could not load the game. Please refresh.</p>'})});
 
 // PORTFOLIO WEEK
 var A=[["us","US shares"],["eu","Europe top 50"],["gold","Gold"],["btc","Bitcoin"],["cash","Cash"]];
