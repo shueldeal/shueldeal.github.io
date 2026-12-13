@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play | Shueldeal</title>
+<meta name="description" content="Quick daily games on money, companies and markets. Not financial advice.">
+<link rel="stylesheet" href="style.css?v=6">
+<link rel="icon" href="app/icons/icon-192.png">
+<link rel="apple-touch-icon" href="app/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Shueldeal">
+<meta name="theme-color" content="#FAF8F4">
+<style>
+.games{display:grid;gap:22px;margin:8px 0 40px}
+.game{background:#fff;border:1px solid var(--rule);border-radius:12px;padding:22px}
+.game h2{margin:0 0 2px;font-size:24px}
+.game .how{margin:0 0 14px;color:var(--mute);font:14px/1.5 system-ui,-apple-system,sans-serif}
+.ui{font:15px/1.5 system-ui,-apple-system,sans-serif}
+.pill{display:inline-block;background:#F0ECE4;border-radius:999px;padding:2px 10px;font:12px system-ui,-apple-system,sans-serif;color:var(--cedar);text-transform:uppercase;letter-spacing:.05em}
+.hl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}
+.co{background:#F0ECE4;border-radius:10px;padding:16px;text-align:center;min-height:120px;display:flex;flex-direction:column;justify-content:center}
+.co b{font:700 20px Georgia,serif;display:block}
+.co .v{font:700 26px Georgia,serif;color:var(--red);margin-top:6px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.gb{flex:1;min-width:120px;border:1px solid var(--ink);background:#fff;color:var(--ink);padding:10px 14px;font:600 15px system-ui,-apple-system,sans-serif;border-radius:8px;cursor:pointer}
+.gb:hover{background:#F0ECE4}
+.gb.main{background:var(--red);border-color:var(--red);color:#fff}
+.gb.ok{background:#dfeee2;border-color:var(--cedar)}
+.gb.no{background:#f6dcdc;border-color:var(--red)}
+.gb:disabled{cursor:default}
+.msg{margin:12px 0 0;font:15px/1.5 system-ui,-apple-system,sans-serif}
+.clues{margin:6px 0 0;padding-left:20px}
+.clues li{margin:4px 0}
+.slider{display:grid;grid-template-columns:110px 1fr 70px;gap:10px;align-items:center;margin:8px 0}
+.slider input{width:100%;accent-color:#7A1F2B}
+.src{font:12px/1.4 system-ui,-apple-system,sans-serif;color:var(--mute);margin:12px 0 0}
+@media(max-width:600px){.hl{grid-template-columns:1fr}.slider{grid-template-columns:90px 1fr 60px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="mark" href="index.html">Shueldeal<span>?</span></a>
+  <p class="tag">Deals and markets, explained by two Lebanese founders, with their own takes and none of the jargon.</p>
+  <nav><a href="index.html#daily-news">Daily News</a><a href="index.html#made-by-lebanese">Made by Lebanese</a><a href="index.html#deja-vu">Déjà Vu</a><a href="play.html" class="on">Play</a></nav>
+</div></header>
+<main class="wrap">
+  <h1 class="sechead">Play</h1>
+  <p class="secintro">Quick games on money, companies and markets. A new puzzle every day, a new portfolio round every week. Play, then share your score.</p>
+  <div class="games">
+
+  <section class="game" id="g-hl">
+    <span class="pill">Endless</span>
+    <h2>Higher or Lower</h2>
+    <p class="how">Which company brought in more revenue (total sales) last year? Keep guessing until you miss.</p>
+    <div class="ui" id="hl"></div>
+    <p class="src">Revenue in US$, mostly fiscal 2025. Source: Fortune Global 500 (2026).</p>
+  </section>
+
+  <section class="game" id="g-who">
+    <span class="pill">Daily</span>
+    <h2>Name that company</h2>
+    <p class="how">No logo, no name. Read the clues one at a time and guess. The fewer clues you need, the better.</p>
+    <div class="ui" id="who"></div>
+  </section>
+
+  <section class="game" id="g-fake">
+    <span class="pill">Daily</span>
+    <h2>Spot the fake</h2>
+    <p class="how">Two of these are true. One is made up. Find it.</p>
+    <div class="ui" id="fake"></div>
+  </section>
+
+  <section class="game" id="g-pf">
+    <span class="pill">Weekly</span>
+    <h2>Portfolio week</h2>
+    <p class="how">Split €10,000 between US shares, gold, bitcoin and cash at the weekend. Next Sunday evening, see how you did. Just a game, no real money.</p>
+    <div class="ui" id="pf"></div>
+    <p class="src">US shares = the S&amp;P 500 index. Gold = price per ounce in US dollars. Results use Friday prices, posted every Sunday evening. Picks open Saturday and Sunday.</p>
+  </section>
+
+  </div>
+  <p class="nfa">Just for fun. Nothing here is financial advice.</p>
+</main>
+<footer><div class="wrap">
+  <p><strong>Not financial advice.</strong> Shueldeal publishes general commentary and opinion for information only. It does not take account of your objectives or circumstances. Do your own research or speak to a licensed adviser before investing.</p>
+  <p>&copy; 2026 Shueldeal &middot; <a href="mailto:hello@shueldeal.com">hello@shueldeal.com</a></p>
+</div></footer>
+<script>
+(function(){
+var store={get:function(k){try{return JSON.parse(localStorage.getItem('sd_'+k))}catch(e){return null}},set:function(k,v){try{localStorage.setItem('sd_'+k,JSON.stringify(v))}catch(e){}}};
+function today(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function dayNum(){var d=new Date();return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2026,11,13))/864e5)}
+function pick(arr){var n=dayNum();return arr[((n%arr.length)+arr.length)%arr.length]}
+function share(text,btn){if(navigator.share){navigator.share({text:text}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(text).then(function(){btn.textContent='Copied!'})}}
+function el(h){var d=document.createElement('div');d.innerHTML=h;return d}
+
+// HIGHER OR LOWER
+var CO=[["Amazon",717],["Walmart",713],["Saudi Aramco",446],["Apple",416],["Alphabet (Google)",403],["Volkswagen",363],["Toyota",336],["ExxonMobil",332],["Microsoft",282],["JPMorgan Chase",280],["Costco",275],["Shell",274],["Samsung Electronics",235],["Nvidia",216],["Meta (Facebook)",201],["BP",193],["Bank of America",192],["Ford",187],["General Motors",185],["TotalEnergies",182],["Stellantis",173],["Home Depot",165],["BMW",151]];
+var hl=document.getElementById('hl'),a,b,streak=0,best=store.get('hlbest')||0;
+function rnd(x){var c;do{c=CO[Math.floor(Math.random()*CO.length)]}while(x&&(c===x||c[1]===x[1]));return c}
+function hlRound(){
+  hl.innerHTML='<div class="hl"><div class="co"><b>'+a[0]+'</b><span class="v">$'+a[1]+'bn</span></div><div class="co"><b>'+b[0]+'</b><span class="v">?</span></div></div>'+
+  '<p style="margin:0;text-align:center">Did <b>'+b[0]+'</b> sell more or less than '+a[0]+'?</p><div class="row"><button class="gb" data-g="hi">Higher</button><button class="gb" data-g="lo">Lower</button></div>'+
+  '<p class="msg">Streak: <b>'+streak+'</b> · Best: '+best+'</p>';
+  hl.querySelectorAll('[data-g]').forEach(function(bt){bt.onclick=function(){
+    var right=(bt.dataset.g==='hi')===(b[1]>a[1]);
+    hl.querySelector('.co:last-child .v').textContent='$'+b[1]+'bn';
+    hl.querySelectorAll('[data-g]').forEach(function(x){x.disabled=true});
+    bt.classList.add(right?'ok':'no');
+    if(right){streak++;if(streak>best){best=streak;store.set('hlbest',best)}setTimeout(function(){a=b;b=rnd(a);hlRound()},1100)}
+    else{hl.querySelector('.msg').innerHTML='Missed! '+b[0]+' made $'+b[1]+'bn. Final streak: <b>'+streak+'</b> · Best: '+best+'<div class="row"><button class="gb main" id="hlagain">Play again</button><button class="gb" id="hlshare">Share</button></div>';
+      document.getElementById('hlagain').onclick=function(){streak=0;a=rnd();b=rnd(a);hlRound()};
+      var s=streak;document.getElementById('hlshare').onclick=function(){share('Shueldeal Higher or Lower: I got a streak of '+s+'. Beat me: https://shueldeal.com/play.html',this)}}
+  }});
+}
+a=rnd();b=rnd(a);hlRound();
+
+// NAME THAT COMPANY
+var WHO=[
+ {a:"Nokia",o:["Nokia","Ericsson","Philips","Siemens"],c:["Founded in 1865.","It started as a paper mill.","Later it made rubber boots and car tyres.","It once sold more mobile phones than anyone in the world."]},
+ {a:"Middle East Airlines (MEA)",o:["Middle East Airlines (MEA)","Emirates","Royal Jordanian","Qatar Airways"],c:["Founded in 1945 in Beirut.","It kept flying through most of Lebanon's civil war.","Almost all of it is owned by Lebanon's central bank.","There is a cedar on its tail."]},
+ {a:"Nintendo",o:["Nintendo","Sony","Sega","Toyota"],c:["Founded in 1889 in Kyoto, Japan.","Its first product was playing cards.","In the 1960s it even tried running a taxi company.","Its most famous character is a plumber."]},
+ {a:"IKEA",o:["IKEA","H&M","Volvo","Spotify"],c:["Founded in 1943.","Its founder was 17 years old.","Its name is made from the founder's initials, his farm and his village.","You build its products yourself."]},
+ {a:"Saudi Aramco",o:["Saudi Aramco","ADNOC","Shell","ExxonMobil"],c:["It began in 1933 as a deal with an American oil company.","The government bought it out bit by bit and owned it fully by 1980.","Its 2019 stock market debut raised a record $25.6bn.","It is the biggest oil producer in the world."]},
+ {a:"Amazon",o:["Amazon","eBay","Alibaba","Walmart"],c:["Founded in 1994 in a garage near Seattle.","Its first name was Cadabra.","It started by selling only books.","Last year it had bigger sales than any other company on Earth."]},
+ {a:"Samsung",o:["Samsung","LG","Hyundai","Sony"],c:["Founded in 1938 in Korea.","It started by selling dried fish, vegetables and noodles.","Its name means \"three stars\".","Today it makes more smartphones than almost anyone."]},
+ {a:"Apple",o:["Apple","Microsoft","IBM","HP"],c:["Founded in 1976 in California.","Its first computer sold for $666.66.","Its logo used to be rainbow coloured.","It sells the iPhone."]}
+];
+var who=document.getElementById('who'),W=pick(WHO),wk='who'+today(),ws=store.get(wk)||{n:1,done:false,win:false};
+function shuffle(o){var s=dayNum()*7+3;return o.slice().sort(function(x,y){return ((x.length*s)%11)-((y.length*s)%11)})}
+var opts=shuffle(W.o);
+function whoDraw(){
+  var h='<ol class="clues">';for(var i=0;i<ws.n;i++)h+='<li>'+W.c[i]+'</li>';h+='</ol>';
+  if(!ws.done){h+='<div class="row">'+opts.map(function(o){return '<button class="gb" data-o="'+o+'">'+o+'</button>'}).join('')+'</div>';
+    if(ws.n<4)h+='<p class="msg"><a href="#" id="more">Show another clue</a> ('+(4-ws.n)+' left)</p>'}
+  else{var sc=ws.win?'⭐'.repeat(5-ws.n):'❌';h+='<p class="msg">'+(ws.win?'Correct! It is <b>'+W.a+'</b>, found with '+ws.n+' clue'+(ws.n>1?'s':'')+'. ':'Not this time. It was <b>'+W.a+'</b>. ')+'New company tomorrow.</p><div class="row"><button class="gb" id="whoshare">Share</button></div>';}
+  who.innerHTML=h;
+  var m=document.getElementById('more');if(m)m.onclick=function(e){e.preventDefault();ws.n++;store.set(wk,ws);whoDraw()};
+  who.querySelectorAll('[data-o]').forEach(function(bt){bt.onclick=function(){ws.done=true;ws.win=bt.dataset.o===W.a;store.set(wk,ws);whoDraw()}});
+  var s=document.getElementById('whoshare');if(s)s.onclick=function(){share('Shueldeal Name that company, '+today()+': '+(ws.win?'got it in '+ws.n+' clue'+(ws.n>1?'s':''):'missed it')+'. https://shueldeal.com/play.html',this)};
+}
+whoDraw();
+
+// SPOT THE FAKE
+var FAKE=[
+ [["Diners Club, the first card you could pay with in many different shops, launched in 1950.",1],["Coca-Cola once owned a Hollywood film studio, Columbia Pictures.",1],["Euro coins and notes first appeared in shops in 1995.",0,"Euro cash arrived on 1 January 2002. The euro itself started in 1999, but only on screens."]],
+ [["Nokia started out as a paper mill.",1],["Apple's very first product was the iPod.",0,"Apple started in 1976 with a computer, the Apple I. The iPod came 25 years later."],["Samsung started out selling dried fish and noodles.",1]],
+ [["Switzerland uses the euro.",0,"Switzerland has always kept its own currency, the Swiss franc."],["Zimbabwe once printed a 100 trillion dollar note.",1],["For about 25 years, Lebanon's official rate was 1,507.5 lira to the dollar.",1]],
+ [["Amazon started by selling only books.",1],["Nintendo started by making playing cards.",1],["Google was started in a garage in Seattle.",0,"Google's first garage was in Menlo Park, California. The Seattle garage story belongs to Amazon."]],
+ [["The New York Stock Exchange opened in 1950.",0,"Its story starts in 1792, when 24 traders signed an agreement under a tree on Wall Street."],["The US central bank, the Fed, was created in 1913.",1],["The board game Monopoly was first designed to show what is wrong with greedy landlords.",1]],
+ [["Saudi Aramco's shares trade in New York.",0,"Aramco listed in Riyadh in 2019, on the Saudi stock exchange, not in New York."],["IKEA's founder started the company at 17.",1],["One of the world's oldest companies is a Japanese temple builder founded in 578.",1]],
+ [["Toyota began as a maker of weaving looms.",1],["The Dutch tulip craze peaked in 1637.",1],["Bitcoin's creator, Satoshi Nakamoto, is a well-known Japanese banker.",0,"Nobody knows for sure who Satoshi Nakamoto is. The name is a pseudonym."]]
+];
+var fk=document.getElementById('fake'),F=pick(FAKE),fkk='fake'+today(),fs=store.get(fkk);
+function fakeDraw(){
+  var h='<div class="row" style="flex-direction:column">';
+  F.forEach(function(f,i){var cls='';if(fs!==null){if(f[1]===0)cls=' ok';else if(i===fs)cls=' no'}h+='<button class="gb'+cls+'" style="text-align:left" data-i="'+i+'" '+(fs!==null?'disabled':'')+'>'+f[0]+'</button>'});
+  h+='</div>';
+  if(fs!==null){var fake=F.filter(function(f){return f[1]===0})[0],win=F[fs][1]===0;h+='<p class="msg">'+(win?'<b>You got it.</b> ':'<b>Fooled you!</b> ')+fake[2]+' New one tomorrow.</p><div class="row"><button class="gb" id="fkshare">Share</button></div>'}
+  fk.innerHTML=h;
+  fk.querySelectorAll('[data-i]').forEach(function(bt){bt.onclick=function(){fs=+bt.dataset.i;store.set(fkk,fs);fakeDraw()}});
+  var s=document.getElementById('fkshare');if(s)s.onclick=function(){share('Shueldeal Spot the fake, '+today()+': '+(F[fs][1]===0?'spotted it':'got fooled')+'. https://shueldeal.com/play.html',this)};
+}
+fakeDraw();
+
+// PORTFOLIO WEEK
+var A=[["us","US shares"],["gold","Gold"],["btc","Bitcoin"],["cash","Cash"]];
+var pf=document.getElementById('pf');
+function lastFriday(d){var x=new Date(d);var back=(x.getDay()+2)%7;x.setDate(x.getDate()-back);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')}
+function addDays(s,n){var p=s.split('-');var x=new Date(+p[0],+p[1]-1,+p[2]+n);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')}
+function nice(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}
+fetch('prices.json?k='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return {}}).then(function(P){
+  var now=new Date(),wkend=now.getDay()===6||now.getDay()===0,start=lastFriday(now),mine=store.get('pf')||[],h='';
+  mine.forEach(function(r){var s=P[r.start],e=P[addDays(r.start,7)];
+    if(s&&e){var tot=0;A.forEach(function(x){var k=x[0],g=k==='cash'?1:e[k]/s[k];tot+=r.w[k]*100*g});var pct=(tot/10000-1)*100;
+      r.res=Math.round(tot);h+='<p class="msg">Week of '+nice(addDays(r.start,3))+': your €10,000 became <b>€'+Math.round(tot).toLocaleString('en-GB')+'</b> ('+(pct>=0?'+':'')+pct.toFixed(1)+'%).</p>'}
+    else h+='<p class="msg">Week of '+nice(addDays(r.start,3))+': locked in. Results next Sunday evening.</p>'});
+  var have=mine.some(function(r){return r.start===start});
+  if(start<'2026-12-18'){pf.innerHTML='<p class="msg"><b>The first round opens on Saturday 19 December.</b> Pick your mix that weekend, and see your result on Sunday 27 December.</p>';return;}
+  if(wkend&&!have){
+    var w={us:25,gold:25,btc:25,cash:25};
+    h+='<p class="msg" style="margin-bottom:4px"><b>This week\'s round is open.</b> Spread 100% of your €10,000:</p>';
+    A.forEach(function(x){h+='<div class="slider"><label for="s-'+x[0]+'">'+x[1]+'</label><input type="range" min="0" max="100" step="5" value="25" id="s-'+x[0]+'"><span id="v-'+x[0]+'">25%</span></div>'});
+    h+='<p class="msg" id="pfsum">Total: 100%</p><div class="row"><button class="gb main" id="pflock">Lock in my picks</button></div>';
+    pf.innerHTML=h;
+    function upd(){var t=0;A.forEach(function(x){var v=+document.getElementById('s-'+x[0]).value;w[x[0]]=v;t+=v;document.getElementById('v-'+x[0]).textContent=v+'%'});var s=document.getElementById('pfsum');s.innerHTML='Total: <b>'+t+'%</b>'+(t!==100?' (needs to be 100%)':'');document.getElementById('pflock').disabled=t!==100}
+    A.forEach(function(x){document.getElementById('s-'+x[0]).oninput=upd});
+    document.getElementById('pflock').onclick=function(){mine.push({start:start,w:Object.assign({},w)});store.set('pf',mine);location.reload()};
+  } else {
+    if(!wkend&&!have)h+='<p class="msg">Picks open on Saturday and Sunday. Come back at the weekend.</p>';
+    if(!h)h='<p class="msg">Picks open on Saturday and Sunday.</p>';
+    pf.innerHTML=h;
+  }
+});
+})();
+</script>
+<script data-goatcounter="https://shueldeal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
