@@ -1135,5 +1135,63 @@
     "The ECB is in Frankfurt, Germany."
    ]
   ]
+ ],
+ "wordle": [
+  {
+   "theme": "Banking",
+   "words": [
+    "LOANS",
+    "DEBIT",
+    "VAULT",
+    "TRUST",
+    "SWIFT",
+    "NOTES",
+    "LIMIT"
+   ]
+  },
+  {
+   "theme": "Markets",
+   "words": [
+    "SHARE",
+    "STOCK",
+    "BONDS",
+    "YIELD",
+    "PRICE",
+    "TRADE",
+    "RALLY"
+   ]
+  },
+  {
+   "theme": "Lebanon",
+   "words": [
+    "CEDAR",
+    "SIDON",
+    "ZAHLE",
+    "BEKAA",
+    "KIBBE",
+    "LABNE",
+    "DABKE"
+   ]
+  },
+  {
+   "theme": "Startups",
+   "words": [
+    "PITCH",
+    "ANGEL",
+    "SCALE",
+    "ROUND",
+    "BOARD",
+    "EXITS",
+    "VALUE"
+   ]
+  },
+  {
+   "theme": "Economics",
+   "words": [
+    "TAXES",
+    "GOODS",
+    "WAGES"
+   ]
+  }
  ]
 }

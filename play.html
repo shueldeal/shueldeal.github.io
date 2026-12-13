@@ -37,6 +37,14 @@
 .slider{display:grid;grid-template-columns:110px 1fr 70px;gap:10px;align-items:center;margin:8px 0}
 .slider input{width:100%;accent-color:#7A1F2B}
 .src{font:12px/1.4 system-ui,-apple-system,sans-serif;color:var(--mute);margin:12px 0 0}
+
+.wgrid{display:grid;gap:6px;justify-content:center;margin:8px 0}
+.wrow{display:grid;grid-template-columns:repeat(5,48px);gap:6px}
+.wc{height:48px;border:2px solid var(--rule);display:flex;align-items:center;justify-content:center;font:700 22px system-ui,-apple-system,sans-serif;text-transform:uppercase;background:#fff}
+.wc.g{background:#2E5E3A;border-color:#2E5E3A;color:#fff}.wc.y{background:#C9A227;border-color:#C9A227;color:#fff}.wc.x{background:#a39b90;border-color:#a39b90;color:#fff}
+.kb{display:grid;gap:5px;margin-top:10px}.kr{display:flex;gap:4px;justify-content:center}
+.k{min-width:30px;height:42px;padding:0 6px;border:0;border-radius:5px;background:#e4ded4;font:600 14px system-ui,-apple-system,sans-serif;cursor:pointer;color:var(--ink)}
+.k.g{background:#2E5E3A;color:#fff}.k.y{background:#C9A227;color:#fff}.k.x{background:#a39b90;color:#fff}
 @media(max-width:600px){.hl{grid-template-columns:1fr}.slider{grid-template-columns:90px 1fr 60px}}
 </style>
 </head>
@@ -73,12 +81,19 @@
     <div class="ui" id="fake"></div>
   </section>
 
+  <section class="game" id="g-wd">
+    <span class="pill">Daily</span>
+    <h2>Word of the day</h2>
+    <p class="how">Guess the 5-letter word in 6 tries. Every week has a theme. Green = right letter, right place. Yellow = right letter, wrong place.</p>
+    <div class="ui" id="wd"></div>
+  </section>
+
   <section class="game" id="g-pf">
     <span class="pill">Weekly</span>
     <h2>Portfolio week</h2>
-    <p class="how">Split €10,000 between US shares, gold, bitcoin and cash at the weekend. Next Sunday evening, see how you did. Just a game, no real money.</p>
+    <p class="how">Split €10,000 between US shares, Europe's biggest companies, gold, bitcoin and cash at the weekend. Next weekend, see how you did. Just a game, no real money.</p>
     <div class="ui" id="pf"></div>
-    <p class="src">US shares = the S&amp;P 500 index. Gold = price per ounce in US dollars. Results use Friday prices, posted every Sunday evening. Picks open Saturday and Sunday.</p>
+    <p class="src">US shares = the S&amp;P 500 (500 big US companies). Europe = the Euro Stoxx 50 (the 50 biggest companies in the eurozone, like ASML, LVMH and SAP). Gold = price per ounce in US dollars. Results use Friday closing prices, posted every Saturday morning. Picks open Saturday and Sunday.</p>
   </section>
 
   </div>
@@ -147,10 +162,33 @@ function fakeDraw(){
   var s=document.getElementById('fkshare');if(s)s.onclick=function(){share('Shueldeal Spot the fake, '+today()+': '+(F[fs][1]===0?'spotted it':'got fooled')+'. https://shueldeal.com/play.html',this)};
 }
 fakeDraw();
-}).catch(function(){['hl','who','fake'].forEach(function(id){document.getElementById(id).innerHTML='<p class="msg">Could not load the game. Please refresh.</p>'})});
+
+// WORD OF THE DAY
+var wd=document.getElementById('wd'),day=new Date().getDate()-1,acc=0,TH=null,WORD='';
+G.wordle.forEach(function(t){if(TH)return;if(day<acc+t.words.length){TH=t.theme;WORD=t.words[day-acc]}acc+=t.words.length});
+if(!WORD){TH=G.wordle[0].theme;WORD=G.wordle[0].words[0]}
+var wdk='wd'+today(),st=store.get(wdk)||{g:[],done:false},cur='';
+function score(gu){var r=['x','x','x','x','x'],left=WORD.split('');for(var i=0;i<5;i++)if(gu[i]===WORD[i]){r[i]='g';left[i]=null}for(i=0;i<5;i++)if(r[i]!=='g'){var j=left.indexOf(gu[i]);if(j>-1){r[i]='y';left[j]=null}}return r}
+function wdDraw(){
+  var keys={},h='<p class="msg" style="margin:0 0 6px;text-align:center">This week\'s theme: <b>'+TH+'</b></p><div class="wgrid">';
+  for(var r=0;r<6;r++){h+='<div class="wrow">';var gu=st.g[r],sc=gu?score(gu):null,t=gu||(r===st.g.length&&!st.done?cur:'');
+    for(var c=0;c<5;c++){var ch=t[c]||'';h+='<div class="wc '+(sc?sc[c]:'')+'">'+ch+'</div>';if(sc){var o=keys[ch];if(sc[c]==='g'||(sc[c]==='y'&&o!=='g')||(!o))keys[ch]=sc[c]==='x'&&o?o:sc[c]}}h+='</div>'}
+  h+='</div>';
+  if(st.done){var won=st.g[st.g.length-1]===WORD;h+='<p class="msg" style="text-align:center">'+(won?'<b>Got it in '+st.g.length+'/6.</b>':'The word was <b>'+WORD+'</b>.')+' New word tomorrow.</p><div class="row"><button class="gb" id="wdshare">Share</button></div>'}
+  else{h+='<div class="kb">';['QWERTYUIOP','ASDFGHJKL','>ZXCVBNM<'].forEach(function(rw){h+='<div class="kr">';rw.split('').forEach(function(k){var lab=k==='>'?'Enter':k==='<'?'⌫':k;h+='<button class="k '+(keys[k]||'')+'" data-k="'+k+'">'+lab+'</button>'});h+='</div>'});h+='</div><p class="msg" id="wdmsg" style="text-align:center"></p>'}
+  wd.innerHTML=h;
+  wd.querySelectorAll('[data-k]').forEach(function(b){b.onclick=function(){press(b.dataset.k)}});
+  var sh=document.getElementById('wdshare');if(sh)sh.onclick=function(){var grid=st.g.map(function(x){return score(x).map(function(c){return c==='g'?'🟩':c==='y'?'🟨':'⬜'}).join('')}).join('\n');share('Shueldeal word, '+today()+' ('+TH+'): '+(st.g[st.g.length-1]===WORD?st.g.length:'X')+'/6\n'+grid+'\nhttps://shueldeal.com/play.html',this)};
+}
+function press(k){if(st.done)return;
+  if(k==='<'){cur=cur.slice(0,-1)}else if(k==='>'){if(cur.length<5){var m=document.getElementById('wdmsg');if(m)m.textContent='Type 5 letters first';return}st.g.push(cur);cur='';if(st.g[st.g.length-1]===WORD||st.g.length===6)st.done=true;store.set(wdk,st)}else if(cur.length<5){cur+=k}
+  wdDraw()}
+document.addEventListener('keydown',function(e){var r=wd.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;if(e.metaKey||e.ctrlKey||e.altKey)return;var k=e.key.toUpperCase();if(/^[A-Z]$/.test(k))press(k);else if(k==='ENTER')press('>');else if(k==='BACKSPACE')press('<')});
+wdDraw();
+}).catch(function(){['hl','who','fake','wd'].forEach(function(id){document.getElementById(id).innerHTML='<p class="msg">Could not load the game. Please refresh.</p>'})});
 
 // PORTFOLIO WEEK
-var A=[["us","US shares"],["gold","Gold"],["btc","Bitcoin"],["cash","Cash"]];
+var A=[["us","US shares"],["eu","Europe top 50"],["gold","Gold"],["btc","Bitcoin"],["cash","Cash"]];
 var pf=document.getElementById('pf');
 function lastFriday(d){var x=new Date(d);var back=(x.getDay()+2)%7;x.setDate(x.getDate()-back);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')}
 function addDays(s,n){var p=s.split('-');var x=new Date(+p[0],+p[1]-1,+p[2]+n);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')}
@@ -160,13 +198,13 @@ fetch('prices.json?k='+Date.now(),{cache:'no-store'}).then(function(r){return r.
   mine.forEach(function(r){var s=P[r.start],e=P[addDays(r.start,7)];
     if(s&&e){var tot=0;A.forEach(function(x){var k=x[0],g=k==='cash'?1:e[k]/s[k];tot+=r.w[k]*100*g});var pct=(tot/10000-1)*100;
       r.res=Math.round(tot);h+='<p class="msg">Week of '+nice(addDays(r.start,3))+': your €10,000 became <b>€'+Math.round(tot).toLocaleString('en-GB')+'</b> ('+(pct>=0?'+':'')+pct.toFixed(1)+'%).</p>'}
-    else h+='<p class="msg">Week of '+nice(addDays(r.start,3))+': locked in. Results next Sunday evening.</p>'});
+    else h+='<p class="msg">Week of '+nice(addDays(r.start,3))+': locked in. Results next Saturday.</p>'});
   var have=mine.some(function(r){return r.start===start});
-  if(start<'2026-12-18'){pf.innerHTML='<p class="msg"><b>The first round opens on Saturday 19 December.</b> Pick your mix that weekend, and see your result on Sunday 27 December.</p>';return;}
+  if(start<'2026-12-18'){pf.innerHTML='<p class="msg"><b>The first round opens on Saturday 19 December.</b> Pick your mix that weekend, and see your result on Saturday 26 December.</p>';return;}
   if(wkend&&!have){
-    var w={us:25,gold:25,btc:25,cash:25};
+    var w={us:20,eu:20,gold:20,btc:20,cash:20};
     h+='<p class="msg" style="margin-bottom:4px"><b>This week\'s round is open.</b> Spread 100% of your €10,000:</p>';
-    A.forEach(function(x){h+='<div class="slider"><label for="s-'+x[0]+'">'+x[1]+'</label><input type="range" min="0" max="100" step="5" value="25" id="s-'+x[0]+'"><span id="v-'+x[0]+'">25%</span></div>'});
+    A.forEach(function(x){h+='<div class="slider"><label for="s-'+x[0]+'">'+x[1]+'</label><input type="range" min="0" max="100" step="5" value="20" id="s-'+x[0]+'"><span id="v-'+x[0]+'">20%</span></div>'});
     h+='<p class="msg" id="pfsum">Total: 100%</p><div class="row"><button class="gb main" id="pflock">Lock in my picks</button></div>';
     pf.innerHTML=h;
     function upd(){var t=0;A.forEach(function(x){var v=+document.getElementById('s-'+x[0]).value;w[x[0]]=v;t+=v;document.getElementById('v-'+x[0]).textContent=v+'%'});var s=document.getElementById('pfsum');s.innerHTML='Total: <b>'+t+'%</b>'+(t!==100?' (needs to be 100%)':'');document.getElementById('pflock').disabled=t!==100}
