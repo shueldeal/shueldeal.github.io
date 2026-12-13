@@ -50,6 +50,8 @@
 .k.g{background:#2E5E3A;color:#fff}.k.y{background:#C9A227;color:#fff}.k.x{background:#a39b90;color:#fff}
 
 .sw{display:flex;height:110px;border-radius:12px;overflow:hidden;border:1px solid var(--rule);margin:8px 0}.sw div{flex:1}.sw div+div{border-left:1px solid rgba(0,0,0,.06)}
+.hmw{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:12px 0}.hmw .wd{display:flex;gap:5px}.hmw .lt{width:28px;height:38px;border-bottom:3px solid var(--ink);display:flex;align-items:flex-end;justify-content:center;font:700 22px system-ui,-apple-system,sans-serif;text-transform:uppercase}
+.hmk{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin-top:10px}.hmk button{width:36px;height:40px;border:0;border-radius:6px;background:#e4ded4;font:600 15px system-ui,-apple-system,sans-serif;cursor:pointer;color:var(--ink)}.hmk button.g{background:#2E5E3A;color:#fff}.hmk button.x{background:#a39b90;color:#fff}.hmk button:disabled{cursor:default}
 .menu{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:8px 0 40px}
 .tile{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--rule);border-radius:12px;padding:18px;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
 .tile:hover{border-color:var(--red);transform:translateY(-2px)}
@@ -75,6 +77,7 @@
     <a class="tile" href="#higher-lower"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><rect x="12" y="24" width="12" height="22" rx="2" fill="#2E5E3A"/><rect x="32" y="14" width="12" height="32" rx="2" fill="#7A1F2B"/><path d="M18 18l-5 5h10z" fill="#2E5E3A"/><path d="M38 6l-5 5h10z" fill="#7A1F2B"/></svg><div><span class="pill">Endless</span><b>Higher or Lower</b><span>Giants, big companies or known brands. Tap the one that sells more.</span></div></a>
     <a class="tile" href="#spot-the-fake"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><rect x="9" y="11" width="38" height="8" rx="3" fill="#2E5E3A"/><rect x="9" y="24" width="38" height="8" rx="3" fill="#7A1F2B"/><rect x="9" y="37" width="38" height="8" rx="3" fill="#2E5E3A"/><path d="M22 22l12 12M34 22L22 34" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><div><span class="pill">Endless</span><b>Spot the fake</b><span>Three money facts, one is made up. How long can you last?</span></div></a>
     <a class="tile" href="#guess-the-brand"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><rect x="9" y="14" width="12" height="28" rx="3" fill="#7399C6"/><rect x="22" y="14" width="12" height="28" rx="3" fill="#DA291C"/><rect x="35" y="14" width="12" height="28" rx="3" fill="#FFC72C"/></svg><div><span class="pill">Endless</span><b>Guess the brand</b><span>Only its colours. How many can you name in a row?</span></div></a>
+    <a class="tile" href="#hangman"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><polyline points="8,18 16,14 24,22 32,20 40,34 48,44" fill="none" stroke="#7A1F2B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="10" y="44" width="8" height="5" rx="1.5" fill="#2E5E3A"/><rect x="20" y="44" width="8" height="5" rx="1.5" fill="#2E5E3A"/><rect x="30" y="44" width="8" height="5" rx="1.5" fill="#a39b90"/></svg><div><span class="pill">Endless</span><b>Hangman</b><span>Guess the money word before the market crashes.</span></div></a>
     <a class="tile" href="#portfolio-week"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><circle cx="28" cy="28" r="17" fill="#2E5E3A"/><path d="M28 28V11a17 17 0 0 1 16.2 22.2z" fill="#7A1F2B"/><path d="M28 28l16.2 5.2A17 17 0 0 1 32 44.5z" fill="#C9A227"/></svg><div><span class="pill">Weekly</span><b>Portfolio week</b><span>Split €10,000. See how you did a week later.</span></div></a>
   </div>
   <div class="games">
@@ -102,6 +105,14 @@
     <h2>Guess the brand</h2>
     <p class="how">No logo, no name, just the brand's colours and one hint. Keep going until you miss.</p>
     <div class="ui" id="col"></div>
+  </section>
+
+  <section class="game" id="g-hm" data-h="hangman">
+    <a class="back" href="#">&larr; All games</a>
+    <span class="pill">Endless</span>
+    <h2>Hangman</h2>
+    <p class="how">Guess the finance word or phrase one letter at a time. Every wrong letter knocks the share price down. Six wrong and the market crashes.</p>
+    <div class="ui" id="hm"></div>
   </section>
 
   <section class="game" id="g-pf" data-h="portfolio-week">
@@ -174,6 +185,29 @@ function fakeDraw(){
 }
 fnext();fakeDraw();
 
+// HANGMAN (endless): wrong letters crash the chart
+var hm=document.getElementById('hm'),HM=G.hangman,hdk=[],HW,used,hstreak=0,hbest=store.get('hmbest')||0;
+function hmNext(){if(!hdk.length)hdk=HM.map(function(_,i){return i}).sort(function(){return Math.random()-.5});HW=HM[hdk.pop()];used=[]}
+function chart(miss){var pts=[[20,40]],y=40;for(var i=1;i<=6;i++){y=i<=miss?y+22:y-4;pts.push([20+i*50,y])}
+  var col=miss>=6?'#7A1F2B':miss>=3?'#C9A227':'#2E5E3A';
+  return '<svg viewBox="0 0 340 190" style="width:100%;max-width:340px;display:block;margin:0 auto"><line x1="10" y1="180" x2="330" y2="180" stroke="#e4ded4"/><polyline points="'+pts.map(function(p){return p.join(',')}).join(' ')+'" fill="none" stroke="'+col+'" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'+(miss>=6?'<text x="170" y="110" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="700" fill="#7A1F2B">CRASH</text>':'')+'</svg>'}
+function hmDraw(){
+  var W=HW.w,miss=used.filter(function(l){return W.indexOf(l)<0}).length,won=W.replace(/ /g,'').split('').every(function(l){return used.indexOf(l)>-1}),lost=miss>=6,done=won||lost;
+  var h=chart(miss)+'<p class="msg" style="text-align:center;margin:4px 0">Hint: '+HW.h+'</p><div class="hmw">'+W.split(' ').map(function(wd){return '<div class="wd">'+wd.split('').map(function(l){return '<div class="lt">'+(used.indexOf(l)>-1||done?l:'')+'</div>'}).join('')+'</div>'}).join('')+'</div>';
+  if(!done){h+='<div class="hmk">'+'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(function(l){var u=used.indexOf(l)>-1;return '<button data-l="'+l+'" class="'+(u?(W.indexOf(l)>-1?'g':'x'):'')+'" '+(u?'disabled':'')+'>'+l+'</button>'}).join('')+'</div><p class="msg" style="text-align:center">Wrong letters left: <b>'+(6-miss)+'</b> · Streak: <b>'+hstreak+'</b> · Best: '+hbest+'</p>'}
+  else if(won){h+='<p class="msg" style="text-align:center"><b>Saved the market!</b> Streak: <b>'+hstreak+'</b> · Best: '+hbest+'</p><div class="row"><button class="gb main" id="hmnext">Next word</button></div>'}
+  else{h+='<p class="msg" style="text-align:center"><b>Crash!</b> The answer was '+W+'. Final streak: <b>'+hstreak+'</b> · Best: '+hbest+'</p><div class="row"><button class="gb main" id="hmagain">Play again</button><button class="gb" id="hmshare">Share</button></div>'}
+  hm.innerHTML=h;
+  hm.querySelectorAll('[data-l]').forEach(function(b){b.onclick=function(){guess(b.dataset.l)}});
+  var n=document.getElementById('hmnext');if(n)n.onclick=function(){hmNext();hmDraw()};
+  var a=document.getElementById('hmagain');if(a)a.onclick=function(){hstreak=0;hmNext();hmDraw()};
+  var sh=document.getElementById('hmshare');if(sh){var sc=hstreak;sh.onclick=function(){share('Shueldeal Hangman: I saved the market '+sc+' times in a row. Beat me: https://shueldeal.com/play.html#hangman',this)}}
+}
+function guess(l){var W=HW.w;if(used.indexOf(l)>-1)return;var before=W.replace(/ /g,'').split('').every(function(x){return used.indexOf(x)>-1})||used.filter(function(x){return W.indexOf(x)<0}).length>=6;if(before)return;used.push(l);
+  var won=W.replace(/ /g,'').split('').every(function(x){return used.indexOf(x)>-1});if(won){hstreak++;if(hstreak>hbest){hbest=hstreak;store.set('hmbest',hbest)}}hmDraw()}
+document.addEventListener('keydown',function(e){if(!document.getElementById('g-hm').classList.contains('show'))return;if(e.metaKey||e.ctrlKey||e.altKey)return;var k=e.key.toUpperCase();if(/^[A-Z]$/.test(k))guess(k)});
+hmNext();hmDraw();
+
 // GUESS THE BRAND (endless)
 var cl=document.getElementById('col'),cstreak=0,cbest=store.get('colbest')||0,cdeck=[],CB,cs=null,copts;
 function cnext(){if(!cdeck.length)cdeck=G.colors.map(function(_,i){return i}).sort(function(){return Math.random()-.5});CB=G.colors[cdeck.pop()];copts=CB.o.slice().sort(function(){return Math.random()-.5});cs=null}
@@ -192,7 +226,7 @@ function colDraw(){
 }
 cnext();colDraw();
 
-}).catch(function(){['hl','fake','col'].forEach(function(id){document.getElementById(id).innerHTML='<p class="msg">Could not load the game. Please refresh.</p>'})});
+}).catch(function(){['hl','fake','col','hm'].forEach(function(id){document.getElementById(id).innerHTML='<p class="msg">Could not load the game. Please refresh.</p>'})});
 
 // PORTFOLIO WEEK
 var A=[["us","US shares"],["eu","Europe top 50"],["gold","Gold"],["btc","Bitcoin"],["cash","Cash"]];

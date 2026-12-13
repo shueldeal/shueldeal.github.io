@@ -1710,5 +1710,207 @@
     ]
    ]
   }
+ ],
+ "hangman": [
+  {
+   "w": "BULL MARKET",
+   "h": "When prices keep going up for a long time"
+  },
+  {
+   "w": "BEAR MARKET",
+   "h": "When prices fall 20% or more"
+  },
+  {
+   "w": "CENTRAL BANK",
+   "h": "Sets interest rates for a country"
+  },
+  {
+   "w": "INTEREST RATE",
+   "h": "The price of borrowing money"
+  },
+  {
+   "w": "STOCK EXCHANGE",
+   "h": "Where shares are bought and sold"
+  },
+  {
+   "w": "INFLATION",
+   "h": "When everything slowly gets more expensive"
+  },
+  {
+   "w": "DIVIDEND",
+   "h": "Cash a company pays its shareholders"
+  },
+  {
+   "w": "BANK RUN",
+   "h": "Everyone tries to take their money out at once"
+  },
+  {
+   "w": "UNICORN",
+   "h": "A start-up worth over a billion dollars"
+  },
+  {
+   "w": "RECESSION",
+   "h": "When the economy shrinks"
+  },
+  {
+   "w": "HEDGE FUND",
+   "h": "A fund that bets on prices going up or down"
+  },
+  {
+   "w": "BUBBLE",
+   "h": "When prices rise far above what things are worth"
+  },
+  {
+   "w": "MORTGAGE",
+   "h": "A loan to buy a home"
+  },
+  {
+   "w": "PORTFOLIO",
+   "h": "All the investments someone owns"
+  },
+  {
+   "w": "CRYPTO WINTER",
+   "h": "A long slump in digital coin prices"
+  },
+  {
+   "w": "PEGGED CURRENCY",
+   "h": "Its value is tied to another currency"
+  },
+  {
+   "w": "CAPITAL CONTROLS",
+   "h": "Limits on taking money out of a country"
+  },
+  {
+   "w": "VENTURE CAPITAL",
+   "h": "Money invested in young start-ups"
+  },
+  {
+   "w": "ANGEL INVESTOR",
+   "h": "A rich person who backs a start-up early"
+  },
+  {
+   "w": "MERGER",
+   "h": "Two companies join into one"
+  },
+  {
+   "w": "TAKEOVER",
+   "h": "One company buys another"
+  },
+  {
+   "w": "BALANCE SHEET",
+   "h": "What a company owns and owes"
+  },
+  {
+   "w": "PROFIT MARGIN",
+   "h": "How much of each sale is kept as profit"
+  },
+  {
+   "w": "SUPPLY AND DEMAND",
+   "h": "Sets the price of almost everything"
+  },
+  {
+   "w": "TRADE WAR",
+   "h": "Countries hitting each other with tariffs"
+  },
+  {
+   "w": "TARIFF",
+   "h": "A tax on goods coming into a country"
+  },
+  {
+   "w": "BOND YIELD",
+   "h": "What lenders earn for lending to a government"
+  },
+  {
+   "w": "GOLD STANDARD",
+   "h": "When money was backed by gold"
+  },
+  {
+   "w": "HYPERINFLATION",
+   "h": "When prices double in weeks or days"
+  },
+  {
+   "w": "EXCHANGE RATE",
+   "h": "How much one currency buys of another"
+  },
+  {
+   "w": "BLUE CHIP",
+   "h": "A big, safe, well-known company"
+  },
+  {
+   "w": "PENNY STOCK",
+   "h": "A share that costs very little"
+  },
+  {
+   "w": "SHORT SELLING",
+   "h": "Betting that a share price will fall"
+  },
+  {
+   "w": "ETF",
+   "h": "A basket of shares you can buy in one go"
+  },
+  {
+   "w": "IPO",
+   "h": "When a company first sells shares to the public"
+  },
+  {
+   "w": "WALL STREET",
+   "h": "New York's money district"
+  },
+  {
+   "w": "THE CITY",
+   "h": "London's money district"
+  },
+  {
+   "w": "BEIRUT",
+   "h": "Lebanon's capital and old banking centre of the Middle East"
+  },
+  {
+   "w": "LOLLAR",
+   "h": "Nickname for dollars stuck in Lebanese banks"
+  },
+  {
+   "w": "REMITTANCES",
+   "h": "Money sent home by family working abroad"
+  },
+  {
+   "w": "SOVEREIGN WEALTH FUND",
+   "h": "A country's own investment fund"
+  },
+  {
+   "w": "CREDIT SCORE",
+   "h": "A number that says how safe you are to lend to"
+  },
+  {
+   "w": "COMPOUND INTEREST",
+   "h": "Interest that earns interest"
+  },
+  {
+   "w": "MARKET CRASH",
+   "h": "A sudden, huge fall in prices"
+  },
+  {
+   "w": "STARTUP",
+   "h": "A young company trying to grow fast"
+  },
+  {
+   "w": "BLACK MONDAY",
+   "h": "The 1987 crash day"
+  },
+  {
+   "w": "DOTCOM BUBBLE",
+   "h": "The internet stock mania that burst in 2000"
+  },
+  {
+   "w": "QUANTITATIVE EASING",
+   "h": "When a central bank creates money to buy bonds"
+  },
+  {
+   "w": "BUDGET DEFICIT",
+   "h": "When a government spends more than it earns"
+  },
+  {
+   "w": "NATIONAL DEBT",
+   "h": "Everything a government owes"
+  }
  ]
 }
