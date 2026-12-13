@@ -1,5 +1,5 @@
 // Network first so new columns and app updates show straight away; cache is the offline fallback.
-const CACHE = "shueldeal-v10";
+const CACHE = "shueldeal-v11";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
