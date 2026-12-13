@@ -23,6 +23,7 @@
 .hl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0}
 .co{background:#F0ECE4;border-radius:10px;padding:16px;text-align:center;min-height:120px;display:flex;flex-direction:column;justify-content:center}
 .co b{font:700 20px Georgia,serif;display:block}
+.co small{display:block;font:13px/1.35 system-ui,-apple-system,sans-serif;color:var(--mute);margin-top:4px}
 .co .v{font:700 26px Georgia,serif;color:var(--red);margin-top:6px}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
 .gb{flex:1;min-width:120px;border:1px solid var(--ink);background:#fff;color:var(--ink);padding:10px 14px;font:600 15px system-ui,-apple-system,sans-serif;border-radius:8px;cursor:pointer}
@@ -83,7 +84,7 @@
     <h2>Higher or Lower</h2>
     <p class="how">Which company brought in more revenue (total sales) last year? Keep guessing until you miss.</p>
     <div class="ui" id="hl"></div>
-    <p class="src">Revenue in US$, mostly fiscal 2025. Source: Fortune Global 500 (2026).</p>
+    <p class="src">Revenue in US$, mostly for 2025. Source: Fortune Global 500 (2026).</p>
   </section>
 
   <section class="game" id="g-fake" data-h="spot-the-fake">
@@ -141,7 +142,7 @@ var CO=G.co,FAKE=G.fake;
 var hl=document.getElementById('hl'),a,b,streak=0,best=store.get('hlbest')||0;
 function rnd(x){var c;do{c=CO[Math.floor(Math.random()*CO.length)]}while(x&&(c===x||c[1]===x[1]));return c}
 function hlRound(){
-  hl.innerHTML='<div class="hl"><div class="co"><b>'+a[0]+'</b><span class="v">$'+a[1]+'bn</span></div><div class="co"><b>'+b[0]+'</b><span class="v">?</span></div></div>'+
+  hl.innerHTML='<div class="hl"><div class="co"><b>'+a[0]+'</b><small>'+(a[2]||'')+'</small><span class="v">$'+a[1]+'bn</span></div><div class="co"><b>'+b[0]+'</b><small>'+(b[2]||'')+'</small><span class="v">?</span></div></div>'+
   '<p style="margin:0;text-align:center">Did <b>'+b[0]+'</b> sell more or less than '+a[0]+'?</p><div class="row"><button class="gb" data-g="hi">Higher</button><button class="gb" data-g="lo">Lower</button></div>'+
   '<p class="msg">Streak: <b>'+streak+'</b> · Best: '+best+'</p>';
   hl.querySelectorAll('[data-g]').forEach(function(bt){bt.onclick=function(){

@@ -3,203 +3,138 @@
  "co": [
   [
    "Amazon",
-   717
+   717,
+   "Online shopping and cloud computing"
   ],
   [
    "Walmart",
-   713
-  ],
-  [
-   "State Grid (China)",
-   555
-  ],
-  [
-   "UnitedHealth",
-   448
+   713,
+   "America's biggest supermarket chain"
   ],
   [
    "Saudi Aramco",
-   446
+   446,
+   "Saudi Arabia's state oil company"
   ],
   [
    "Apple",
-   416
-  ],
-  [
-   "McKesson",
-   403
+   416,
+   "Makes the iPhone, Mac and AirPods"
   ],
   [
    "Alphabet (Google)",
-   403
-  ],
-  [
-   "CVS Health",
-   402
-  ],
-  [
-   "PetroChina's parent, CNPC",
-   402
+   403,
+   "Google search, YouTube and Android"
   ],
   [
    "Berkshire Hathaway",
-   371
-  ],
-  [
-   "Sinopec",
-   364
+   371,
+   "Warren Buffett's investment company"
   ],
   [
    "Volkswagen",
-   363
+   363,
+   "German carmaker, also owns Audi and Porsche"
   ],
   [
    "Toyota",
-   336
+   336,
+   "Japanese carmaker behind the Corolla"
   ],
   [
    "ExxonMobil",
-   332
-  ],
-  [
-   "Cencora",
-   321
-  ],
-  [
-   "China State Construction",
-   290
-  ],
-  [
-   "Microsoft",
-   282
-  ],
-  [
-   "JPMorgan Chase",
-   280
-  ],
-  [
-   "Costco",
-   275
-  ],
-  [
-   "Cigna",
-   275
-  ],
-  [
-   "Shell",
-   274
+   332,
+   "America's biggest oil company"
   ],
   [
    "Foxconn",
-   260
+   260,
+   "Taiwanese factory giant that assembles iPhones"
   ],
   [
-   "Glencore",
-   248
+   "Microsoft",
+   282,
+   "Windows, Office and Xbox"
   ],
   [
-   "Trafigura",
-   240
+   "JPMorgan Chase",
+   280,
+   "America's biggest bank"
+  ],
+  [
+   "Costco",
+   275,
+   "Members-only warehouse supermarkets"
+  ],
+  [
+   "Shell",
+   274,
+   "British oil and gas company"
   ],
   [
    "Samsung Electronics",
-   235
-  ],
-  [
-   "Cardinal Health",
-   223
+   235,
+   "Korean maker of phones, TVs and chips"
   ],
   [
    "Nvidia",
-   216
-  ],
-  [
-   "ICBC (China's biggest bank)",
-   211
+   216,
+   "Makes the chips that power AI"
   ],
   [
    "Meta (Facebook)",
-   201
-  ],
-  [
-   "Elevance Health",
-   199
-  ],
-  [
-   "Centene",
-   195
+   201,
+   "Facebook, Instagram and WhatsApp"
   ],
   [
    "BP",
-   193
+   193,
+   "British oil company"
   ],
   [
    "Bank of America",
-   192
-  ],
-  [
-   "Agricultural Bank of China",
-   191
+   192,
+   "One of America's biggest banks"
   ],
   [
    "Chevron",
-   189
-  ],
-  [
-   "China Construction Bank",
-   189
+   189,
+   "American oil company"
   ],
   [
    "Ford",
-   187
+   187,
+   "American carmaker behind the Mustang"
   ],
   [
    "General Motors",
-   185
+   185,
+   "American carmaker behind Chevrolet and Cadillac"
   ],
   [
    "TotalEnergies",
-   182
-  ],
-  [
-   "JD.com",
-   182
-  ],
-  [
-   "China Life Insurance",
-   178
+   182,
+   "French oil and gas company"
   ],
   [
    "Stellantis",
-   173
-  ],
-  [
-   "Bank of China",
-   172
+   173,
+   "Owns Peugeot, Fiat, Jeep and Citroën"
   ],
   [
    "Citigroup",
-   168
+   168,
+   "Global American bank"
   ],
   [
    "Home Depot",
-   165
-  ],
-  [
-   "Fannie Mae",
-   159
-  ],
-  [
-   "Ping An Insurance",
-   159
-  ],
-  [
-   "China Railway Engineering",
-   152
+   165,
+   "American DIY and home store chain"
   ],
   [
    "BMW",
-   151
+   151,
+   "German carmaker, also owns Mini and Rolls-Royce"
   ]
  ],
  "who": [
