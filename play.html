@@ -73,7 +73,7 @@
     <a class="tile" href="#higher-lower"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><rect x="12" y="24" width="12" height="22" rx="2" fill="#2E5E3A"/><rect x="32" y="14" width="12" height="32" rx="2" fill="#7A1F2B"/><path d="M18 18l-5 5h10z" fill="#2E5E3A"/><path d="M38 6l-5 5h10z" fill="#7A1F2B"/></svg><div><span class="pill">Endless</span><b>Higher or Lower</b><span>Two giant companies. Which one sells more?</span></div></a>
     <a class="tile" href="#spot-the-fake"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><rect x="9" y="11" width="38" height="8" rx="3" fill="#2E5E3A"/><rect x="9" y="24" width="38" height="8" rx="3" fill="#7A1F2B"/><rect x="9" y="37" width="38" height="8" rx="3" fill="#2E5E3A"/><path d="M22 22l12 12M34 22L22 34" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><div><span class="pill">Endless</span><b>Spot the fake</b><span>Three money facts, one is made up. How long can you last?</span></div></a>
     <a class="tile" href="#word-of-the-day"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><g font-family="system-ui,sans-serif" font-weight="700" font-size="9" fill="#fff" text-anchor="middle"><rect x="5" y="21" width="9" height="12" rx="1.5" fill="#2E5E3A"/><text x="9.5" y="30.5">C</text><rect x="15.5" y="21" width="9" height="12" rx="1.5" fill="#C9A227"/><text x="20" y="30.5">E</text><rect x="26" y="21" width="9" height="12" rx="1.5" fill="#a39b90"/><text x="30.5" y="30.5">D</text><rect x="36.5" y="21" width="9" height="12" rx="1.5" fill="#2E5E3A"/><text x="41" y="30.5">A</text><rect x="47" y="21" width="4" height="12" rx="1.5" fill="#7A1F2B"/></g></svg><div><span class="pill">Daily</span><b>Word of the day</b><span>A 5-letter word in 6 tries. New theme every week.</span></div></a>
-    <a class="tile" href="#guess-the-brand"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><rect x="9" y="14" width="12" height="28" rx="3" fill="#7399C6"/><rect x="22" y="14" width="12" height="28" rx="3" fill="#DA291C"/><rect x="35" y="14" width="12" height="28" rx="3" fill="#FFC72C"/></svg><div><span class="pill">Daily</span><b>Guess the brand</b><span>Only its colours. Which brand is it?</span></div></a>
+    <a class="tile" href="#guess-the-brand"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><rect x="9" y="14" width="12" height="28" rx="3" fill="#7399C6"/><rect x="22" y="14" width="12" height="28" rx="3" fill="#DA291C"/><rect x="35" y="14" width="12" height="28" rx="3" fill="#FFC72C"/></svg><div><span class="pill">Endless</span><b>Guess the brand</b><span>Only its colours. How many can you name in a row?</span></div></a>
     <a class="tile" href="#portfolio-week"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><circle cx="28" cy="28" r="17" fill="#2E5E3A"/><path d="M28 28V11a17 17 0 0 1 16.2 22.2z" fill="#7A1F2B"/><path d="M28 28l16.2 5.2A17 17 0 0 1 32 44.5z" fill="#C9A227"/></svg><div><span class="pill">Weekly</span><b>Portfolio week</b><span>Split €10,000. See how you did a week later.</span></div></a>
   </div>
   <div class="games">
@@ -105,9 +105,9 @@
 
   <section class="game" id="g-col" data-h="guess-the-brand">
     <a class="back" href="#">&larr; All games</a>
-    <span class="pill">Daily</span>
+    <span class="pill">Endless</span>
     <h2>Guess the brand</h2>
-    <p class="how">No logo, no name, just the brand's colours and one hint. Which famous brand is it?</p>
+    <p class="how">No logo, no name, just the brand's colours and one hint. Keep going until you miss.</p>
     <div class="ui" id="col"></div>
   </section>
 
@@ -179,18 +179,23 @@ function fakeDraw(){
 }
 fnext();fakeDraw();
 
-// GUESS THE BRAND
-var cl=document.getElementById('col'),CB=pick(G.colors),ck='col'+today(),cs=store.get(ck),copts=shuffle(CB.o);
+// GUESS THE BRAND (endless)
+var cl=document.getElementById('col'),cstreak=0,cbest=store.get('colbest')||0,cdeck=[],CB,cs=null,copts;
+function cnext(){if(!cdeck.length)cdeck=G.colors.map(function(_,i){return i}).sort(function(){return Math.random()-.5});CB=G.colors[cdeck.pop()];copts=CB.o.slice().sort(function(){return Math.random()-.5});cs=null}
 function colDraw(){
   var h='<div class="sw">'+CB.c.map(function(c){return '<div style="background:'+c+'"></div>'}).join('')+'</div><p class="msg" style="margin:0 0 4px">Hint: '+CB.h+'</p><div class="row">';
   copts.forEach(function(o){var cls='';if(cs!==null){if(o===CB.a)cls=' ok';else if(o===cs)cls=' no'}h+='<button class="gb'+cls+'" data-o="'+o.replace(/"/g,'&quot;')+'" '+(cs!==null?'disabled':'')+'>'+o+'</button>'});
   h+='</div>';
-  if(cs!==null)h+='<p class="msg">'+(cs===CB.a?'<b>Correct!</b> ':'<b>Not this time.</b> It was '+CB.a+'. ')+'New brand tomorrow.</p><div class="row"><button class="gb" id="colshare">Share</button></div>';
+  if(cs===null)h+='<p class="msg">Streak: <b>'+cstreak+'</b> · Best: '+cbest+'</p>';
+  else if(cs===CB.a)h+='<p class="msg"><b>Correct!</b> Streak: <b>'+cstreak+'</b> · Best: '+cbest+'</p><div class="row"><button class="gb main" id="colnext">Next</button></div>';
+  else h+='<p class="msg"><b>Not this time.</b> It was '+CB.a+'. Final streak: <b>'+cstreak+'</b> · Best: '+cbest+'</p><div class="row"><button class="gb main" id="colagain">Play again</button><button class="gb" id="colshare">Share</button></div>';
   cl.innerHTML=h;
-  cl.querySelectorAll('[data-o]').forEach(function(b){b.onclick=function(){cs=b.dataset.o;store.set(ck,cs);colDraw()}});
-  var sh=document.getElementById('colshare');if(sh)sh.onclick=function(){share('Shueldeal Guess the brand, '+today()+': '+(cs===CB.a?'got it':'missed it')+'. https://shueldeal.com/play.html#guess-the-brand',this)};
+  cl.querySelectorAll('[data-o]').forEach(function(b){b.onclick=function(){cs=b.dataset.o;if(cs===CB.a){cstreak++;if(cstreak>cbest){cbest=cstreak;store.set('colbest',cbest)}}colDraw()}});
+  var n=document.getElementById('colnext');if(n)n.onclick=function(){cnext();colDraw()};
+  var a=document.getElementById('colagain');if(a)a.onclick=function(){cstreak=0;cnext();colDraw()};
+  var sh=document.getElementById('colshare');if(sh){var sc=cstreak;sh.onclick=function(){share('Shueldeal Guess the brand: I named '+sc+' brands in a row from their colours alone. Beat me: https://shueldeal.com/play.html#guess-the-brand',this)}}
 }
-colDraw();
+cnext();colDraw();
 
 // WORD OF THE DAY
 var wd=document.getElementById('wd'),day=new Date().getDate()-1,acc=0,TH=null,WORD='';
