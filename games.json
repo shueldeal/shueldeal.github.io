@@ -1193,5 +1193,436 @@
     "WAGES"
    ]
   }
+ ],
+ "colors": [
+  {
+   "a": "Goldman Sachs",
+   "c": [
+    "#7399C6"
+   ],
+   "h": "An American investment bank",
+   "o": [
+    "Goldman Sachs",
+    "Barclays",
+    "Deutsche Bank",
+    "Citi"
+   ]
+  },
+  {
+   "a": "Coca-Cola",
+   "c": [
+    "#F40009",
+    "#FFFFFF"
+   ],
+   "h": "A drink invented in Atlanta",
+   "o": [
+    "Coca-Cola",
+    "Pepsi",
+    "Red Bull",
+    "Fanta"
+   ]
+  },
+  {
+   "a": "IKEA",
+   "c": [
+    "#0058A3",
+    "#FFDA1A"
+   ],
+   "h": "A Swedish store",
+   "o": [
+    "IKEA",
+    "Ryanair",
+    "Lidl",
+    "Volvo"
+   ]
+  },
+  {
+   "a": "Starbucks",
+   "c": [
+    "#00704A",
+    "#FFFFFF"
+   ],
+   "h": "A coffee chain",
+   "o": [
+    "Starbucks",
+    "Costa Coffee",
+    "Tim Hortons",
+    "Dunkin'"
+   ]
+  },
+  {
+   "a": "McDonald's",
+   "c": [
+    "#DA291C",
+    "#FFC72C"
+   ],
+   "h": "Fast food",
+   "o": [
+    "McDonald's",
+    "Burger King",
+    "KFC",
+    "Wendy's"
+   ]
+  },
+  {
+   "a": "Spotify",
+   "c": [
+    "#1DB954",
+    "#191414"
+   ],
+   "h": "A music app",
+   "o": [
+    "Spotify",
+    "Anghami",
+    "Deezer",
+    "SoundCloud"
+   ]
+  },
+  {
+   "a": "Netflix",
+   "c": [
+    "#E50914",
+    "#000000"
+   ],
+   "h": "Films and series",
+   "o": [
+    "Netflix",
+    "YouTube",
+    "Disney+",
+    "HBO"
+   ]
+  },
+  {
+   "a": "Amazon",
+   "c": [
+    "#FF9900",
+    "#232F3E"
+   ],
+   "h": "An online shop",
+   "o": [
+    "Amazon",
+    "eBay",
+    "Alibaba",
+    "Etsy"
+   ]
+  },
+  {
+   "a": "Google",
+   "c": [
+    "#4285F4",
+    "#EA4335",
+    "#FBBC05",
+    "#34A853"
+   ],
+   "h": "A search engine",
+   "o": [
+    "Google",
+    "Microsoft",
+    "eBay",
+    "Slack"
+   ]
+  },
+  {
+   "a": "Shell",
+   "c": [
+    "#FFD500",
+    "#DD1D21"
+   ],
+   "h": "An oil company",
+   "o": [
+    "Shell",
+    "BP",
+    "TotalEnergies",
+    "ExxonMobil"
+   ]
+  },
+  {
+   "a": "BP",
+   "c": [
+    "#009B3A",
+    "#FFE600"
+   ],
+   "h": "A British oil company",
+   "o": [
+    "BP",
+    "Shell",
+    "Saudi Aramco",
+    "ADNOC"
+   ]
+  },
+  {
+   "a": "DHL",
+   "c": [
+    "#FFCC00",
+    "#D40511"
+   ],
+   "h": "Parcels and delivery",
+   "o": [
+    "DHL",
+    "UPS",
+    "FedEx",
+    "Aramex"
+   ]
+  },
+  {
+   "a": "UPS",
+   "c": [
+    "#351C15",
+    "#FFB500"
+   ],
+   "h": "Parcels and delivery",
+   "o": [
+    "UPS",
+    "DHL",
+    "FedEx",
+    "Aramex"
+   ]
+  },
+  {
+   "a": "Barclays",
+   "c": [
+    "#00AEEF"
+   ],
+   "h": "A British bank",
+   "o": [
+    "Barclays",
+    "HSBC",
+    "Lloyds",
+    "NatWest"
+   ]
+  },
+  {
+   "a": "HSBC",
+   "c": [
+    "#DB0011",
+    "#FFFFFF"
+   ],
+   "h": "A bank born in Hong Kong",
+   "o": [
+    "HSBC",
+    "Santander",
+    "Barclays",
+    "Bank of America"
+   ]
+  },
+  {
+   "a": "Santander",
+   "c": [
+    "#EC0000"
+   ],
+   "h": "A Spanish bank",
+   "o": [
+    "Santander",
+    "HSBC",
+    "BBVA",
+    "Société Générale"
+   ]
+  },
+  {
+   "a": "ING",
+   "c": [
+    "#FF6200"
+   ],
+   "h": "A Dutch bank",
+   "o": [
+    "ING",
+    "ABN AMRO",
+    "Rabobank",
+    "BNP Paribas"
+   ]
+  },
+  {
+   "a": "Tiffany & Co.",
+   "c": [
+    "#0ABAB5"
+   ],
+   "h": "A New York jeweller",
+   "o": [
+    "Tiffany & Co.",
+    "Cartier",
+    "Pandora",
+    "Swarovski"
+   ]
+  },
+  {
+   "a": "Hermès",
+   "c": [
+    "#F37021"
+   ],
+   "h": "A French luxury house",
+   "o": [
+    "Hermès",
+    "Chanel",
+    "Dior",
+    "Louis Vuitton"
+   ]
+  },
+  {
+   "a": "Heineken",
+   "c": [
+    "#008200",
+    "#E1001A"
+   ],
+   "h": "A Dutch beer",
+   "o": [
+    "Heineken",
+    "Carlsberg",
+    "Stella Artois",
+    "Almaza"
+   ]
+  },
+  {
+   "a": "Visa",
+   "c": [
+    "#1A1F71",
+    "#F7B600"
+   ],
+   "h": "You pay with it",
+   "o": [
+    "Visa",
+    "Mastercard",
+    "American Express",
+    "PayPal"
+   ]
+  },
+  {
+   "a": "Mastercard",
+   "c": [
+    "#EB001B",
+    "#F79E1B"
+   ],
+   "h": "You pay with it",
+   "o": [
+    "Mastercard",
+    "Visa",
+    "American Express",
+    "PayPal"
+   ]
+  },
+  {
+   "a": "easyJet",
+   "c": [
+    "#FF6600",
+    "#FFFFFF"
+   ],
+   "h": "A budget airline",
+   "o": [
+    "easyJet",
+    "Ryanair",
+    "Wizz Air",
+    "Vueling"
+   ]
+  },
+  {
+   "a": "Ryanair",
+   "c": [
+    "#073590",
+    "#F1C933"
+   ],
+   "h": "A budget airline",
+   "o": [
+    "Ryanair",
+    "easyJet",
+    "Wizz Air",
+    "Lufthansa"
+   ]
+  },
+  {
+   "a": "Lego",
+   "c": [
+    "#E3000B",
+    "#FFED00"
+   ],
+   "h": "Toys from Denmark",
+   "o": [
+    "Lego",
+    "Playmobil",
+    "Hasbro",
+    "Mattel"
+   ]
+  },
+  {
+   "a": "LinkedIn",
+   "c": [
+    "#0A66C2",
+    "#FFFFFF"
+   ],
+   "h": "Where you post about your new job",
+   "o": [
+    "LinkedIn",
+    "Facebook",
+    "Twitter",
+    "Zoom"
+   ]
+  },
+  {
+   "a": "WhatsApp",
+   "c": [
+    "#25D366",
+    "#FFFFFF"
+   ],
+   "h": "A messaging app",
+   "o": [
+    "WhatsApp",
+    "Telegram",
+    "Signal",
+    "Messenger"
+   ]
+  },
+  {
+   "a": "Deutsche Telekom",
+   "c": [
+    "#E20074"
+   ],
+   "h": "A German phone company",
+   "o": [
+    "Deutsche Telekom",
+    "Vodafone",
+    "Orange",
+    "Telefónica"
+   ]
+  },
+  {
+   "a": "Orange",
+   "c": [
+    "#FF7900",
+    "#000000"
+   ],
+   "h": "A French phone company",
+   "o": [
+    "Orange",
+    "Vodafone",
+    "SFR",
+    "Bouygues"
+   ]
+  },
+  {
+   "a": "Vodafone",
+   "c": [
+    "#E60000",
+    "#FFFFFF"
+   ],
+   "h": "A British phone company",
+   "o": [
+    "Vodafone",
+    "O2",
+    "EE",
+    "Three"
+   ]
+  },
+  {
+   "a": "Milka",
+   "c": [
+    "#7D69AC",
+    "#FFFFFF"
+   ],
+   "h": "Chocolate",
+   "o": [
+    "Milka",
+    "Cadbury",
+    "Lindt",
+    "Toblerone"
+   ]
+  }
  ]
 }
