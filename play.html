@@ -103,7 +103,7 @@
     <a class="back" href="#">&larr; All games</a>
     <span class="pill">Endless</span>
     <h2>Guess the brand</h2>
-    <p class="how">No logo, no name, just the brand's colours and one hint. Keep going until you miss.</p>
+    <p class="how">No logo, no name, no hint, just the brand's colours. Keep going until you miss.</p>
     <div class="ui" id="col"></div>
   </section>
 
@@ -212,7 +212,7 @@ hmNext();hmDraw();
 var cl=document.getElementById('col'),cstreak=0,cbest=store.get('colbest')||0,cdeck=[],CB,cs=null,copts;
 function cnext(){if(!cdeck.length)cdeck=G.colors.map(function(_,i){return i}).sort(function(){return Math.random()-.5});CB=G.colors[cdeck.pop()];copts=CB.o.slice().sort(function(){return Math.random()-.5});cs=null}
 function colDraw(){
-  var h='<div class="sw">'+CB.c.map(function(c){var col=Array.isArray(c)?c[0]:c,w=Array.isArray(c)?c[1]:1;return '<div style="background:'+col+';flex:'+w+'"></div>'}).join('')+'</div><p class="msg" style="margin:0 0 4px">Hint: '+CB.h+'</p><div class="row">';
+  var h='<div class="sw">'+CB.c.map(function(c){var col=Array.isArray(c)?c[0]:c,w=Array.isArray(c)?c[1]:1;return '<div style="background:'+col+';flex:'+w+'"></div>'}).join('')+'</div><div class="row">';
   copts.forEach(function(o){var cls='';if(cs!==null){if(o===CB.a)cls=' ok';else if(o===cs)cls=' no'}h+='<button class="gb'+cls+'" data-o="'+o.replace(/"/g,'&quot;')+'" '+(cs!==null?'disabled':'')+'>'+o+'</button>'});
   h+='</div>';
   if(cs===null)h+='<p class="msg">Streak: <b>'+cstreak+'</b> · Best: '+cbest+'</p>';
