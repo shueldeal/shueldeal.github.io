@@ -1,5 +1,38 @@
 [
  {
+  "slug": "france-nuclear",
+  "url": "https://shueldeal.com/france-nuclear.html",
+  "title": "No money, but still going nuclear",
+  "subtitle": "France is in recession, owes almost €3.6 trillion and pays close to 4.5% to borrow for ten years. It just approved six new reactors and a bigger nuclear arsenal anyway.",
+  "date": "2026-12-15",
+  "tag": "Economics 101",
+  "cover": "https://images.unsplash.com/photo-1689456852106-f9531a517c8b?w=1080&q=80",
+  "read": 2,
+  "kpis": [
+   [
+    "€3,596bn",
+    "public debt, 119% of GDP"
+   ],
+   [
+    "4.46%",
+    "10-year borrowing cost"
+   ],
+   [
+    "€72.8bn",
+    "six new EPR2 reactors"
+   ],
+   [
+    "~€8bn",
+    "nuclear weapons budget in 2027"
+   ]
+  ],
+  "figures": [
+   "EDF approved six new reactors on 10 December",
+   "France will grow its nuclear arsenal for the first time since 1992",
+   "Interest on state debt reaches €71.9bn in the 2027 budget"
+  ]
+ },
+ {
   "slug": "man-united",
   "url": "https://shueldeal.com/man-united.html",
   "title": "Manchester United could go down. Its shares just went up 14%.",
