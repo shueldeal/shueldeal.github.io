@@ -1,5 +1,38 @@
 [
  {
+  "slug": "belgium-budget",
+  "url": "https://shueldeal.com/belgium-budget.html",
+  "title": "Belgium's government fell over the budget. Investors sent the bill on Monday.",
+  "subtitle": "Five parties could not agree on how to save €10 billion. The prime minister resigned on Saturday, and by Monday Belgium was paying more to borrow.",
+  "date": "2026-12-15",
+  "tag": "Politics & Policy",
+  "cover": "https://images.unsplash.com/photo-1678009859905-e11e9f9d81fc?w=1080&q=80",
+  "read": 2,
+  "kpis": [
+   [
+    "€10bn",
+    "savings the coalition wanted by 2029"
+   ],
+   [
+    "110%",
+    "debt compared with the economy"
+   ],
+   [
+    "4%+",
+    "10-year borrowing cost"
+   ],
+   [
+    "541 days",
+    "Belgium's record without a government"
+   ]
+  ],
+  "figures": [
+   "Prime Minister Bart De Wever resigned on Saturday 12 December",
+   "The five coalition parties split over cuts to healthcare and wages",
+   "Borrowing costs now almost one point above Germany's"
+  ]
+ },
+ {
   "slug": "cedarslink",
   "url": "https://shueldeal.com/cedarslink.html",
   "title": "\"Anyone flying to Beirut?\" Now there's an app for that",
