@@ -1,5 +1,38 @@
 [
  {
+  "slug": "man-united",
+  "url": "https://shueldeal.com/man-united.html",
+  "title": "Manchester United could go down. Its shares just went up 14%.",
+  "subtitle": "Second from bottom in the Premier League, yet worth about half a billion dollars more in a single day. A Saudi takeover rumour, 20 years of Glazer debt, and what investors are really buying.",
+  "date": "2026-12-15",
+  "tag": "Public Markets",
+  "cover": "https://images.unsplash.com/photo-1642763907630-17bad0853f15?w=1080&q=80",
+  "read": 2,
+  "kpis": [
+   [
+    "+14%",
+    "share jump on 8 December"
+   ],
+   [
+    "$8bn to $10bn",
+    "rumoured Saudi price"
+   ],
+   [
+    "£790m",
+    "Glazer takeover in 2005"
+   ],
+   [
+    "2013",
+    "last league title"
+   ]
+  ],
+  "figures": [
+   "A Saudi group held early talks; no formal offer yet",
+   "The team is second from bottom in the Premier League",
+   "Since 2005 the club has paid over £1bn in interest and debt costs"
+  ]
+ },
+ {
   "slug": "belgium-budget",
   "url": "https://shueldeal.com/belgium-budget.html",
   "title": "Belgium needed to cut €10 billion. It cut the government instead.",
