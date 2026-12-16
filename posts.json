@@ -2,34 +2,34 @@
  {
   "slug": "france-nuclear",
   "url": "https://shueldeal.com/france-nuclear.html",
-  "title": "No money, but still going nuclear",
-  "subtitle": "France is in recession, owes almost €3.6 trillion and pays close to 4.5% to borrow for ten years. It just approved six new reactors and a bigger nuclear arsenal anyway.",
+  "title": "Half of Europe wants nuclear power. France is paying for it anyway.",
+  "subtitle": "France just approved six new reactors for €72.8 billion while borrowing at close to 4.5%. Its neighbours are split down the middle on whether nuclear is the future or a mistake.",
   "date": "2026-12-15",
   "tag": "Economics 101",
   "cover": "https://images.unsplash.com/photo-1689456852106-f9531a517c8b?w=1080&q=80",
   "read": 2,
   "kpis": [
    [
-    "€3,596bn",
-    "public debt, 119% of GDP"
-   ],
-   [
-    "4.46%",
-    "10-year borrowing cost"
+    "68%",
+    "of France's electricity is nuclear"
    ],
    [
     "€72.8bn",
-    "six new EPR2 reactors"
+    "six new reactors"
    ],
    [
-    "~€8bn",
-    "nuclear weapons budget in 2027"
+    "14",
+    "EU countries in the Nuclear Alliance"
+   ],
+   [
+    "4.46%",
+    "France's 10-year borrowing cost"
    ]
   ],
   "figures": [
-   "EDF approved six new reactors on 10 December",
-   "France will grow its nuclear arsenal for the first time since 1992",
-   "Interest on state debt reaches €71.9bn in the 2027 budget"
+   "EDF approved six EPR2 reactors on 10 December",
+   "Germany, Austria and Spain lead the renewables-first camp",
+   "Brussels proposed EU funding for nuclear for the first time"
   ]
  },
  {
