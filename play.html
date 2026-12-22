@@ -62,6 +62,29 @@
 .back{display:block;margin:0 0 12px;font:14px system-ui,-apple-system,sans-serif;color:var(--red);text-decoration:none}
 .games .game{display:none}.games .game.show{display:block}
 @media(max-width:600px){.lv span{display:none}.hl{grid-template-columns:1fr}.slider{grid-template-columns:90px 1fr 60px}}
+.wbsub{margin:0 0 8px;font:italic 17px Georgia,serif;color:var(--red)}
+.wbst{background:#F0ECE4;border-radius:10px;padding:12px 14px;margin:0 0 14px}
+.wbg{border-top:1px solid var(--rule);padding:12px 0 6px}
+.wbg h3{margin:0 0 6px;font:700 17px Georgia,serif}
+.wba{display:grid;grid-template-columns:210px 1fr 92px;gap:12px;align-items:center;margin:10px 0}
+.ends b{font-weight:600}.wba label{align-self:start}.wba label b{display:block;font-weight:600}.wba label small{display:block;font-size:12.5px;line-height:1.35;color:var(--mute)}
+.wba input{-webkit-appearance:none;appearance:none;width:100%;margin:0;height:32px;background:none;cursor:pointer;--a:50%;--b:50%;--c:#a39b90}
+.wba input::-webkit-slider-runnable-track{height:8px;border-radius:99px;background:linear-gradient(90deg,#e9e3d9 var(--a),var(--c) var(--a),var(--c) var(--b),#e9e3d9 var(--b))}
+.wba input::-moz-range-track{height:8px;border-radius:99px;background:linear-gradient(90deg,#e9e3d9 var(--a),var(--c) var(--a),var(--c) var(--b),#e9e3d9 var(--b))}
+.wba input::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-8px;border-radius:50%;background:var(--c);border:3px solid #fff;box-shadow:0 0 0 1px var(--c)}
+.wba input::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--c);border:3px solid #fff;box-shadow:0 0 0 1px var(--c)}
+.wba input:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:8px}.wba.up input{--c:#2E5E3A}.wba.dn input{--c:#7A1F2B}
+.wba output{white-space:nowrap;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}.wba.up .ends span:last-child,.wba.up output{color:#2E5E3A}.wba.dn .ends span:first-child,.wba.dn output{color:#7A1F2B}
+.ends{grid-column:2;grid-row:2;margin-top:-10px;display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute)}
+.wbq{display:flex;gap:8px;margin-top:6px}.wbq button{flex:1;border:1px solid var(--rule);background:#fff;border-radius:8px;padding:9px;font:600 14px system-ui,-apple-system,sans-serif;color:#2E5E3A;cursor:pointer}.wbq button+button{color:#7A1F2B}
+.wbsum{position:sticky;bottom:0;background:#fff;border-top:2px solid var(--ink);padding:12px 0;margin-top:8px}
+
+.wbsum p{margin:4px 0;font-size:14px}
+.wbf{padding-top:12px}.wbf input[type=email]{width:100%;box-sizing:border-box;border:1px solid var(--ink);border-radius:8px;padding:12px;font:16px system-ui,-apple-system,sans-serif;background:#fff;color:var(--ink)}
+.wbf .ck{display:flex;gap:10px;align-items:flex-start;margin:10px 0;font-size:14px}.wbf .ck input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:#7A1F2B}
+.wbt{border:2px solid var(--ink);border-radius:12px;padding:16px;margin:0 0 14px}.wbt h3{margin:0 0 6px;font:700 19px Georgia,serif}.wbt ul{list-style:none;padding:0;margin:8px 0}.wbt li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-top:1px solid var(--rule)}
+.wbt .big{font:700 32px Georgia,serif}.wbt .u{color:#2E5E3A;font-weight:600}.wbt .d{color:#7A1F2B;font-weight:600}
+@media(max-width:600px){.wba{grid-template-columns:1fr 92px;gap:2px 10px;margin:14px 0}.wba>input{grid-column:1/-1;grid-row:2}.ends{grid-column:1/-1;grid-row:3;margin-top:0}}
 </style>
 </head>
 <body>
@@ -72,13 +95,13 @@
 </div></header>
 <main class="wrap">
   <h1 class="sechead">Play</h1>
-  <p class="secintro">Quick games on money, companies and markets. Play as long as you like, plus a new portfolio round every week. Pick a game, then share your score.</p>
+  <p class="secintro">Quick games on money, companies and markets. Play as long as you like, plus a new $100,000 bet every second Wednesday. Pick a game, then share your score.</p>
 <div class="menu" id="menu" role="list">
     <a class="tile" href="#higher-lower"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><rect x="12" y="24" width="12" height="22" rx="2" fill="#2E5E3A"/><rect x="32" y="14" width="12" height="32" rx="2" fill="#7A1F2B"/><path d="M18 18l-5 5h10z" fill="#2E5E3A"/><path d="M38 6l-5 5h10z" fill="#7A1F2B"/></svg><div><span class="pill">Endless</span><b>Higher or Lower</b><span>Giants, big companies or known brands. Tap the one that sells more.</span></div></a>
     <a class="tile" href="#spot-the-fake"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><rect x="9" y="11" width="38" height="8" rx="3" fill="#2E5E3A"/><rect x="9" y="24" width="38" height="8" rx="3" fill="#7A1F2B"/><rect x="9" y="37" width="38" height="8" rx="3" fill="#2E5E3A"/><path d="M22 22l12 12M34 22L22 34" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><div><span class="pill">Endless</span><b>Spot the fake</b><span>Three money facts, one is made up. How long can you last?</span></div></a>
     <a class="tile" href="#guess-the-brand"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><rect x="9" y="14" width="12" height="28" rx="3" fill="#7399C6"/><rect x="22" y="14" width="12" height="28" rx="3" fill="#DA291C"/><rect x="35" y="14" width="12" height="28" rx="3" fill="#FFC72C"/></svg><div><span class="pill">Endless</span><b>Guess the brand</b><span>Only its colours. How many can you name in a row?</span></div></a>
     <a class="tile" href="#hangman"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><polyline points="8,18 16,14 24,22 32,20 40,34 48,44" fill="none" stroke="#7A1F2B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="10" y="44" width="8" height="5" rx="1.5" fill="#2E5E3A"/><rect x="20" y="44" width="8" height="5" rx="1.5" fill="#2E5E3A"/><rect x="30" y="44" width="8" height="5" rx="1.5" fill="#a39b90"/></svg><div><span class="pill">Endless</span><b>Hangman</b><span>Guess the money word before the market crashes.</span></div></a>
-    <a class="tile" href="#portfolio-week"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><circle cx="28" cy="28" r="17" fill="#2E5E3A"/><path d="M28 28V11a17 17 0 0 1 16.2 22.2z" fill="#7A1F2B"/><path d="M28 28l16.2 5.2A17 17 0 0 1 32 44.5z" fill="#C9A227"/></svg><div><span class="pill">Weekly</span><b>Portfolio week</b><span>Split €10,000. See how you did a week later.</span></div></a>
+    <a class="tile" href="#wednesday-bet"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="12" fill="#F0ECE4"/><circle cx="28" cy="28" r="17" fill="#2E5E3A"/><path d="M28 28V11a17 17 0 0 1 16.2 22.2z" fill="#7A1F2B"/><path d="M28 28l16.2 5.2A17 17 0 0 1 32 44.5z" fill="#C9A227"/></svg><div><span class="pill">Every two weeks</span><b>The $100k Portfolio</b><span>The bi-monthly Wednesday bet. Go long or short, see how you did 14 days later.</span></div></a>
   </div>
   <div class="games">
 
@@ -115,13 +138,14 @@
     <div class="ui" id="hm"></div>
   </section>
 
-  <section class="game" id="g-pf" data-h="portfolio-week">
+  <section class="game" id="g-wb" data-h="wednesday-bet">
     <a class="back" href="#">&larr; All games</a>
-    <span class="pill">Weekly</span>
-    <h2>Portfolio week</h2>
-    <p class="how">Split €10,000 between US shares, Europe's biggest companies, gold, bitcoin and cash at the weekend. Next weekend, see how you did. Just a game, no real money.</p>
-    <div class="ui" id="pf"></div>
-    <p class="src">US shares = the S&amp;P 500 (500 big US companies). Europe = the Euro Stoxx 50 (the 50 biggest companies in the eurozone, like ASML, LVMH and SAP). Gold = price per ounce in US dollars. Results use Friday closing prices, posted every Saturday morning. Picks open Saturday and Sunday.</p>
+    <span class="pill">Every two weeks</span>
+    <h2>The $100k Portfolio</h2>
+    <p class="wbsub">The bi-monthly Wednesday bet</p>
+    <p class="how">You get a pretend $100,000. Slide right if you think something will rise, left if you think it will fall. Your money splits evenly between your picks. After 14 days, we email you what happened and why.</p>
+    <div class="ui" id="wb"></div>
+    <p class="src">Results compare closing prices on the first and last Wednesday. Stocks, bonds, gold and oil follow well-known funds or indexes. Borrowing is free in this game. In real life it is not, and betting on a fall can cost you more than you put in.</p>
   </section>
 
   </div>
@@ -228,45 +252,83 @@ cnext();colDraw();
 
 }).catch(function(){['hl','fake','col','hm'].forEach(function(id){document.getElementById(id).innerHTML='<p class="msg">Could not load the game. Please refresh.</p>'})});
 
-// PORTFOLIO WEEK
-var A=[["us","US shares"],["eu","Europe top 50"],["gold","Gold"],["btc","Bitcoin"],["cash","Cash"]];
-var pf=document.getElementById('pf');
-function lastFriday(d){var x=new Date(d);var back=(x.getDay()+2)%7;x.setDate(x.getDate()-back);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')}
-function addDays(s,n){var p=s.split('-');var x=new Date(+p[0],+p[1]-1,+p[2]+n);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')}
-function nice(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}
-fetch('prices.json?k='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return {}}).then(function(P){
-  var now=new Date(),wkend=now.getDay()===6||now.getDay()===0,start=lastFriday(now),mine=store.get('pf')||[],h='';
-  mine.forEach(function(r){var s=P[r.start],e=P[addDays(r.start,7)];
-    if(s&&e){var tot=0;A.forEach(function(x){var k=x[0],g=k==='cash'?1:e[k]/s[k];tot+=r.w[k]*100*g});var pct=(tot/10000-1)*100;
-      r.res=Math.round(tot);h+='<p class="msg">Week of '+nice(addDays(r.start,3))+': your €10,000 became <b>€'+Math.round(tot).toLocaleString('en-GB')+'</b> ('+(pct>=0?'+':'')+pct.toFixed(1)+'%).</p>'}
-    else h+='<p class="msg">Week of '+nice(addDays(r.start,3))+': locked in. Results next Saturday.</p>'});
-  var have=mine.some(function(r){return r.start===start});
-  if(start<'2026-12-18'){pf.innerHTML='<p class="msg"><b>The first round opens on Saturday 19 December.</b> Pick your mix that weekend, and see your result on Saturday 26 December.</p>';return;}
-  if(wkend&&!have){
-    var w={us:20,eu:20,gold:20,btc:20,cash:20};
-    h+='<p class="msg" style="margin-bottom:4px"><b>This week\'s round is open.</b> Spread 100% of your €10,000:</p>';
-    A.forEach(function(x){h+='<div class="slider"><label for="s-'+x[0]+'">'+x[1]+'</label><input type="range" min="0" max="100" step="5" value="20" id="s-'+x[0]+'"><span id="v-'+x[0]+'">20%</span></div>'});
-    h+='<p class="msg" id="pfsum">Total: 100%</p><div class="row"><button class="gb main" id="pflock">Lock in my picks</button></div>';
-    pf.innerHTML=h;
-    function upd(){var t=0;A.forEach(function(x){var v=+document.getElementById('s-'+x[0]).value;w[x[0]]=v;t+=v;document.getElementById('v-'+x[0]).textContent=v+'%'});var s=document.getElementById('pfsum');s.innerHTML='Total: <b>'+t+'%</b>'+(t!==100?' (needs to be 100%)':'');document.getElementById('pflock').disabled=t!==100}
-    A.forEach(function(x){document.getElementById('s-'+x[0]).oninput=upd});
-    document.getElementById('pflock').onclick=function(){mine.push({start:start,w:Object.assign({},w)});store.set('pf',mine);location.reload()};
-  } else {
-    if(!wkend&&!have)h+='<p class="msg">Picks open on Saturday and Sunday. Come back at the weekend.</p>';
-    if(!h)h='<p class="msg">Picks open on Saturday and Sunday.</p>';
-    pf.innerHTML=h;
-  }
-});
 })();
 </script>
 
 <script>
 (function(){
-function route(){var h=location.hash.slice(1),found=false;
+function route(){var h=location.hash.slice(1),found=false;if(h==='portfolio-week')h='wednesday-bet';
   document.querySelectorAll('.game').forEach(function(g){var on=g.dataset.h===h;g.classList.toggle('show',on);if(on)found=true});
   document.getElementById('menu').hidden=found;
   if(found)window.scrollTo(0,document.querySelector('.sechead').offsetTop-10);}
 window.addEventListener('hashchange',route);route();
+})();
+</script>
+<script>
+// THE WEDNESDAY BET (14 days, starts every second Wednesday from 23 Dec 2026)
+(function(){
+var FORM={url:'https://docs.google.com/forms/d/e/1FAIpQLSfk7dNO8OUCmtNTWiNHbRjNUSc_CTHvj2TuLiRCsGUZRprD7Q/formResponse',email:'entry.708477063',round:'entry.760747243',picks:'entry.938286819'};
+var FIRST='2026-12-23',DAYS=14,START=100000;
+var G=[
+["Stocks",[["us","US stocks","The 500 biggest US companies"],["eu","European stocks","50 giants, like ASML and LVMH"],["world","Overall world stocks","About 1,300 companies from rich countries"]]],
+["Bonds (loans to governments and big companies)",[["usb","US bonds","Loans made in the US"],["eub","EU bonds","Loans made in euros"]]],
+["Gold, oil and bitcoin",[["gold","Gold",""],["oil","Oil","Brent, the main world price"],["btc","Bitcoin",""]]]];
+var N={},K=[];G.forEach(function(g){g[1].forEach(function(a){N[a[0]]=a[1];K.push(a[0])})});
+var box=document.getElementById('wb');if(!box)return;
+function get(){try{return JSON.parse(localStorage.getItem('sd_bet'))||[]}catch(e){return []}}
+function put(v){try{localStorage.setItem('sd_bet',JSON.stringify(v))}catch(e){}}
+var mine=get(),w={}; // w[key]=how hard you bet, from -2 to 2. The money splits evenly between the picks
+function add(s,n){var d=new Date(s+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)}
+function nice(s){return new Date(s+'T12:00:00Z').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'})}
+// date and hour in Copenhagen, so everyone shares one deadline (22:00, when New York closes)
+function cph(){var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Copenhagen',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});return p.year+'-'+p.month+'-'+p.day+' '+p.hour}
+function next(){var s=FIRST,n=cph();while(s+' 22'<=n)s=add(s,DAYS);return s}
+function usd(v){return (v<0?'-':'')+'$'+Math.abs(Math.round(v)).toLocaleString('en-US')}
+function lab(m){return !m?'No bet':(m>0?'Long ':'Short ')+(m>0?'':'-')+Math.abs(m)+'x'}
+function stake(p){return START/(K.filter(function(k){return p[k]}).length||1)}
+function list(p,r){var s=stake(p);return '<ul>'+K.filter(function(k){return p[k]}).map(function(k){var m=p[k],x=r&&r[k]!=null?s*m*r[k]:null;return '<li><span>'+N[k]+' <span class="'+(m>0?'u':'d')+'">'+lab(m)+'</span></span>'+(x===null?'<span>'+usd(s)+'</span>':'<span class="'+(x>=0?'u':'d')+'">'+(x>=0?'+':'')+usd(x)+'</span>')+'</li>'}).join('')+'</ul>'}
+function ticket(t,R){var r=R[t.start];
+  if(r&&r.r){var g=K.reduce(function(s,k){return s+(t.p[k]?stake(t.p)*t.p[k]*(r.r[k]||0):0)},0),e=Math.max(0,START+g);
+    return '<div class="wbt"><h3>Result: '+nice(t.start)+' to '+nice(add(t.start,DAYS))+'</h3><div class="big '+(g>=0?'u':'d')+'">'+usd(e)+'</div><p style="margin:2px 0">You '+(g>=0?'made ':'lost ')+usd(Math.abs(e-START))+' ('+(g>=0?'+':'-')+Math.abs((e-START)/START*100).toFixed(1)+'%)</p>'+list(t.p,r.r)+(r.why?'<p style="margin:8px 0 0"><b>Why?</b> '+r.why+'</p>':'')+'</div>'}
+  return '<div class="wbt"><h3>Your bet is locked in</h3><p style="margin:0">Starts '+nice(t.start)+'. Results '+nice(add(t.start,DAYS))+', by email the morning after.</p>'+list(t.p)+'<div class="row"><button class="gb" data-share="1">Challenge a friend</button></div></div>'}
+function draw(R){
+  var s=next(),have=mine.some(function(t){return t.start===s}),h=mine.slice().reverse().map(function(t){return ticket(t,R)}).join('');
+  if(!have){
+    h+='<div class="wbst"><b>Next bet: '+nice(s)+' to '+nice(add(s,DAYS))+'.</b><br>Lock in your picks before Wednesday 22:00 CET.</div>';
+    h+=G.map(function(g){return '<div class="wbg"><h3>'+g[0]+'</h3>'+g[1].map(function(a){return '<div class="wba" id="r-'+a[0]+'"><label for="b-'+a[0]+'"><b>'+a[1]+'</b>'+(a[2]?'<small>'+a[2]+'</small>':'')+'</label><input type="range" min="-2" max="2" step="0.5" value="0" id="b-'+a[0]+'" data-k="'+a[0]+'"><span class="ends" aria-hidden="true"><span><b>Short</b> (bet against it)</span><span><b>Long</b> (bet it goes up)</span></span><output for="b-'+a[0]+'">No bet</output></div>'}).join('')+'</div>'}).join('');
+    h+='<div class="wbsum"><div style="display:flex;justify-content:space-between;gap:10px"><b id="wbu"></b><a href="#" id="wbr" style="font-size:14px">Start over</a></div><p id="wbx"></p><div class="wbq"><button type="button" id="wbL">All long</button><button type="button" id="wbS">All short</button></div></div>';
+    h+='<form class="wbf" id="wbf" novalidate><label for="wbe"><b>Where do we send the result?</b></label><input type="email" id="wbe" autocomplete="email" placeholder="you@example.com" required><label class="ck"><input type="checkbox" id="wbc"><span>Yes, email me the results of this bet. We use your email only for the Wednesday Bet and never share it. Reply STOP any time and we delete it.</span></label><div class="row"><button class="gb main" id="wbl">Lock in my bet</button></div><p class="msg" id="wbm" role="alert"></p></form>';
+  }
+  box.innerHTML=h;
+  box.querySelectorAll('[data-share]').forEach(function(b){b.onclick=function(){var t='I just placed my Wednesday Bet with a pretend $100,000. Think you can beat me? https://shueldeal.com/play.html#wednesday-bet';if(navigator.share)navigator.share({text:t}).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){b.textContent='Copied!'})}});
+  if(have)return;
+  w={};
+  function upd(){var n=0,big=0;
+    K.forEach(function(k){var r=document.getElementById('r-'+k),m=w[k]||0,i=r.querySelector('input');r.className='wba'+(m>0?' up':m<0?' dn':'');i.value=m;
+      i.style.setProperty('--a',Math.min(50,50+m*25)+'%');i.style.setProperty('--b',Math.max(50,50+m*25)+'%');i.setAttribute('aria-valuetext',lab(m));r.querySelector('output').textContent=lab(m);if(m){n++;big+=Math.abs(m)}});
+    var s=stake(w);
+    document.getElementById('wbu').textContent=!n?'Your $100,000 is waiting':n===1?'All $100,000 on one pick':n+' picks, '+usd(s)+' on each';
+    document.getElementById('wbx').innerHTML=!n?'<b>Long</b> means you win if it goes up. <b>Short</b> means you win if it goes down. The further you slide, the harder you bet.':'If every pick moves 5% your way, you make <b>'+usd(s*big*.05)+'</b>. If they go 5% the wrong way, you lose the same.'}
+  box.querySelectorAll('[data-k]').forEach(function(i){i.oninput=function(){var m=+i.value;if(m)w[i.dataset.k]=m;else delete w[i.dataset.k];upd()}});
+  function all(s){K.forEach(function(k){w[k]=s*Math.abs(w[k]||1)});upd()}
+  document.getElementById('wbL').onclick=function(){all(1)};document.getElementById('wbS').onclick=function(){all(-1)};
+  document.getElementById('wbr').onclick=function(e){e.preventDefault();w={};upd()};
+  document.getElementById('wbf').onsubmit=function(e){e.preventDefault();
+    var m=document.getElementById('wbm'),em=document.getElementById('wbe').value.trim(),btn=document.getElementById('wbl');
+    if(!K.some(function(k){return w[k]})){m.textContent='Move at least one slider first.';return}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){m.textContent='Please check your email address.';return}
+    if(!document.getElementById('wbc').checked){m.textContent='Please tick the box so we can email you the result.';return}
+    if(next()!==s){draw(R);return}
+    btn.disabled=true;btn.textContent='Locking in...';
+    var p={};K.forEach(function(k){if(w[k])p[k]=w[k]});
+    function done(){mine.push({start:s,p:p});put(mine);draw(R);document.getElementById('g-wb').scrollIntoView()}
+    if(!FORM.url){done();return}
+    var f=new URLSearchParams();f.append(FORM.email,em);f.append(FORM.round,s);f.append(FORM.picks,JSON.stringify(p));
+    fetch(FORM.url,{method:'POST',mode:'no-cors',body:f}).then(done).catch(function(){btn.disabled=false;btn.textContent='Lock in my bet';m.textContent='That did not go through. Check your connection and try again.'})};
+  upd();
+}
+var DEMO=window.BET_DEMO;
+(DEMO?Promise.resolve(DEMO):fetch('bets.json?k='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()})).catch(function(){return {}}).then(draw);
 })();
 </script>
 <script data-goatcounter="https://shueldeal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
