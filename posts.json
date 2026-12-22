@@ -1,452 +1,419 @@
 [
- {
-  "slug": "pe-football",
-  "url": "https://shueldeal.com/pe-football.html",
-  "title": "Football's coming home. So is private equity.",
-  "subtitle": "Investment funds now sit inside more than half of Premier League clubs. Three big deals in three months show the money keeps coming, and England takes the biggest share.",
-  "date": "2026-12-16",
-  "tag": "Private Markets",
-  "cover": "https://shueldeal.com/images/pe-football-map.png",
-  "read": 3,
-  "kpis": [
-   [
-    "55%",
-    "of Premier League clubs have PE money"
-   ],
-   [
-    "~1 in 3",
-    "of Europe's PE-backed top clubs are English"
-   ],
-   [
-    "£5bn",
-    "Chelsea valuation"
-   ],
-   [
-    "£2bn",
-    "for 38% of Liverpool"
-   ]
-  ],
-  "figures": [
-   "Liverpool sold 38% to a Bezos-backed group",
-   "Valencia sold 42% at a €1.25bn valuation",
-   "Clearlake now owns about 87% of Chelsea"
-  ]
- },
- {
-  "slug": "france-nuclear",
-  "url": "https://shueldeal.com/france-nuclear.html",
-  "title": "Half of Europe wants nuclear power. France is paying for it anyway.",
-  "subtitle": "France just approved six new reactors for €72.8 billion while borrowing at close to 4.5%. Its neighbours are split down the middle on whether nuclear is the future or a mistake.",
-  "date": "2026-12-15",
-  "tag": "Economics 101",
-  "cover": "https://images.unsplash.com/photo-1689456852106-f9531a517c8b?w=1080&q=80",
-  "read": 2,
-  "kpis": [
-   [
-    "68%",
-    "of France's electricity is nuclear"
-   ],
-   [
-    "€72.8bn",
-    "six new reactors"
-   ],
-   [
-    "14",
-    "EU countries in the Nuclear Alliance"
-   ],
-   [
-    "4.46%",
-    "France's 10-year borrowing cost"
-   ]
-  ],
-  "figures": [
-   "EDF approved six EPR2 reactors on 10 December",
-   "Germany, Austria and Spain lead the renewables-first camp",
-   "Brussels proposed EU funding for nuclear for the first time"
-  ]
- },
- {
-  "slug": "man-united",
-  "url": "https://shueldeal.com/man-united.html",
-  "title": "Manchester United could go down. Its shares just went up 14%.",
-  "subtitle": "Second from bottom in the Premier League, yet worth about half a billion dollars more in a single day. A Saudi takeover rumour, 20 years of Glazer debt, and what investors are really buying.",
-  "date": "2026-12-15",
-  "tag": "Public Markets",
-  "cover": "https://images.unsplash.com/photo-1642763907630-17bad0853f15?w=1080&q=80",
-  "read": 2,
-  "kpis": [
-   [
-    "+14%",
-    "share jump on 8 December"
-   ],
-   [
-    "$8bn to $10bn",
-    "rumoured Saudi price"
-   ],
-   [
-    "£790m",
-    "Glazer takeover in 2005"
-   ],
-   [
-    "2013",
-    "last league title"
-   ]
-  ],
-  "figures": [
-   "A Saudi group held early talks; no formal offer yet",
-   "The team is second from bottom in the Premier League",
-   "Since 2005 the club has paid over £1bn in interest and debt costs"
-  ]
- },
- {
-  "slug": "belgium-budget",
-  "url": "https://shueldeal.com/belgium-budget.html",
-  "title": "Belgium needed to cut €10 billion. It cut the government instead.",
-  "subtitle": "Five parties could not agree on how to save €10 billion. The prime minister resigned on Saturday, and by Monday Belgium was paying more to borrow.",
-  "date": "2026-12-15",
-  "tag": "Politics & Policy",
-  "cover": "https://images.unsplash.com/photo-1678009859905-e11e9f9d81fc?w=1080&q=80",
-  "read": 2,
-  "kpis": [
-   [
-    "€10bn",
-    "savings the coalition wanted by 2029"
-   ],
-   [
-    "110%",
-    "debt compared with the economy"
-   ],
-   [
-    "4%+",
-    "10-year borrowing cost"
-   ],
-   [
-    "541 days",
-    "Belgium's record without a government"
-   ]
-  ],
-  "figures": [
-   "Prime Minister Bart De Wever resigned on Saturday 12 December",
-   "The five coalition parties split over cuts to healthcare and wages",
-   "Borrowing costs now almost one point above Germany's"
-  ]
- },
- {
-  "slug": "cedarslink",
-  "url": "https://shueldeal.com/cedarslink.html",
-  "title": "\"Anyone flying to Beirut?\" Now there's an app for that",
-  "subtitle": "Every Lebanese abroad knows the message. A Lebanese expat in Paris built an app that pays travellers for their spare kilos.",
-  "date": "2026-12-12",
-  "tag": "Made by Lebanese",
-  "cover": "https://images.unsplash.com/photo-1757865579170-8d64d9aab467?w=1080&q=80",
-  "read": 2,
-  "kpis": [
-   [
-    "June 2026",
-    "CedarsLink launched"
-   ],
-   [
-    "23kg",
-    "checked bag on most MEA economy tickets"
-   ],
-   [
-    "Per kilo",
-    "travellers set their own price"
-   ],
-   [
-    "2",
-    "Lebanese apps chasing the same idea"
-   ]
-  ],
-  "figures": [
-   "Built by Khaled, a Lebanese expat in Paris; travellers are ID-verified",
-   "Payouts via Whish Money to a +961 number",
-   "Rival Wasleh does the same for free"
-  ]
- },
- {
-  "slug": "bank-runs",
-  "url": "https://shueldeal.com/bank-runs.html",
-  "title": "Bank runs: from 1930s America to Silicon Valley to Beirut",
-  "subtitle": "A bank only works if we don't all want our money back on the same day. History keeps testing that promise, and Lebanese savers know the result better than anyone.",
-  "date": "2026-12-12",
-  "tag": "Déjà Vu",
-  "cover": "https://images.unsplash.com/photo-1582139329536-e7284fece509?w=1080&q=80",
-  "read": 3,
-  "kpis": [
-   [
-    "9,000+",
-    "US banks failed, 1930 to 1933"
-   ],
-   [
-    "$42bn",
-    "pulled from SVB in one day"
-   ],
-   [
-    "~$70bn",
-    "Lebanon's financial gap"
-   ],
-   [
-    "$100,000",
-    "max cash back per depositor under the plan"
-   ]
-  ],
-  "figures": [
-   "A bank lends out most of your money, so it can't pay everyone at once",
-   "SVB's run happened on phones, in hours, not weeks",
-   "Lebanon still hasn't decided who takes the loss, seven years on"
-  ]
- },
- {
-  "slug": "dotcom-ai",
-  "url": "https://shueldeal.com/dotcom-ai.html",
-  "title": "The dot-com party, and why the AI boom is playing the same song",
-  "subtitle": "In 2000, companies borrowed billions to build the internet before people were ready to use it. Today, the tech giants are borrowing billions to build for AI. Same song, different dance?",
-  "date": "2026-12-12",
-  "tag": "Déjà Vu",
-  "cover": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1080&q=80",
-  "read": 2,
-  "kpis": [
-   [
-    "$500bn+",
-    "telecom spend building the internet, 1996 to 2000"
-   ],
-   [
-    "$600bn+",
-    "tech giants' planned AI spend this year"
-   ],
-   [
-    "~$600bn",
-    "borrowed for AI worldwide in 2026"
-   ]
-  ],
-  "figures": [
-   "The internet won, but many who paid to build it lost",
-   "Today's giants are far more profitable than the dot-com companies",
-   "Open question: will the giants build the future, or pay for it so someone else gets rich?"
-  ]
- },
- {
-  "slug": "france-greece",
-  "url": "https://shueldeal.com/france-greece.html",
-  "title": "How is lending to a country that went “bankrupt” twice safer than lending to Europe's second biggest economy?",
-  "subtitle": "In 2012 Greece paid around 40% to borrow and wiped out half of what it owed private lenders. Today it borrows more cheaply than France. Here is what that tells you about how markets really work.",
-  "date": "2026-12-12",
-  "tag": "Economics 101",
-  "cover": "https://images.unsplash.com/photo-1555993539-1732b0258235?w=1080&q=80",
-  "read": 3,
-  "kpis": [
-   [
-    "4.50% vs 4.28%",
-    "France vs Greece, Sep 2026"
-   ],
-   [
-    "143.5% vs 117.6%",
-    "Greek vs French debt to GDP"
-   ],
-   [
-    "+1.7% vs -5.1%",
-    "Greek surplus vs French deficit"
-   ]
-  ],
-  "figures": [
-   "Greece defaulted in 2012 and needed three bailouts",
-   "A yield is a bet on your future, not a grade for your past",
-   "Could Europe bail France out? Too big to fail, and maybe too big to rescue"
-  ]
- },
- {
-  "slug": "le-pen-cac40",
-  "url": "https://shueldeal.com/le-pen-cac40.html",
-  "title": "What a Le Pen win could mean for the CAC 40",
-  "subtitle": "Marine Le Pen leads the polls for April's presidential election. Investors are watching France's borrowing costs more than the candidates.",
-  "date": "2026-12-12",
-  "tag": "Politics & Policy",
-  "cover": "https://images.unsplash.com/photo-1575544333501-4ab6479b5bcc?w=1080&q=80",
-  "read": 2,
-  "kpis": [
-   [
-    "April 2027",
-    "first round of the election"
-   ],
-   [
-    "4.47%",
-    "France's 10-year borrowing cost this week"
-   ],
-   [
-    "1.25%",
-    "extra interest France pays vs Germany"
-   ],
-   [
-    "~15%",
-    "share of CAC 40 sales made in France"
-   ]
-  ],
-  "figures": [
-   "Le Pen is eligible after a July appeal ruling; France's top court rules before April",
-   "CAC 40 was Europe's weakest big index in 2024, 2025 and 2026 (Goldman Sachs)",
-   "Markets are voting on France's budget more than on the candidate"
-  ]
- },
- {
-  "slug": "fed-gulf-peg",
-  "url": "https://shueldeal.com/fed-gulf-peg.html",
-  "title": "The Fed raised rates. Riyadh and Abu Dhabi had no choice",
-  "subtitle": "A quarter-point hike in Washington became a quarter-point hike across the Gulf within hours. Here is why, and who pays.",
-  "date": "2026-12-12",
-  "tag": "Politics & Policy",
-  "cover": "https://images.unsplash.com/photo-1784637729389-f24e1d2a8b22?w=1080&q=80",
-  "read": 2,
-  "kpis": [
-   [
-    "4.00 to 4.25%",
-    "new Fed rate range"
-   ],
-   [
-    "4.75%",
-    "Saudi central bank rate"
-   ],
-   [
-    "4.15%",
-    "UAE base rate"
-   ],
-   [
-    "3.75",
-    "riyals per dollar, the peg"
-   ]
-  ],
-  "figures": [
-   "Gulf currencies are pegged to the dollar, so Gulf rates follow the Fed",
-   "Hong Kong, Denmark and (until 2019) Lebanon also pegged their currencies",
-   "Open question: is the peg still the best deal for the next 30 years?"
-  ]
- },
- {
-  "slug": "haqq",
-  "url": "https://shueldeal.com/haqq.html",
-  "title": "Two Lebanese are teaching AI to think like a lawyer",
-  "subtitle": "Beirut's HAQQ raised $3m, signed a deal in Oman and is now chasing a bigger round. The bet: Arab law needs its own AI, not an American one.",
-  "date": "2026-12-12",
-  "tag": "Made by Lebanese",
-  "cover": "https://images.unsplash.com/photo-1761025398335-46ba282030fd?w=1080&q=80",
-  "kpis": [
-   [
-    "$3m",
-    "raised so far, round led by Sowlutions Ventures"
-   ],
-   [
-    "8",
-    "investors in that round"
-   ],
-   [
-    "15,000+",
-    "law firm sign-ups, company figure"
-   ],
-   [
-    "2022",
-    "founded in Beirut"
-   ]
-  ],
-  "figures": [
-   "Free app for regular people on iPhone and Android, with free credits to start",
-   "Covers Lebanese labor, civil, commercial, rental and inheritance law, and quotes the article",
-   "Every Lebanese family's lawyer cousin may finally get his Sunday lunch back"
-  ],
-  "read": 2
- },
- {
-  "slug": "burger-index",
-  "url": "https://shueldeal.com/burger-index.html",
-  "title": "Not every Lebanese student in Madrid is here to party",
-  "subtitle": "Two Lebanese IE graduates just raised $4m to build a live map of what the world's food apps charge, with a Saudi fund leading the round.",
-  "date": "2026-12-12",
-  "tag": "Made by Lebanese",
-  "cover": "https://images.unsplash.com/photo-1570698473651-b2de99bae12f?w=1080&q=80",
-  "kpis": [
-   [
-    "$4m",
-    "seed round, led by Saudi fund Vision Ventures"
-   ],
-   [
-    "38",
-    "countries covered, aiming for 53"
-   ],
-   [
-    "~40",
-    "people on the team"
-   ],
-   [
-    "$1.3m",
-    "earlier round in 2023"
-   ]
-  ],
-  "figures": [
-   "Founders Wassim Berro and Maurice Karam met as MBA students at IE Business School",
-   "Customers include DoorDash, Glovo, Nestlé, McDonald's, Carrefour and Talabat",
-   "Next: pharmacies, then retail in general"
-  ],
-  "read": 2
- },
- {
-  "slug": "ecb-inflation",
-  "url": "https://shueldeal.com/ecb-inflation.html",
-  "title": "How the ECB fought 10.6% inflation, in plain English",
-  "subtitle": "Ten rate hikes in fourteen months. What interest rates actually do, and why it took so long to work.",
-  "date": "2026-12-10",
-  "tag": "Déjà Vu",
-  "cover": "https://images.unsplash.com/photo-1774112168787-39b113156088?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwzfHxmcmFua2Z1cnQlMjBza3lsaW5lfGVufDB8fHx8MTc5NjkyNDcwMnww&ixlib=rb-4.1.0&q=80&w=1080",
-  "kpis": [
-   [
-    "10.6%",
-    "euro area inflation peak"
-   ],
-   [
-    "10",
-    "rate hikes in a row"
-   ],
-   [
-    "+4.5 pts",
-    "deposit rate rise"
-   ],
-   [
-    "4.3%",
-    "inflation by Sep 2023"
-   ]
-  ],
-  "figures": [
-   "Deposit rate went from −0.5% to 4% in 14 months",
-   "Inflation peaked in October 2022",
-   "The ECB's target is 2%"
-  ],
-  "read": 2
- },
- {
-  "slug": "oil-negative",
-  "url": "https://shueldeal.com/oil-negative.html",
-  "title": "The day oil cost less than nothing",
-  "subtitle": "On 20 April 2020, US crude settled at minus $37.63 a barrel. A Saudi-Russian price war and a pandemic explain how.",
-  "date": "2026-12-10",
-  "tag": "Déjà Vu",
-  "cover": "https://images.unsplash.com/photo-1648369000096-109763c11e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwzfHxvaWwlMjBwdW1wJTIwamFja3xlbnwwfHx8fDE3OTY5MjQ3OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-  "kpis": [
-   [
-    "−$37.63",
-    "US oil price at the close, 20 April 2020"
-   ],
-   [
-    "−24.6%",
-    "US oil price drop on 9 March, worst since 1991"
-   ],
-   [
-    "9.7m",
-    "barrels a day OPEC+ agreed to cut"
-   ]
-  ],
-  "figures": [
-   "The US oil price touched −$40.32 during the day",
-   "Its worst one-day fall since 1991 came on 9 March",
-   "The global oil price (Brent) never went negative"
-  ],
-  "read": 2
- }
+  {
+    "slug": "france-nuclear",
+    "url": "https://shueldeal.com/france-nuclear.html",
+    "title": "Two thirds of France's power is nuclear. It just bet €72.8 billion on more.",
+    "subtitle": "France just approved six new reactors for €72.8 billion while borrowing at close to 4.5%. Its neighbours are split down the middle on whether nuclear is the future or a mistake.",
+    "date": "2026-12-15",
+    "tag": "Economics 101",
+    "cover": "https://images.unsplash.com/photo-1689456852106-f9531a517c8b?w=1080&q=80",
+    "read": 2,
+    "kpis": [
+      [
+        "68%",
+        "of France's electricity is nuclear"
+      ],
+      [
+        "€72.8bn",
+        "six new reactors"
+      ],
+      [
+        "14",
+        "EU countries in the Nuclear Alliance"
+      ],
+      [
+        "4.46%",
+        "France's 10-year borrowing cost"
+      ]
+    ],
+    "figures": [
+      "EDF approved six EPR2 reactors on 10 December",
+      "Germany, Austria and Spain lead the renewables-first camp",
+      "Brussels proposed EU funding for nuclear for the first time"
+    ]
+  },
+  {
+    "slug": "man-united",
+    "url": "https://shueldeal.com/man-united.html",
+    "title": "Manchester United could go down. Its shares just went up 14%.",
+    "subtitle": "Second from bottom in the Premier League, yet worth about half a billion dollars more in a single day. A Saudi takeover rumour, 20 years of Glazer debt, and what investors are really buying.",
+    "date": "2026-12-15",
+    "tag": "Public Markets",
+    "cover": "https://images.unsplash.com/photo-1642763907630-17bad0853f15?w=1080&q=80",
+    "read": 2,
+    "kpis": [
+      [
+        "+14%",
+        "share jump on 8 December"
+      ],
+      [
+        "$8bn to $10bn",
+        "rumoured Saudi price"
+      ],
+      [
+        "£790m",
+        "Glazer takeover in 2005"
+      ],
+      [
+        "2013",
+        "last league title"
+      ]
+    ],
+    "figures": [
+      "A Saudi group held early talks; no formal offer yet",
+      "The team is second from bottom in the Premier League",
+      "Since 2005 the club has paid over £1bn in interest and debt costs"
+    ]
+  },
+  {
+    "slug": "belgium-budget",
+    "url": "https://shueldeal.com/belgium-budget.html",
+    "title": "Belgium needed to cut €10 billion. It cut the government instead.",
+    "subtitle": "Five parties could not agree on how to save €10 billion. The prime minister resigned on Saturday, and by Monday Belgium was paying more to borrow.",
+    "date": "2026-12-15",
+    "tag": "Politics & Policy",
+    "cover": "https://images.unsplash.com/photo-1678009859905-e11e9f9d81fc?w=1080&q=80",
+    "read": 2,
+    "kpis": [
+      [
+        "€10bn",
+        "savings the coalition wanted by 2029"
+      ],
+      [
+        "110%",
+        "debt compared with the economy"
+      ],
+      [
+        "4%+",
+        "10-year borrowing cost"
+      ],
+      [
+        "541 days",
+        "Belgium's record without a government"
+      ]
+    ],
+    "figures": [
+      "Prime Minister Bart De Wever resigned on Saturday 12 December",
+      "The five coalition parties split over cuts to healthcare and wages",
+      "Borrowing costs now almost one point above Germany's"
+    ]
+  },
+  {
+    "slug": "cedarslink",
+    "url": "https://shueldeal.com/cedarslink.html",
+    "title": "\"Anyone flying to Beirut?\" Now there's an app for that",
+    "subtitle": "Every Lebanese abroad knows the message. A Lebanese expat in Paris built an app that pays travellers for their spare kilos.",
+    "date": "2026-12-12",
+    "tag": "Made by Lebanese",
+    "cover": "https://images.unsplash.com/photo-1757865579170-8d64d9aab467?w=1080&q=80",
+    "read": 2,
+    "kpis": [
+      [
+        "June 2026",
+        "CedarsLink launched"
+      ],
+      [
+        "23kg",
+        "checked bag on most MEA economy tickets"
+      ],
+      [
+        "Per kilo",
+        "travellers set their own price"
+      ],
+      [
+        "2",
+        "Lebanese apps chasing the same idea"
+      ]
+    ],
+    "figures": [
+      "Built by Khaled, a Lebanese expat in Paris; travellers are ID-verified",
+      "Payouts via Whish Money to a +961 number",
+      "Rival Wasleh does the same for free"
+    ]
+  },
+  {
+    "slug": "bank-runs",
+    "url": "https://shueldeal.com/bank-runs.html",
+    "title": "Bank runs: from 1930s America to Silicon Valley to Beirut",
+    "subtitle": "A bank only works if we don't all want our money back on the same day. History keeps testing that promise, and Lebanese savers know the result better than anyone.",
+    "date": "2026-12-12",
+    "tag": "Déjà Vu",
+    "cover": "https://images.unsplash.com/photo-1582139329536-e7284fece509?w=1080&q=80",
+    "read": 3,
+    "kpis": [
+      [
+        "9,000+",
+        "US banks failed, 1930 to 1933"
+      ],
+      [
+        "$42bn",
+        "pulled from SVB in one day"
+      ],
+      [
+        "~$70bn",
+        "Lebanon's financial gap"
+      ],
+      [
+        "$100,000",
+        "max cash back per depositor under the plan"
+      ]
+    ],
+    "figures": [
+      "A bank lends out most of your money, so it can't pay everyone at once",
+      "SVB's run happened on phones, in hours, not weeks",
+      "Lebanon still hasn't decided who takes the loss, seven years on"
+    ]
+  },
+  {
+    "slug": "dotcom-ai",
+    "url": "https://shueldeal.com/dotcom-ai.html",
+    "title": "The dot-com party, and why the AI boom is playing the same song",
+    "subtitle": "In 2000, companies borrowed billions to build the internet before people were ready to use it. Today, the tech giants are borrowing billions to build for AI. Same song, different dance?",
+    "date": "2026-12-12",
+    "tag": "Déjà Vu",
+    "cover": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1080&q=80",
+    "read": 2,
+    "kpis": [
+      [
+        "$500bn+",
+        "telecom spend building the internet, 1996 to 2000"
+      ],
+      [
+        "$600bn+",
+        "tech giants' planned AI spend this year"
+      ],
+      [
+        "~$600bn",
+        "borrowed for AI worldwide in 2026"
+      ]
+    ],
+    "figures": [
+      "The internet won, but many who paid to build it lost",
+      "Today's giants are far more profitable than the dot-com companies",
+      "Open question: will the giants build the future, or pay for it so someone else gets rich?"
+    ]
+  },
+  {
+    "slug": "france-greece",
+    "url": "https://shueldeal.com/france-greece.html",
+    "title": "How is lending to a country that went “bankrupt” twice safer than lending to Europe's second biggest economy?",
+    "subtitle": "In 2012 Greece paid around 40% to borrow and wiped out half of what it owed private lenders. Today it borrows more cheaply than France. Here is what that tells you about how markets really work.",
+    "date": "2026-12-12",
+    "tag": "Economics 101",
+    "cover": "https://images.unsplash.com/photo-1555993539-1732b0258235?w=1080&q=80",
+    "read": 3,
+    "kpis": [
+      [
+        "4.50% vs 4.28%",
+        "France vs Greece, Sep 2026"
+      ],
+      [
+        "143.5% vs 117.6%",
+        "Greek vs French debt to GDP"
+      ],
+      [
+        "+1.7% vs -5.1%",
+        "Greek surplus vs French deficit"
+      ]
+    ],
+    "figures": [
+      "Greece defaulted in 2012 and needed three bailouts",
+      "A yield is a bet on your future, not a grade for your past",
+      "Could Europe bail France out? Too big to fail, and maybe too big to rescue"
+    ]
+  },
+  {
+    "slug": "le-pen-cac40",
+    "url": "https://shueldeal.com/le-pen-cac40.html",
+    "title": "What a Le Pen win could mean for the CAC 40",
+    "subtitle": "Marine Le Pen leads the polls for April's presidential election. Investors are watching France's borrowing costs more than the candidates.",
+    "date": "2026-12-12",
+    "tag": "Politics & Policy",
+    "cover": "https://images.unsplash.com/photo-1575544333501-4ab6479b5bcc?w=1080&q=80",
+    "read": 2,
+    "kpis": [
+      [
+        "April 2027",
+        "first round of the election"
+      ],
+      [
+        "4.47%",
+        "France's 10-year borrowing cost this week"
+      ],
+      [
+        "1.25%",
+        "extra interest France pays vs Germany"
+      ],
+      [
+        "~15%",
+        "share of CAC 40 sales made in France"
+      ]
+    ],
+    "figures": [
+      "Le Pen is eligible after a July appeal ruling; France's top court rules before April",
+      "CAC 40 was Europe's weakest big index in 2024, 2025 and 2026 (Goldman Sachs)",
+      "Markets are voting on France's budget more than on the candidate"
+    ]
+  },
+  {
+    "slug": "fed-gulf-peg",
+    "url": "https://shueldeal.com/fed-gulf-peg.html",
+    "title": "The Fed raised rates. Riyadh and Abu Dhabi had no choice",
+    "subtitle": "A quarter-point hike in Washington became a quarter-point hike across the Gulf within hours. Here is why, and who pays.",
+    "date": "2026-12-12",
+    "tag": "Politics & Policy",
+    "cover": "https://images.unsplash.com/photo-1784637729389-f24e1d2a8b22?w=1080&q=80",
+    "read": 2,
+    "kpis": [
+      [
+        "4.00 to 4.25%",
+        "new Fed rate range"
+      ],
+      [
+        "4.75%",
+        "Saudi central bank rate"
+      ],
+      [
+        "4.15%",
+        "UAE base rate"
+      ],
+      [
+        "3.75",
+        "riyals per dollar, the peg"
+      ]
+    ],
+    "figures": [
+      "Gulf currencies are pegged to the dollar, so Gulf rates follow the Fed",
+      "Hong Kong, Denmark and (until 2019) Lebanon also pegged their currencies",
+      "Open question: is the peg still the best deal for the next 30 years?"
+    ]
+  },
+  {
+    "slug": "haqq",
+    "url": "https://shueldeal.com/haqq.html",
+    "title": "Two Lebanese are teaching AI to think like a lawyer",
+    "subtitle": "Beirut's HAQQ raised $3m, signed a deal in Oman and is now chasing a bigger round. The bet: Arab law needs its own AI, not an American one.",
+    "date": "2026-12-12",
+    "tag": "Made by Lebanese",
+    "cover": "https://images.unsplash.com/photo-1761025398335-46ba282030fd?w=1080&q=80",
+    "kpis": [
+      [
+        "$3m",
+        "raised so far, round led by Sowlutions Ventures"
+      ],
+      [
+        "8",
+        "investors in that round"
+      ],
+      [
+        "15,000+",
+        "law firm sign-ups, company figure"
+      ],
+      [
+        "2022",
+        "founded in Beirut"
+      ]
+    ],
+    "figures": [
+      "Free app for regular people on iPhone and Android, with free credits to start",
+      "Covers Lebanese labor, civil, commercial, rental and inheritance law, and quotes the article",
+      "Every Lebanese family's lawyer cousin may finally get his Sunday lunch back"
+    ],
+    "read": 2
+  },
+  {
+    "slug": "burger-index",
+    "url": "https://shueldeal.com/burger-index.html",
+    "title": "Not every Lebanese student in Madrid is here to party",
+    "subtitle": "Two Lebanese IE graduates just raised $4m to build a live map of what the world's food apps charge, with a Saudi fund leading the round.",
+    "date": "2026-12-12",
+    "tag": "Made by Lebanese",
+    "cover": "https://images.unsplash.com/photo-1570698473651-b2de99bae12f?w=1080&q=80",
+    "kpis": [
+      [
+        "$4m",
+        "seed round, led by Saudi fund Vision Ventures"
+      ],
+      [
+        "38",
+        "countries covered, aiming for 53"
+      ],
+      [
+        "~40",
+        "people on the team"
+      ],
+      [
+        "$1.3m",
+        "earlier round in 2023"
+      ]
+    ],
+    "figures": [
+      "Founders Wassim Berro and Maurice Karam met as MBA students at IE Business School",
+      "Customers include DoorDash, Glovo, Nestlé, McDonald's, Carrefour and Talabat",
+      "Next: pharmacies, then retail in general"
+    ],
+    "read": 2
+  },
+  {
+    "slug": "ecb-inflation",
+    "url": "https://shueldeal.com/ecb-inflation.html",
+    "title": "How the ECB fought 10.6% inflation, in plain English",
+    "subtitle": "Ten rate hikes in fourteen months. What interest rates actually do, and why it took so long to work.",
+    "date": "2026-12-10",
+    "tag": "Déjà Vu",
+    "cover": "https://images.unsplash.com/photo-1774112168787-39b113156088?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwzfHxmcmFua2Z1cnQlMjBza3lsaW5lfGVufDB8fHx8MTc5NjkyNDcwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+    "kpis": [
+      [
+        "10.6%",
+        "euro area inflation peak"
+      ],
+      [
+        "10",
+        "rate hikes in a row"
+      ],
+      [
+        "+4.5 pts",
+        "deposit rate rise"
+      ],
+      [
+        "4.3%",
+        "inflation by Sep 2023"
+      ]
+    ],
+    "figures": [
+      "Deposit rate went from −0.5% to 4% in 14 months",
+      "Inflation peaked in October 2022",
+      "The ECB's target is 2%"
+    ],
+    "read": 2
+  },
+  {
+    "slug": "oil-negative",
+    "url": "https://shueldeal.com/oil-negative.html",
+    "title": "The day oil cost less than nothing",
+    "subtitle": "On 20 April 2020, US crude settled at minus $37.63 a barrel. A Saudi-Russian price war and a pandemic explain how.",
+    "date": "2026-12-10",
+    "tag": "Déjà Vu",
+    "cover": "https://images.unsplash.com/photo-1648369000096-109763c11e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwzfHxvaWwlMjBwdW1wJTIwamFja3xlbnwwfHx8fDE3OTY5MjQ3OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "kpis": [
+      [
+        "−$37.63",
+        "US oil price at the close, 20 April 2020"
+      ],
+      [
+        "−24.6%",
+        "US oil price drop on 9 March, worst since 1991"
+      ],
+      [
+        "9.7m",
+        "barrels a day OPEC+ agreed to cut"
+      ]
+    ],
+    "figures": [
+      "The US oil price touched −$40.32 during the day",
+      "Its worst one-day fall since 1991 came on 9 March",
+      "The global oil price (Brent) never went negative"
+    ],
+    "read": 2
+  }
 ]
