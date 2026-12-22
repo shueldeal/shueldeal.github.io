@@ -1,5 +1,38 @@
 [
   {
+    "slug": "pe-football",
+    "url": "https://shueldeal.com/pe-football.html",
+    "title": "Football's coming home. So is private equity.",
+    "subtitle": "Investment funds now sit inside more than half of Premier League clubs. Three big deals in three months show the money keeps coming, and England takes the biggest share.",
+    "date": "2026-12-16",
+    "tag": "Private Markets",
+    "cover": "https://shueldeal.com/images/pe-football-map.png",
+    "read": 3,
+    "kpis": [
+      [
+        "55%",
+        "of Premier League clubs have PE money"
+      ],
+      [
+        "~1 in 3",
+        "of Europe's PE-backed top clubs are English"
+      ],
+      [
+        "£5bn",
+        "Chelsea valuation"
+      ],
+      [
+        "£2bn",
+        "for 38% of Liverpool"
+      ]
+    ],
+    "figures": [
+      "Liverpool sold 38% to a Bezos-backed group",
+      "Valencia sold 42% at a €1.25bn valuation",
+      "Clearlake now owns about 87% of Chelsea"
+    ]
+  },
+  {
     "slug": "france-nuclear",
     "url": "https://shueldeal.com/france-nuclear.html",
     "title": "Two thirds of France's power is nuclear. It just bet €72.8 billion on more.",
