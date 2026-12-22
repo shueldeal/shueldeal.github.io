@@ -1,5 +1,38 @@
 [
   {
+    "slug": "asklex",
+    "url": "https://shueldeal.com/asklex.html",
+    "title": "No lawyer? Just askLex.",
+    "subtitle": "A Lebanese lawyer built a free AI app that explains Lebanese law to ordinary people. It is small and local, and it is up against a funded regional player.",
+    "date": "2026-12-22",
+    "tag": "Made by Lebanese",
+    "cover": "https://images.unsplash.com/photo-1758518729912-bf3a84c400e0?w=1080&q=80",
+    "read": 3,
+    "kpis": [
+      [
+        "4 July",
+        "launch date in Lebanon"
+      ],
+      [
+        "€0",
+        "free to use"
+      ],
+      [
+        "200+",
+        "users in three weeks"
+      ],
+      [
+        "1m+",
+        "content views"
+      ]
+    ],
+    "figures": [
+      "Built by Lebanese lawyer May El Hachem",
+      "Answers checked by lawyers, with referrals when unsure",
+      "Up against HAQQ, which has raised $3 million"
+    ]
+  },
+  {
     "slug": "pe-vs-pc",
     "url": "https://shueldeal.com/pe-vs-pc.html",
     "title": "Private equity vs private credit: who wins when a deal goes wrong?",
