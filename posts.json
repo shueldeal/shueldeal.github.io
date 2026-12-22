@@ -1,5 +1,30 @@
 [
  {
+  "slug": "private-equity",
+  "url": "https://shueldeal.com/private-equity.html",
+  "title": "Private equity: rich on paper, stuck in practice",
+  "subtitle": "For 20 years, buying companies was the best business in finance. Now funds own thousands of them and can’t find enough buyers.",
+  "date": "2026-12-22",
+  "tag": "Private Markets",
+  "cover": "https://images.unsplash.com/photo-1606922699403-9a40186fcb9b?rect=709,0,2802,1290&w=1080&q=80",
+  "read": 3,
+  "kpis": [
+   [
+    "$3.8tn",
+    "of companies still unsold at the end of 2025"
+   ],
+   [
+    "7 years",
+    "to sell a company, up from five or six"
+   ]
+  ],
+  "figures": [
+   "About 33,000 companies are waiting for a buyer",
+   "Blackstone's Hilton deal made about $14bn",
+   "Secondaries hit a record $118bn in six months"
+  ]
+ },
+ {
   "slug": "private-credit",
   "url": "https://shueldeal.com/private-credit.html",
   "title": "Private credit: how lenders replaced the banks",
