@@ -1,5 +1,30 @@
 [
  {
+  "slug": "hermes-lvmh",
+  "url": "https://shueldeal.com/hermes-lvmh.html",
+  "title": "Six generations built Hermès. Then Bernard Arnault bought 17% of it.",
+  "subtitle": "How a family kept its company, how the man who wanted in still made billions, and why the hardest fight may be the next one.",
+  "date": "2026-12-23",
+  "tag": "Déjà Vu",
+  "cover": "https://images.unsplash.com/photo-1773353328317-7fe3526357b4?w=1080&h=860&fit=crop&crop=top&q=80",
+  "read": 3,
+  "kpis": [
+   [
+    "66.7%",
+    "of Hermès owned by the family at the end of 2025"
+   ],
+   [
+    "€224bn",
+    "what Hermès was worth at the end of 2025"
+   ]
+  ],
+  "figures": [
+   "LVMH revealed a 17% stake in Hermès in 2010",
+   "LVMH made about €3.2bn before tax on its shares",
+   "The Hermès family owns 66.7% today"
+  ]
+ },
+ {
   "slug": "nvidia",
   "url": "https://shueldeal.com/nvidia.html",
   "title": "What does Nvidia do, and why is it so big?",
