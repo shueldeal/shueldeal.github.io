@@ -1,5 +1,55 @@
 [
  {
+  "slug": "nvidia",
+  "url": "https://shueldeal.com/nvidia.html",
+  "title": "What does Nvidia do, and why is it so big?",
+  "subtitle": "Everyone talks about Nvidia. Could you explain it to a friend? Here is what it sells, who buys it, and who makes it.",
+  "date": "2026-12-23",
+  "tag": "Public Markets",
+  "cover": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1080&q=80",
+  "read": 3,
+  "kpis": [
+   [
+    "$115.8bn",
+    "sold worldwide in three months, double the year before"
+   ],
+   [
+    "78%",
+    "of the world’s advanced AI chips"
+   ]
+  ],
+  "figures": [
+   "Nvidia sold $115.8bn in three months",
+   "93% of its sales come from data centers",
+   "It has 78% of the advanced AI chip market"
+  ]
+ },
+ {
+  "slug": "asml",
+  "url": "https://shueldeal.com/asml.html",
+  "title": "The Dutch company everyone is fighting over",
+  "subtitle": "The world's best chips can't be made without machines from ASML, in the Netherlands. Now Washington wants a say in who it sells to.",
+  "date": "2026-12-23",
+  "tag": "Public Markets",
+  "cover": "https://images.unsplash.com/photo-1524234107056-1c1f48f64ab8?w=1080&q=80",
+  "read": 3,
+  "kpis": [
+   [
+    "1",
+    "company in the world that makes the most advanced chip machines"
+   ],
+   [
+    "331 to 0",
+    "the US House vote to limit what can be sold to China"
+   ]
+  ],
+  "figures": [
+   "ASML is the only maker of the most advanced chip machines",
+   "About 20% of its 2026 sales should come from China",
+   "The US House voted 331 to 0 for new limits"
+  ]
+ },
+ {
   "slug": "private-equity",
   "url": "https://shueldeal.com/private-equity.html",
   "title": "Private equity: rich on paper, stuck in practice",
