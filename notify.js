@@ -33,9 +33,12 @@
       if (sub && sub.optedIn && sub.id) {
         clearInterval(timer);
         msg(btn, "You're subscribed. You'll get a notification for each new column.");
-      } else if (++tries >= 30) { // 15 seconds
+      } else if (++tries === 20) { // 10 seconds: OneSignal is there but slow, or was never loaded
+        if (sub) msg(btn, "Almost there. The first time can take up to a minute, so keep this page open.");
+        else { clearInterval(timer); msg(btn, FAILED); }
+      } else if (tries >= 180) { // 90 seconds
         clearInterval(timer);
-        msg(btn, FAILED);
+        msg(btn, "This is taking longer than usual. Reload the page and tap the button again to check.");
       }
     }, 500);
   }
