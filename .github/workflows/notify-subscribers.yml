@@ -1,0 +1,161 @@
+# Sends a push notification to every Shueldeal subscriber when a new column is published:
+# the column's title, and the first sentence of the article as the message.
+# A column counts as new when its slug appears in posts.json for the first time in a push to main
+# and its date is today or the two days before (so restoring an old column never re-sends it).
+# Needs the repository secret ONESIGNAL_API_KEY (OneSignal > Settings > Keys & IDs > App API key).
+name: Notify subscribers of new columns
+
+on:
+  push:
+    branches: [main]
+    paths: [posts.json]
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Send the notification for this column slug now (for example: nvidia)"
+        required: true
+
+concurrency:
+  group: notify-subscribers
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Find new columns and notify subscribers
+        env:
+          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+          ONESIGNAL_APP_ID: 74833e95-b14d-45c9-9aa3-02f26a533b9e
+          BEFORE_SHA: ${{ github.event.before }}
+          MANUAL_SLUG: ${{ github.event.inputs.slug }}
+        shell: python
+        run: |
+          import json, os, subprocess, sys, time, urllib.request, urllib.error, datetime
+
+          def load(ref):
+              try:
+                  raw = subprocess.check_output(["git", "show", f"{ref}:posts.json"], stderr=subprocess.DEVNULL)
+                  return json.loads(raw)
+              except Exception:
+                  return None
+
+          posts = json.load(open("posts.json", encoding="utf-8"))
+          manual = (os.environ.get("MANUAL_SLUG") or "").strip()
+
+          if manual:
+              todo = [p for p in posts if p.get("slug") == manual]
+              if not todo:
+                  sys.exit(f"No column with slug '{manual}' in posts.json")
+          else:
+              before = os.environ.get("BEFORE_SHA") or ""
+              old = load(before) if before and set(before) != {"0"} else None
+              if old is None:
+                  print("No earlier posts.json to compare with; nothing sent.")
+                  sys.exit(0)
+              old_slugs = {p.get("slug") for p in old}
+              today = datetime.date.today()
+              todo = []
+              for p in posts:
+                  if p.get("slug") in old_slugs:
+                      continue
+                  try:
+                      d = datetime.date.fromisoformat(p.get("date", ""))
+                  except ValueError:
+                      print(f"Skipping {p.get('slug')}: no valid date")
+                      continue
+                  if (today - d).days > 2:
+                      print(f"Skipping {p.get('slug')}: dated {d}, too old to announce")
+                      continue
+                  todo.append(p)
+
+          if not todo:
+              print("No new columns in this push; nothing sent.")
+              sys.exit(0)
+
+          key = os.environ.get("ONESIGNAL_API_KEY")
+          if not key:
+              sys.exit("Missing the ONESIGNAL_API_KEY repository secret, so no notification was sent.")
+
+          import html, re
+
+          def first_sentence(page):
+              # First paragraph of the article text: the first plain <p> inside <div class="body">,
+              # skipping list items, captions and quotes.
+              i = page.find('<div class="body">')
+              if i < 0: return ""
+              m = re.search(r'(?<!<li>)<p>(.*?)</p>', page[i:], re.S)
+              if not m: return ""
+              t = " ".join(html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).split())
+              if not t or t.startswith("This is general commentary"): return ""
+              out = t
+              for m2 in re.finditer(r"[.!?][\"\u201d\u2019)]*(?=\s|$)", t):
+                  cand = t[:m2.end()]
+                  if cand.count("\u201c") <= cand.count("\u201d") and cand.count('"') % 2 == 0:
+                      out = cand
+                      break
+              return out if len(out) <= 220 else out[:217].rsplit(" ", 1)[0] + "..."
+
+          def wait_live(url):
+              for _ in range(40):  # up to about 10 minutes for GitHub Pages to deploy
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request(url + "?check=" + str(time.time()), headers={"User-Agent": "shueldeal-notify"}), timeout=20) as r:
+                          if r.status == 200:
+                              return r.read().decode("utf-8", "replace")
+                  except Exception:
+                      pass
+                  time.sleep(15)
+              return None
+
+          def send(p, segment, message):
+              body = {
+                  "app_id": os.environ["ONESIGNAL_APP_ID"],
+                  "target_channel": "push",
+                  "included_segments": [segment],
+                  "headings": {"en": p["title"]},
+                  "contents": {"en": message},
+                  "url": p["url"],
+                  "name": "New column: " + p["slug"],
+              }
+              if p.get("cover"):
+                  body["chrome_web_image"] = p["cover"]
+              req = urllib.request.Request(
+                  "https://api.onesignal.com/notifications?c=push",
+                  data=json.dumps(body).encode(),
+                  headers={"Authorization": "Key " + key, "Content-Type": "application/json"},
+                  method="POST",
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      return r.status, json.loads(r.read() or b"{}")
+              except urllib.error.HTTPError as e:
+                  return e.code, json.loads(e.read() or b"{}")
+
+          failed = False
+          for p in todo:
+              print(f"New column: {p['slug']} ({p['url']})")
+              page = wait_live(p["url"])
+              if page is None:
+                  print(f"::error::{p['url']} never came online; no notification sent for it.")
+                  failed = True
+                  continue
+              message = first_sentence(page) or p.get("subtitle") or "New column on Shueldeal"
+              print(f"Title: {p['title']}\nMessage: {message}")
+              status, res = send(p, "Total Subscriptions", message)
+              if status >= 400 or res.get("errors"):
+                  print(f"First try answered {status}: {res}. Trying the older segment name.")
+                  status, res = send(p, "Subscribed Users", message)
+              if status >= 400 or res.get("errors"):
+                  print(f"::error::OneSignal refused the notification for {p['slug']}: {status} {res}")
+                  failed = True
+              else:
+                  print(f"Sent: notification id {res.get('id')}")
+          sys.exit(1 if failed else 0)
