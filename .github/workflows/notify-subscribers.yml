@@ -2,7 +2,7 @@
 # the column's title, and the first sentence of the article as the message.
 # A column counts as new when its slug appears in posts.json for the first time in a push to main
 # and its date is today or the two days before (so restoring an old column never re-sends it).
-# Needs the repository secret ONESIGNAL_API_KEY (OneSignal > Settings > Keys & IDs > App API key).
+# Needs the repository secret GITTTTT (OneSignal > Settings > Keys & IDs > App API key).
 name: Notify subscribers of new columns
 
 on:
@@ -33,7 +33,7 @@ jobs:
 
       - name: Find new columns and notify subscribers
         env:
-          ONESIGNAL_API_KEY: ${{ secrets.ONESIGNAL_API_KEY }}
+          ONESIGNAL_API_KEY: ${{ secrets.GITTTTT }}
           ONESIGNAL_APP_ID: 74833e95-b14d-45c9-9aa3-02f26a533b9e
           BEFORE_SHA: ${{ github.event.before }}
           MANUAL_SLUG: ${{ github.event.inputs.slug }}
