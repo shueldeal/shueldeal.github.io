@@ -81,7 +81,17 @@ jobs:
               print("No new columns in this push; nothing sent.")
               sys.exit(0)
 
-          key = os.environ.get("ONESIGNAL_API_KEY")
+          # Clean up what was pasted: spaces, line breaks, quotes, or a leading "Key ".
+          raw_key = os.environ.get("ONESIGNAL_API_KEY") or ""
+          key = "".join(raw_key.split()).strip("\"'")
+          at = key.find("os_v2_")
+          if at > 0:
+              key = key[at:]
+          if key:
+              # Safe checks only: never prints the key itself.
+              print(f"Key check: {len(key)} characters, starts with os_v2_app_: {key.startswith('os_v2_app_')}, had extra spaces or text: {key != raw_key}")
+              if not key.startswith("os_v2_app_"):
+                  print("::error::The saved secret is not a OneSignal App API key (it should start with os_v2_app_).")
           if not key:
               sys.exit("Missing the ONESIGNAL_API_KEY repository secret, so no notification was sent.")
 
