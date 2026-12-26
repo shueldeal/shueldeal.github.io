@@ -159,13 +159,15 @@ jobs:
                   continue
               message = first_sentence(page) or p.get("subtitle") or "New column on Shueldeal"
               print(f"Title: {p['title']}\nMessage: {message}")
-              status, res = send(p, "Total Subscriptions", message)
-              if status >= 400 or res.get("errors"):
-                  print(f"First try answered {status}: {res}. Trying the older segment name.")
-                  status, res = send(p, "Subscribed Users", message)
-              if status >= 400 or res.get("errors"):
+              # "Total Users" is the everyone group in our OneSignal account; the others are names OneSignal has used before.
+              # Stops at the first group that works, so nobody gets the same alert twice.
+              for segment in ("Total Users", "Total Subscriptions", "Subscribed Users"):
+                  status, res = send(p, segment, message)
+                  if status < 400 and res.get("id"):
+                      print(f"Sent to {segment}: notification id {res['id']}")
+                      break
+                  print(f"{segment} answered {status}: {res}")
+              else:
                   print(f"::error::OneSignal refused the notification for {p['slug']}: {status} {res}")
                   failed = True
-              else:
-                  print(f"Sent: notification id {res.get('id')}")
           sys.exit(1 if failed else 0)
