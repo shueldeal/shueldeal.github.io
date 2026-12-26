@@ -1,5 +1,30 @@
 [
  {
+  "slug": "gold",
+  "url": "https://shueldeal.com/gold.html",
+  "title": "Gold: why it’s valuable, what moves it, and why it matters today",
+  "subtitle": "It hit a record in January, then lost almost 40%. Central banks kept buying anyway. So what is gold actually worth?",
+  "date": "2026-12-26",
+  "tag": "Public Markets",
+  "cover": "https://images.unsplash.com/photo-1610375461246-83df859d849d?w=1080&q=80",
+  "read": 4,
+  "kpis": [
+   [
+    "+67%",
+    "gold’s rise in 2025, its best year since 1979"
+   ],
+   [
+    "−16%",
+    "gold’s fall in 2026 so far"
+   ]
+  ],
+  "figures": [
+   "Gold hit a record of nearly $5,600 an ounce in January 2026",
+   "It had lost almost 40% by late November",
+   "Central banks bought 863 tonnes in 2025"
+  ]
+ },
+ {
   "slug": "hermes-lvmh",
   "url": "https://shueldeal.com/hermes-lvmh.html",
   "title": "Six generations built Hermès. Then Bernard Arnault bought 17% of it.",
